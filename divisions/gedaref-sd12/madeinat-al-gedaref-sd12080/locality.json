@@ -1,0 +1,45 @@
+{
+  "id": "SD12080",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "مدينة القضارف",
+    "en": "Madeinat Al Gedaref",
+    "slug": "madeinat-al-gedaref-sd12080"
+  },
+  "code": {
+    "id": "SD12080",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.026",
+    "lon": "35.368"
+  },
+  "metadata": {},
+  "source": {}
+}

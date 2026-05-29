@@ -1,0 +1,88 @@
+# Sudan Administrative Divisions
+
+> Open dataset of Sudan's administrative hierarchy:
+> 19 states, 189 localitys.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total states: 19
+- Total localitys: 189
+- Coordinates: included (all levels)
+- Last updated: 2026-05-29
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All states (JSON)](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/data/all-state.json)
+- [All localitys (JSON)](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/data/all-locality.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/data/schema.json)
+
+## Browse by State
+
+- [Abyei PCA](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/abyei-pca-sd19/) — 1 localitys
+- [Aj Jazirah](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/aj-jazirah-sd15/) — 8 localitys
+- [Blue Nile](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/blue-nile-sd08/) — 7 localitys
+- [Central Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/central-darfur-sd06/) — 9 localitys
+- [East Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/east-darfur-sd05/) — 9 localitys
+- [Gedaref](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/gedaref-sd12/) — 12 localitys
+- [Kassala](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/kassala-sd11/) — 11 localitys
+- [Khartoum](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/khartoum-sd01/) — 7 localitys
+- [North Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/north-darfur-sd02/) — 17 localitys
+- [North Kordofan](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/north-kordofan-sd13/) — 8 localitys
+- [Northern](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/northern-sd17/) — 7 localitys
+- [Red Sea](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/red-sea-sd10/) — 10 localitys
+- [River Nile](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/river-nile-sd16/) — 7 localitys
+- [Sennar](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/sennar-sd14/) — 7 localitys
+- [South Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/south-darfur-sd03/) — 21 localitys
+- [South Kordofan](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/south-kordofan-sd07/) — 17 localitys
+- [West Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/west-darfur-sd04/) — 8 localitys
+- [West Kordofan](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/west-kordofan-sd18/) — 14 localitys
+- [White Nile](https://github.com/open-admin-data/sudan-administrative-divisions/tree/main/divisions/white-nile-sd09/) — 9 localitys
+
+## Per-State Full Data
+
+- [Abyei PCA](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/abyei-pca-sd19.txt)
+- [Aj Jazirah](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/aj-jazirah-sd15.txt)
+- [Blue Nile](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/blue-nile-sd08.txt)
+- [Central Darfur](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/central-darfur-sd06.txt)
+- [East Darfur](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/east-darfur-sd05.txt)
+- [Gedaref](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/gedaref-sd12.txt)
+- [Kassala](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/kassala-sd11.txt)
+- [Khartoum](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/khartoum-sd01.txt)
+- [North Darfur](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/north-darfur-sd02.txt)
+- [North Kordofan](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/north-kordofan-sd13.txt)
+- [Northern](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/northern-sd17.txt)
+- [Red Sea](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/red-sea-sd10.txt)
+- [River Nile](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/river-nile-sd16.txt)
+- [Sennar](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/sennar-sd14.txt)
+- [South Darfur](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/south-darfur-sd03.txt)
+- [South Kordofan](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/south-kordofan-sd07.txt)
+- [West Darfur](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/west-darfur-sd04.txt)
+- [West Kordofan](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/west-kordofan-sd18.txt)
+- [White Nile](https://raw.githubusercontent.com/open-admin-data/sudan-administrative-divisions/main/docs/llms-full/white-nile-sd09.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (state), 2 (locality)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Sudan Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/sudan-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

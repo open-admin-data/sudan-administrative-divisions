@@ -1,0 +1,45 @@
+{
+  "id": "SD10071",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "سنكات",
+    "en": "Sinkat",
+    "slug": "sinkat-sd10071"
+  },
+  "code": {
+    "id": "SD10071",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD10",
+    "level": 1,
+    "name": {
+      "local": "البحر الأحمر",
+      "en": "Red Sea",
+      "slug": "red-sea-sd10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD10",
+      "level": 1,
+      "name": {
+        "local": "البحر الأحمر",
+        "en": "Red Sea",
+        "slug": "red-sea-sd10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.902",
+    "lon": "36.601"
+  },
+  "metadata": {},
+  "source": {}
+}

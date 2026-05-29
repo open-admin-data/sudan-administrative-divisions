@@ -1,0 +1,45 @@
+{
+  "id": "SD13030",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الرهد",
+    "en": "Ar Rahad",
+    "slug": "ar-rahad-sd13030"
+  },
+  "code": {
+    "id": "SD13030",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD13",
+    "level": 1,
+    "name": {
+      "local": "شمال كردفان",
+      "en": "North Kordofan",
+      "slug": "north-kordofan-sd13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD13",
+      "level": 1,
+      "name": {
+        "local": "شمال كردفان",
+        "en": "North Kordofan",
+        "slug": "north-kordofan-sd13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.809",
+    "lon": "30.6"
+  },
+  "metadata": {},
+  "source": {}
+}

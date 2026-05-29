@@ -1,0 +1,45 @@
+{
+  "id": "SD09045",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أم رمتة",
+    "en": "Um Rimta",
+    "slug": "um-rimta-sd09045"
+  },
+  "code": {
+    "id": "SD09045",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD09",
+    "level": 1,
+    "name": {
+      "local": "النيل الأبيض",
+      "en": "White Nile",
+      "slug": "white-nile-sd09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD09",
+      "level": 1,
+      "name": {
+        "local": "النيل الأبيض",
+        "en": "White Nile",
+        "slug": "white-nile-sd09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.607",
+    "lon": "31.876"
+  },
+  "metadata": {},
+  "source": {}
+}

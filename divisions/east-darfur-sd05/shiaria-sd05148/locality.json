@@ -1,0 +1,45 @@
+{
+  "id": "SD05148",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "شعيرية",
+    "en": "Shia'ria",
+    "slug": "shiaria-sd05148"
+  },
+  "code": {
+    "id": "SD05148",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD05",
+    "level": 1,
+    "name": {
+      "local": "شرق دارفور",
+      "en": "East Darfur",
+      "slug": "east-darfur-sd05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.588",
+    "lon": "25.701"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "SD15034",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الحصاحيصا",
+      "en": "Al Hasahisa",
+      "slug": "al-hasahisa-sd15034"
+    },
+    "code": {
+      "id": "SD15034",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.812",
+      "lon": "32.922"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD15035",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الكاملين",
+      "en": "Al Kamlin",
+      "slug": "al-kamlin-sd15035"
+    },
+    "code": {
+      "id": "SD15035",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.144",
+      "lon": "32.907"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD15036",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "المناقل",
+      "en": "Al Manaqil",
+      "slug": "al-manaqil-sd15036"
+    },
+    "code": {
+      "id": "SD15036",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.181",
+      "lon": "33.051"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD15037",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "القرشي",
+      "en": "Al Qurashi",
+      "slug": "al-qurashi-sd15037"
+    },
+    "code": {
+      "id": "SD15037",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.293",
+      "lon": "32.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD15031",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "جنوب الجزيرة",
+      "en": "Janub Al Jazirah",
+      "slug": "janub-al-jazirah-sd15031"
+    },
+    "code": {
+      "id": "SD15031",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.092",
+      "lon": "33.464"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD15030",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "مدني الكبري",
+      "en": "Medani Al Kubra",
+      "slug": "medani-al-kubra-sd15030"
+    },
+    "code": {
+      "id": "SD15030",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.33",
+      "lon": "33.63"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD15033",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شرق الجزيرة",
+      "en": "Sharg Al Jazirah",
+      "slug": "sharg-al-jazirah-sd15033"
+    },
+    "code": {
+      "id": "SD15033",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.016",
+      "lon": "33.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD15032",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أم القري",
+      "en": "Um Algura",
+      "slug": "um-algura-sd15032"
+    },
+    "code": {
+      "id": "SD15032",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD15",
+        "level": 1,
+        "name": {
+          "local": "الجزيرة",
+          "en": "Aj Jazirah",
+          "slug": "aj-jazirah-sd15"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.458",
+      "lon": "33.866"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

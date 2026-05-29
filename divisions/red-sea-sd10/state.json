@@ -1,0 +1,29 @@
+{
+  "id": "SD10",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "البحر الأحمر",
+    "en": "Red Sea",
+    "slug": "red-sea-sd10"
+  },
+  "code": {
+    "id": "SD10",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "20.074",
+    "lon": "35.413"
+  },
+  "metadata": {},
+  "source": {}
+}

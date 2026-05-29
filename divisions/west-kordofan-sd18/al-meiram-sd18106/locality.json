@@ -1,0 +1,45 @@
+{
+  "id": "SD18106",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الميرم",
+    "en": "Al Meiram",
+    "slug": "al-meiram-sd18106"
+  },
+  "code": {
+    "id": "SD18106",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD18",
+    "level": 1,
+    "name": {
+      "local": "غرب كردفان",
+      "en": "West Kordofan",
+      "slug": "west-kordofan-sd18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.322",
+    "lon": "27.801"
+  },
+  "metadata": {},
+  "source": {}
+}

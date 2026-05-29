@@ -1,0 +1,542 @@
+[
+  {
+    "id": "SD12073",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "البطانة",
+      "en": "Al Butanah",
+      "slug": "al-butanah-sd12073"
+    },
+    "code": {
+      "id": "SD12073",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.009",
+      "lon": "34.816"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12074",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الفاو",
+      "en": "Al Fao",
+      "slug": "al-fao-sd12074"
+    },
+    "code": {
+      "id": "SD12074",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.064",
+      "lon": "34.169"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12075",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الفشقة",
+      "en": "Al Fashaga",
+      "slug": "al-fashaga-sd12075"
+    },
+    "code": {
+      "id": "SD12075",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.348",
+      "lon": "35.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12078",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "القلابات الغربية - كساب",
+      "en": "Al Galabat Al Gharbyah - Kassab",
+      "slug": "al-galabat-al-gharbyah-kassab-sd12078"
+    },
+    "code": {
+      "id": "SD12078",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.355",
+      "lon": "35.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12082",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "المفازة",
+      "en": "Al Mafaza",
+      "slug": "al-mafaza-sd12082"
+    },
+    "code": {
+      "id": "SD12082",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.61",
+      "lon": "34.545"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12076",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "القريشة",
+      "en": "Al Qureisha",
+      "slug": "al-qureisha-sd12076"
+    },
+    "code": {
+      "id": "SD12076",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.675",
+      "lon": "36.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12084",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الرهد",
+      "en": "Ar Rahad",
+      "slug": "ar-rahad-sd12084"
+    },
+    "code": {
+      "id": "SD12084",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.194",
+      "lon": "34.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12077",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "باسندة",
+      "en": "Basundah",
+      "slug": "basundah-sd12077"
+    },
+    "code": {
+      "id": "SD12077",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.923",
+      "lon": "35.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12079",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "قلع النحل",
+      "en": "Gala'a Al Nahal",
+      "slug": "galaa-al-nahal-sd12079"
+    },
+    "code": {
+      "id": "SD12079",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.35",
+      "lon": "35.048"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12083",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "القلابات الشرقية",
+      "en": "Galabat Ash-Shargiah",
+      "slug": "galabat-ash-shargiah-sd12083"
+    },
+    "code": {
+      "id": "SD12083",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.41",
+      "lon": "35.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12080",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "مدينة القضارف",
+      "en": "Madeinat Al Gedaref",
+      "slug": "madeinat-al-gedaref-sd12080"
+    },
+    "code": {
+      "id": "SD12080",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.026",
+      "lon": "35.368"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD12081",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "وسط القضارف",
+      "en": "Wasat Al Gedaref",
+      "slug": "wasat-al-gedaref-sd12081"
+    },
+    "code": {
+      "id": "SD12081",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD12",
+        "level": 1,
+        "name": {
+          "local": "القضارف",
+          "en": "Gedaref",
+          "slug": "gedaref-sd12"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.152",
+      "lon": "34.995"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

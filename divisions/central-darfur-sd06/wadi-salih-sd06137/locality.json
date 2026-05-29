@@ -1,0 +1,45 @@
+{
+  "id": "SD06137",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "وادي صالح",
+    "en": "Wadi Salih",
+    "slug": "wadi-salih-sd06137"
+  },
+  "code": {
+    "id": "SD06137",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD06",
+    "level": 1,
+    "name": {
+      "local": "وسط دارفور",
+      "en": "Central Darfur",
+      "slug": "central-darfur-sd06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.416",
+    "lon": "23.371"
+  },
+  "metadata": {},
+  "source": {}
+}

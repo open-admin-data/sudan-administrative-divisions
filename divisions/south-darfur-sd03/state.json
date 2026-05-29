@@ -1,0 +1,29 @@
+{
+  "id": "SD03",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "جنوب دارفور",
+    "en": "South Darfur",
+    "slug": "south-darfur-sd03"
+  },
+  "code": {
+    "id": "SD03",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.886",
+    "lon": "24.313"
+  },
+  "metadata": {},
+  "source": {}
+}

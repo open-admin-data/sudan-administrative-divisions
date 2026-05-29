@@ -1,0 +1,29 @@
+{
+  "id": "SD07",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "جنوب كردفان",
+    "en": "South Kordofan",
+    "slug": "south-kordofan-sd07"
+  },
+  "code": {
+    "id": "SD07",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.229",
+    "lon": "30.914"
+  },
+  "metadata": {},
+  "source": {}
+}

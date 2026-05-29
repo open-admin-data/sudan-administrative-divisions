@@ -1,0 +1,45 @@
+{
+  "id": "SD07106",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "التضامن - ج ك",
+    "en": "At Tadamon - SK",
+    "slug": "at-tadamon-sk-sd07106"
+  },
+  "code": {
+    "id": "SD07106",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD07",
+    "level": 1,
+    "name": {
+      "local": "جنوب كردفان",
+      "en": "South Kordofan",
+      "slug": "south-kordofan-sd07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.174",
+    "lon": "31.659"
+  },
+  "metadata": {},
+  "source": {}
+}

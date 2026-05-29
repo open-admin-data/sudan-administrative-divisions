@@ -1,0 +1,317 @@
+[
+  {
+    "id": "SD01003",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "بحري",
+      "en": "Bahri",
+      "slug": "bahri-sd01003"
+    },
+    "code": {
+      "id": "SD01003",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD01",
+        "level": 1,
+        "name": {
+          "local": "الخرطوم",
+          "en": "Khartoum",
+          "slug": "khartoum-sd01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.976",
+      "lon": "32.737"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD01001",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "جبل أولياء",
+      "en": "Jebel Awlia",
+      "slug": "jebel-awlia-sd01001"
+    },
+    "code": {
+      "id": "SD01001",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD01",
+        "level": 1,
+        "name": {
+          "local": "الخرطوم",
+          "en": "Khartoum",
+          "slug": "khartoum-sd01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.355",
+      "lon": "32.59"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD01005",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كرري",
+      "en": "Karrari",
+      "slug": "karrari-sd01005"
+    },
+    "code": {
+      "id": "SD01005",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD01",
+        "level": 1,
+        "name": {
+          "local": "الخرطوم",
+          "en": "Khartoum",
+          "slug": "khartoum-sd01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "16.024",
+      "lon": "32.338"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD01007",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الخرطوم",
+      "en": "Khartoum",
+      "slug": "khartoum-sd01007"
+    },
+    "code": {
+      "id": "SD01007",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD01",
+        "level": 1,
+        "name": {
+          "local": "الخرطوم",
+          "en": "Khartoum",
+          "slug": "khartoum-sd01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.552",
+      "lon": "32.547"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD01004",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شرق النيل",
+      "en": "Sharg An Neel",
+      "slug": "sharg-an-neel-sd01004"
+    },
+    "code": {
+      "id": "SD01004",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD01",
+        "level": 1,
+        "name": {
+          "local": "الخرطوم",
+          "en": "Khartoum",
+          "slug": "khartoum-sd01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.691",
+      "lon": "33.32"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD01002",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أمبدة",
+      "en": "Um Bada",
+      "slug": "um-bada-sd01002"
+    },
+    "code": {
+      "id": "SD01002",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD01",
+        "level": 1,
+        "name": {
+          "local": "الخرطوم",
+          "en": "Khartoum",
+          "slug": "khartoum-sd01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "16.128",
+      "lon": "31.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD01006",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أم درمان",
+      "en": "Um Durman",
+      "slug": "um-durman-sd01006"
+    },
+    "code": {
+      "id": "SD01006",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD01",
+        "level": 1,
+        "name": {
+          "local": "الخرطوم",
+          "en": "Khartoum",
+          "slug": "khartoum-sd01"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.441",
+      "lon": "32.342"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

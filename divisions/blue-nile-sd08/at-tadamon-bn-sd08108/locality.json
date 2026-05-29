@@ -1,0 +1,45 @@
+{
+  "id": "SD08108",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "التضامن - ن ق",
+    "en": "At Tadamon - BN",
+    "slug": "at-tadamon-bn-sd08108"
+  },
+  "code": {
+    "id": "SD08108",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD08",
+    "level": 1,
+    "name": {
+      "local": "النيل الأزرق",
+      "en": "Blue Nile",
+      "slug": "blue-nile-sd08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.584",
+    "lon": "33.624"
+  },
+  "metadata": {},
+  "source": {}
+}

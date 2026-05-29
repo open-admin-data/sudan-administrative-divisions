@@ -1,0 +1,45 @@
+{
+  "id": "SD18092",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "السنوط",
+    "en": "As Sunut",
+    "slug": "as-sunut-sd18092"
+  },
+  "code": {
+    "id": "SD18092",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD18",
+    "level": 1,
+    "name": {
+      "local": "غرب كردفان",
+      "en": "West Kordofan",
+      "slug": "west-kordofan-sd18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.04",
+    "lon": "28.948"
+  },
+  "metadata": {},
+  "source": {}
+}

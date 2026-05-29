@@ -1,0 +1,45 @@
+{
+  "id": "SD05155",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أبو كارنكا",
+    "en": "Abu Karinka",
+    "slug": "abu-karinka-sd05155"
+  },
+  "code": {
+    "id": "SD05155",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD05",
+    "level": 1,
+    "name": {
+      "local": "شرق دارفور",
+      "en": "East Darfur",
+      "slug": "east-darfur-sd05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.579",
+    "lon": "26.552"
+  },
+  "metadata": {},
+  "source": {}
+}

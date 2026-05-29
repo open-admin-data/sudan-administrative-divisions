@@ -1,0 +1,29 @@
+{
+  "id": "SD01",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "الخرطوم",
+    "en": "Khartoum",
+    "slug": "khartoum-sd01"
+  },
+  "code": {
+    "id": "SD01",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.915",
+    "lon": "33.135"
+  },
+  "metadata": {},
+  "source": {}
+}

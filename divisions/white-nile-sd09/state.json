@@ -1,0 +1,29 @@
+{
+  "id": "SD09",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "النيل الأبيض",
+    "en": "White Nile",
+    "slug": "white-nile-sd09"
+  },
+  "code": {
+    "id": "SD09",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.59",
+    "lon": "32.352"
+  },
+  "metadata": {},
+  "source": {}
+}

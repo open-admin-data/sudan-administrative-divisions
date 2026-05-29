@@ -1,0 +1,114 @@
+# South Darfur — Sudan Administrative Divisions
+
+> 21 localitys
+> Code: SD03
+> Coordinates: 10.886, 24.313
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الردوم (Al Radoum)
+
+Code: SD03141, Coordinates: 9.73, 24.208
+
+
+### الوحدة (Al Wihda)
+
+Code: SD03150, Coordinates: 12.869, 24.994
+
+
+### السلام - ج د (As Salam - SD)
+
+Code: SD03166, Coordinates: 11.736, 24.836
+
+
+### السنطة (As Sunta)
+
+Code: SD03156, Coordinates: 10.679, 25.565
+
+
+### بليل (Beliel)
+
+Code: SD03162, Coordinates: 11.914, 25.105
+
+
+### برام (Buram)
+
+Code: SD03161, Coordinates: 10.762, 25.063
+
+
+### دمسو (Damso)
+
+Code: SD03172, Coordinates: 10.755, 24.473
+
+
+### عد الفرسان (Ed Al Fursan)
+
+Code: SD03143, Coordinates: 11.715, 24.343
+
+
+### قريضة (Gereida)
+
+Code: SD03153, Coordinates: 11.153, 25.322
+
+
+### كاس (Kas)
+
+Code: SD03144, Coordinates: 12.439, 24.208
+
+
+### كتيلا (Kateila)
+
+Code: SD03159, Coordinates: 11.023, 24.293
+
+
+### كبم (Kubum)
+
+Code: SD03157, Coordinates: 11.742, 23.88
+
+
+### مرشنج (Mershing)
+
+Code: SD03145, Coordinates: 12.516, 24.979
+
+
+### نتيقة (Nitega)
+
+Code: SD03151, Coordinates: 12.603, 25.294
+
+
+### نيالا جنوب (Nyala Janoub)
+
+Code: SD03167, Coordinates: 12.021, 24.826
+
+
+### نيالا شمال (Nyala Shimal)
+
+Code: SD03164, Coordinates: 12.434, 24.684
+
+
+### رهيد البردي (Rehaid Albirdi)
+
+Code: SD03158, Coordinates: 10.999, 23.495
+
+
+### شرق الجبل (Sharg Aj Jabal)
+
+Code: SD03147, Coordinates: 12.909, 24.495
+
+
+### شطاية (Shattaya)
+
+Code: SD03154, Coordinates: 12.348, 23.869
+
+
+### تلس (Tulus)
+
+Code: SD03149, Coordinates: 11.262, 25.004
+
+
+### أم دافوق (Um Dafoug)
+
+Code: SD03146, Coordinates: 10.568, 23.749
+
+

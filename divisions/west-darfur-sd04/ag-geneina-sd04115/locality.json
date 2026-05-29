@@ -1,0 +1,45 @@
+{
+  "id": "SD04115",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الجنينة",
+    "en": "Ag Geneina",
+    "slug": "ag-geneina-sd04115"
+  },
+  "code": {
+    "id": "SD04115",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD04",
+    "level": 1,
+    "name": {
+      "local": "غرب دارفور",
+      "en": "West Darfur",
+      "slug": "west-darfur-sd04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.369",
+    "lon": "22.418"
+  },
+  "metadata": {},
+  "source": {}
+}

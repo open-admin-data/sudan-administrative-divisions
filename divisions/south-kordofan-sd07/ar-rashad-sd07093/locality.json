@@ -1,0 +1,45 @@
+{
+  "id": "SD07093",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الرشاد",
+    "en": "Ar Rashad",
+    "slug": "ar-rashad-sd07093"
+  },
+  "code": {
+    "id": "SD07093",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD07",
+    "level": 1,
+    "name": {
+      "local": "جنوب كردفان",
+      "en": "South Kordofan",
+      "slug": "south-kordofan-sd07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.808",
+    "lon": "31.099"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,69 @@
+# Gedaref — Sudan Administrative Divisions
+
+> 12 localitys
+> Code: SD12
+> Coordinates: 14.21, 35.027
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### البطانة (Al Butanah)
+
+Code: SD12073, Coordinates: 15.009, 34.816
+
+
+### الفاو (Al Fao)
+
+Code: SD12074, Coordinates: 14.064, 34.169
+
+
+### الفشقة (Al Fashaga)
+
+Code: SD12075, Coordinates: 14.348, 35.736
+
+
+### القلابات الغربية - كساب (Al Galabat Al Gharbyah - Kassab)
+
+Code: SD12078, Coordinates: 13.355, 35.365
+
+
+### المفازة (Al Mafaza)
+
+Code: SD12082, Coordinates: 13.61, 34.545
+
+
+### القريشة (Al Qureisha)
+
+Code: SD12076, Coordinates: 13.675, 36.116
+
+
+### الرهد (Ar Rahad)
+
+Code: SD12084, Coordinates: 13.194, 34.952
+
+
+### باسندة (Basundah)
+
+Code: SD12077, Coordinates: 12.923, 35.826
+
+
+### قلع النحل (Gala&#39;a Al Nahal)
+
+Code: SD12079, Coordinates: 13.35, 35.048
+
+
+### القلابات الشرقية (Galabat Ash-Shargiah)
+
+Code: SD12083, Coordinates: 13.41, 35.786
+
+
+### مدينة القضارف (Madeinat Al Gedaref)
+
+Code: SD12080, Coordinates: 14.026, 35.368
+
+
+### وسط القضارف (Wasat Al Gedaref)
+
+Code: SD12081, Coordinates: 14.152, 34.995
+
+

@@ -1,0 +1,947 @@
+[
+  {
+    "id": "SD03141",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الردوم",
+      "en": "Al Radoum",
+      "slug": "al-radoum-sd03141"
+    },
+    "code": {
+      "id": "SD03141",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "9.73",
+      "lon": "24.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03150",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الوحدة",
+      "en": "Al Wihda",
+      "slug": "al-wihda-sd03150"
+    },
+    "code": {
+      "id": "SD03150",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.869",
+      "lon": "24.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03166",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "السلام - ج د",
+      "en": "As Salam - SD",
+      "slug": "as-salam-sd-sd03166"
+    },
+    "code": {
+      "id": "SD03166",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.736",
+      "lon": "24.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03156",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "السنطة",
+      "en": "As Sunta",
+      "slug": "as-sunta-sd03156"
+    },
+    "code": {
+      "id": "SD03156",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.679",
+      "lon": "25.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03162",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "بليل",
+      "en": "Beliel",
+      "slug": "beliel-sd03162"
+    },
+    "code": {
+      "id": "SD03162",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.914",
+      "lon": "25.105"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03161",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "برام",
+      "en": "Buram",
+      "slug": "buram-sd03161"
+    },
+    "code": {
+      "id": "SD03161",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.762",
+      "lon": "25.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03172",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "دمسو",
+      "en": "Damso",
+      "slug": "damso-sd03172"
+    },
+    "code": {
+      "id": "SD03172",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.755",
+      "lon": "24.473"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03143",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "عد الفرسان",
+      "en": "Ed Al Fursan",
+      "slug": "ed-al-fursan-sd03143"
+    },
+    "code": {
+      "id": "SD03143",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.715",
+      "lon": "24.343"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03153",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "قريضة",
+      "en": "Gereida",
+      "slug": "gereida-sd03153"
+    },
+    "code": {
+      "id": "SD03153",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.153",
+      "lon": "25.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03144",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كاس",
+      "en": "Kas",
+      "slug": "kas-sd03144"
+    },
+    "code": {
+      "id": "SD03144",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.439",
+      "lon": "24.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03159",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كتيلا",
+      "en": "Kateila",
+      "slug": "kateila-sd03159"
+    },
+    "code": {
+      "id": "SD03159",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.023",
+      "lon": "24.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03157",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كبم",
+      "en": "Kubum",
+      "slug": "kubum-sd03157"
+    },
+    "code": {
+      "id": "SD03157",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.742",
+      "lon": "23.88"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03145",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "مرشنج",
+      "en": "Mershing",
+      "slug": "mershing-sd03145"
+    },
+    "code": {
+      "id": "SD03145",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.516",
+      "lon": "24.979"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03151",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "نتيقة",
+      "en": "Nitega",
+      "slug": "nitega-sd03151"
+    },
+    "code": {
+      "id": "SD03151",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.603",
+      "lon": "25.294"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03167",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "نيالا جنوب",
+      "en": "Nyala Janoub",
+      "slug": "nyala-janoub-sd03167"
+    },
+    "code": {
+      "id": "SD03167",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.021",
+      "lon": "24.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03164",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "نيالا شمال",
+      "en": "Nyala Shimal",
+      "slug": "nyala-shimal-sd03164"
+    },
+    "code": {
+      "id": "SD03164",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.434",
+      "lon": "24.684"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03158",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "رهيد البردي",
+      "en": "Rehaid Albirdi",
+      "slug": "rehaid-albirdi-sd03158"
+    },
+    "code": {
+      "id": "SD03158",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.999",
+      "lon": "23.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03147",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شرق الجبل",
+      "en": "Sharg Aj Jabal",
+      "slug": "sharg-aj-jabal-sd03147"
+    },
+    "code": {
+      "id": "SD03147",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.909",
+      "lon": "24.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03154",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شطاية",
+      "en": "Shattaya",
+      "slug": "shattaya-sd03154"
+    },
+    "code": {
+      "id": "SD03154",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.348",
+      "lon": "23.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03149",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "تلس",
+      "en": "Tulus",
+      "slug": "tulus-sd03149"
+    },
+    "code": {
+      "id": "SD03149",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.262",
+      "lon": "25.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD03146",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أم دافوق",
+      "en": "Um Dafoug",
+      "slug": "um-dafoug-sd03146"
+    },
+    "code": {
+      "id": "SD03146",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD03",
+        "level": 1,
+        "name": {
+          "local": "جنوب دارفور",
+          "en": "South Darfur",
+          "slug": "south-darfur-sd03"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.568",
+      "lon": "23.749"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

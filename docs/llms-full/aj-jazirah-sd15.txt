@@ -1,0 +1,49 @@
+# Aj Jazirah — Sudan Administrative Divisions
+
+> 8 localitys
+> Code: SD15
+> Coordinates: 14.512, 33.284
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الحصاحيصا (Al Hasahisa)
+
+Code: SD15034, Coordinates: 14.812, 32.922
+
+
+### الكاملين (Al Kamlin)
+
+Code: SD15035, Coordinates: 15.144, 32.907
+
+
+### المناقل (Al Manaqil)
+
+Code: SD15036, Coordinates: 14.181, 33.051
+
+
+### القرشي (Al Qurashi)
+
+Code: SD15037, Coordinates: 14.293, 32.643
+
+
+### جنوب الجزيرة (Janub Al Jazirah)
+
+Code: SD15031, Coordinates: 14.092, 33.464
+
+
+### مدني الكبري (Medani Al Kubra)
+
+Code: SD15030, Coordinates: 14.33, 33.63
+
+
+### شرق الجزيرة (Sharg Al Jazirah)
+
+Code: SD15033, Coordinates: 15.016, 33.668
+
+
+### أم القري (Um Algura)
+
+Code: SD15032, Coordinates: 14.458, 33.866
+
+

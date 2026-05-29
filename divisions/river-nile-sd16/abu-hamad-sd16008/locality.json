@@ -1,0 +1,45 @@
+{
+  "id": "SD16008",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أبو حمد",
+    "en": "Abu Hamad",
+    "slug": "abu-hamad-sd16008"
+  },
+  "code": {
+    "id": "SD16008",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD16",
+    "level": 1,
+    "name": {
+      "local": "نهر النيل",
+      "en": "River Nile",
+      "slug": "river-nile-sd16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "20.154",
+    "lon": "33.22"
+  },
+  "metadata": {},
+  "source": {}
+}

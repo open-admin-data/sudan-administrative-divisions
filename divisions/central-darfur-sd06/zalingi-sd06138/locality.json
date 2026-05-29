@@ -1,0 +1,45 @@
+{
+  "id": "SD06138",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "زالنجى",
+    "en": "Zalingi",
+    "slug": "zalingi-sd06138"
+  },
+  "code": {
+    "id": "SD06138",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD06",
+    "level": 1,
+    "name": {
+      "local": "وسط دارفور",
+      "en": "Central Darfur",
+      "slug": "central-darfur-sd06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.045",
+    "lon": "23.561"
+  },
+  "metadata": {},
+  "source": {}
+}

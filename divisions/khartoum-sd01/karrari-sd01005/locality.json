@@ -1,0 +1,45 @@
+{
+  "id": "SD01005",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "كرري",
+    "en": "Karrari",
+    "slug": "karrari-sd01005"
+  },
+  "code": {
+    "id": "SD01005",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD01",
+    "level": 1,
+    "name": {
+      "local": "الخرطوم",
+      "en": "Khartoum",
+      "slug": "khartoum-sd01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "16.024",
+    "lon": "32.338"
+  },
+  "metadata": {},
+  "source": {}
+}

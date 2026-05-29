@@ -1,0 +1,49 @@
+# Sudan Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Per-State Data Files
+
+- [Abyei PCA](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/abyei-pca-sd19.txt) — 1 localitys
+- [Aj Jazirah](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/aj-jazirah-sd15.txt) — 8 localitys
+- [Blue Nile](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/blue-nile-sd08.txt) — 7 localitys
+- [Central Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/central-darfur-sd06.txt) — 9 localitys
+- [East Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/east-darfur-sd05.txt) — 9 localitys
+- [Gedaref](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/gedaref-sd12.txt) — 12 localitys
+- [Kassala](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/kassala-sd11.txt) — 11 localitys
+- [Khartoum](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/khartoum-sd01.txt) — 7 localitys
+- [North Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/north-darfur-sd02.txt) — 17 localitys
+- [North Kordofan](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/north-kordofan-sd13.txt) — 8 localitys
+- [Northern](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/northern-sd17.txt) — 7 localitys
+- [Red Sea](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/red-sea-sd10.txt) — 10 localitys
+- [River Nile](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/river-nile-sd16.txt) — 7 localitys
+- [Sennar](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/sennar-sd14.txt) — 7 localitys
+- [South Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/south-darfur-sd03.txt) — 21 localitys
+- [South Kordofan](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/south-kordofan-sd07.txt) — 17 localitys
+- [West Darfur](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/west-darfur-sd04.txt) — 8 localitys
+- [West Kordofan](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/west-kordofan-sd18.txt) — 14 localitys
+- [White Nile](https://github.com/open-admin-data/sudan-administrative-divisions/blob/main/docs/llms-full/white-nile-sd09.txt) — 9 localitys
+
+## Summary
+
+| State | Localitys | 
+|---|---|
+| Abyei PCA | 1 | 
+| Aj Jazirah | 8 | 
+| Blue Nile | 7 | 
+| Central Darfur | 9 | 
+| East Darfur | 9 | 
+| Gedaref | 12 | 
+| Kassala | 11 | 
+| Khartoum | 7 | 
+| North Darfur | 17 | 
+| North Kordofan | 8 | 
+| Northern | 7 | 
+| Red Sea | 10 | 
+| River Nile | 7 | 
+| Sennar | 7 | 
+| South Darfur | 21 | 
+| South Kordofan | 17 | 
+| West Darfur | 8 | 
+| West Kordofan | 14 | 
+| White Nile | 9 | 

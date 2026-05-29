@@ -1,0 +1,45 @@
+{
+  "id": "SD01007",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الخرطوم",
+    "en": "Khartoum",
+    "slug": "khartoum-sd01007"
+  },
+  "code": {
+    "id": "SD01007",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD01",
+    "level": 1,
+    "name": {
+      "local": "الخرطوم",
+      "en": "Khartoum",
+      "slug": "khartoum-sd01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.552",
+    "lon": "32.547"
+  },
+  "metadata": {},
+  "source": {}
+}

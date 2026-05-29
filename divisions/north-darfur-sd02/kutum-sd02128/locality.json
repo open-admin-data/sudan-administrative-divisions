@@ -1,0 +1,45 @@
+{
+  "id": "SD02128",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "كتم",
+    "en": "Kutum",
+    "slug": "kutum-sd02128"
+  },
+  "code": {
+    "id": "SD02128",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.491",
+    "lon": "24.691"
+  },
+  "metadata": {},
+  "source": {}
+}

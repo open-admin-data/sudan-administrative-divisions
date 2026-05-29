@@ -1,0 +1,45 @@
+{
+  "id": "SD04127",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "كلبس",
+    "en": "Kulbus",
+    "slug": "kulbus-sd04127"
+  },
+  "code": {
+    "id": "SD04127",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD04",
+    "level": 1,
+    "name": {
+      "local": "غرب دارفور",
+      "en": "West Darfur",
+      "slug": "west-darfur-sd04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.608",
+    "lon": "22.636"
+  },
+  "metadata": {},
+  "source": {}
+}

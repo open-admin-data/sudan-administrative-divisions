@@ -1,0 +1,45 @@
+{
+  "id": "SD02118",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "السريف",
+    "en": "As Serief",
+    "slug": "as-serief-sd02118"
+  },
+  "code": {
+    "id": "SD02118",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.969",
+    "lon": "23.71"
+  },
+  "metadata": {},
+  "source": {}
+}

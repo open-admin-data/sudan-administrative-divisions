@@ -1,0 +1,45 @@
+{
+  "id": "SD16010",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "شندي",
+    "en": "Shendi",
+    "slug": "shendi-sd16010"
+  },
+  "code": {
+    "id": "SD16010",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD16",
+    "level": 1,
+    "name": {
+      "local": "نهر النيل",
+      "en": "River Nile",
+      "slug": "river-nile-sd16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "16.375",
+    "lon": "33.558"
+  },
+  "metadata": {},
+  "source": {}
+}

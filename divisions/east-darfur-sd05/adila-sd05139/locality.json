@@ -1,0 +1,45 @@
+{
+  "id": "SD05139",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "عديلة",
+    "en": "Adila",
+    "slug": "adila-sd05139"
+  },
+  "code": {
+    "id": "SD05139",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD05",
+    "level": 1,
+    "name": {
+      "local": "شرق دارفور",
+      "en": "East Darfur",
+      "slug": "east-darfur-sd05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.427",
+    "lon": "26.987"
+  },
+  "metadata": {},
+  "source": {}
+}

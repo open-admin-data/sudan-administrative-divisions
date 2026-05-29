@@ -1,0 +1,45 @@
+{
+  "id": "SD08110",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ود الماحي",
+    "en": "Wad Al Mahi",
+    "slug": "wad-al-mahi-sd08110"
+  },
+  "code": {
+    "id": "SD08110",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD08",
+    "level": 1,
+    "name": {
+      "local": "النيل الأزرق",
+      "en": "Blue Nile",
+      "slug": "blue-nile-sd08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.596",
+    "lon": "34.753"
+  },
+  "metadata": {},
+  "source": {}
+}

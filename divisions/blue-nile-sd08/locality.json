@@ -1,0 +1,317 @@
+[
+  {
+    "id": "SD08106",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الكرمك",
+      "en": "Al Kurmuk",
+      "slug": "al-kurmuk-sd08106"
+    },
+    "code": {
+      "id": "SD08106",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD08",
+        "level": 1,
+        "name": {
+          "local": "النيل الأزرق",
+          "en": "Blue Nile",
+          "slug": "blue-nile-sd08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.395",
+      "lon": "34.013"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD08107",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الروصيرص",
+      "en": "Ar Rusayris",
+      "slug": "ar-rusayris-sd08107"
+    },
+    "code": {
+      "id": "SD08107",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD08",
+        "level": 1,
+        "name": {
+          "local": "النيل الأزرق",
+          "en": "Blue Nile",
+          "slug": "blue-nile-sd08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.163",
+      "lon": "34.593"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD08108",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "التضامن - ن ق",
+      "en": "At Tadamon - BN",
+      "slug": "at-tadamon-bn-sd08108"
+    },
+    "code": {
+      "id": "SD08108",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD08",
+        "level": 1,
+        "name": {
+          "local": "النيل الأزرق",
+          "en": "Blue Nile",
+          "slug": "blue-nile-sd08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.584",
+      "lon": "33.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD08104",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "باو",
+      "en": "Baw",
+      "slug": "baw-sd08104"
+    },
+    "code": {
+      "id": "SD08104",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD08",
+        "level": 1,
+        "name": {
+          "local": "النيل الأزرق",
+          "en": "Blue Nile",
+          "slug": "blue-nile-sd08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.162",
+      "lon": "33.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD08105",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الدمازين",
+      "en": "Ed Damazine",
+      "slug": "ed-damazine-sd08105"
+    },
+    "code": {
+      "id": "SD08105",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD08",
+        "level": 1,
+        "name": {
+          "local": "النيل الأزرق",
+          "en": "Blue Nile",
+          "slug": "blue-nile-sd08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.051",
+      "lon": "34.227"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD08109",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "قيسان",
+      "en": "Geisan",
+      "slug": "geisan-sd08109"
+    },
+    "code": {
+      "id": "SD08109",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD08",
+        "level": 1,
+        "name": {
+          "local": "النيل الأزرق",
+          "en": "Blue Nile",
+          "slug": "blue-nile-sd08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.238",
+      "lon": "34.774"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD08110",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ود الماحي",
+      "en": "Wad Al Mahi",
+      "slug": "wad-al-mahi-sd08110"
+    },
+    "code": {
+      "id": "SD08110",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD08",
+        "level": 1,
+        "name": {
+          "local": "النيل الأزرق",
+          "en": "Blue Nile",
+          "slug": "blue-nile-sd08"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.596",
+      "lon": "34.753"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

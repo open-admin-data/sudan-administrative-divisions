@@ -1,0 +1,94 @@
+# South Kordofan — Sudan Administrative Divisions
+
+> 17 localitys
+> Code: SD07
+> Coordinates: 11.229, 30.914
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### العباسية (Abassiya)
+
+Code: SD07090, Coordinates: 12.234, 31.272
+
+
+### أبو جبيهة (Abu Jubayhah)
+
+Code: SD07088, Coordinates: 11.002, 31.875
+
+
+### أبو كرشولا (Abu Kershola)
+
+Code: SD07104, Coordinates: 11.99, 30.768
+
+
+### البرام (Al Buram)
+
+Code: SD07099, Coordinates: 10.59, 29.947
+
+
+### الليري (Al Leri)
+
+Code: SD07105, Coordinates: 10.173, 30.714
+
+
+### القوز (Al Quoz)
+
+Code: SD07094, Coordinates: 12.456, 29.829
+
+
+### الرشاد (Ar Rashad)
+
+Code: SD07093, Coordinates: 11.808, 31.099
+
+
+### الريف الشرقي (Ar Reif Ash Shargi)
+
+Code: SD07097, Coordinates: 11.187, 29.938
+
+
+### التضامن - ج ك (At Tadamon - SK)
+
+Code: SD07106, Coordinates: 12.174, 31.659
+
+
+### دلامي (Delami)
+
+Code: SD07107, Coordinates: 11.647, 30.337
+
+
+### الدلنج (Dilling)
+
+Code: SD07095, Coordinates: 11.953, 29.457
+
+
+### غدير (Ghadeer)
+
+Code: SD07108, Coordinates: 10.645, 31.036
+
+
+### هبيلة - ج ك (Habila - SK)
+
+Code: SD07103, Coordinates: 11.927, 29.957
+
+
+### هيبان (Heiban)
+
+Code: SD07096, Coordinates: 11.147, 30.469
+
+
+### كادقلي (Kadugli)
+
+Code: SD07098, Coordinates: 11.089, 29.565
+
+
+### تلودي (Talawdi)
+
+Code: SD07089, Coordinates: 10.542, 30.437
+
+
+### أم دورين (Um Durein)
+
+Code: SD07091, Coordinates: 10.924, 30.133
+
+

@@ -1,0 +1,29 @@
+{
+  "id": "SD17",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "الشمالية",
+    "en": "Northern",
+    "slug": "northern-sd17"
+  },
+  "code": {
+    "id": "SD17",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.366",
+    "lon": "29.896"
+  },
+  "metadata": {},
+  "source": {}
+}

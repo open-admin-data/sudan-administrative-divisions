@@ -1,0 +1,45 @@
+{
+  "id": "SD13025",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "سودري",
+    "en": "Soudari",
+    "slug": "soudari-sd13025"
+  },
+  "code": {
+    "id": "SD13025",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD13",
+    "level": 1,
+    "name": {
+      "local": "شمال كردفان",
+      "en": "North Kordofan",
+      "slug": "north-kordofan-sd13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD13",
+      "level": 1,
+      "name": {
+        "local": "شمال كردفان",
+        "en": "North Kordofan",
+        "slug": "north-kordofan-sd13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.174",
+    "lon": "28.254"
+  },
+  "metadata": {},
+  "source": {}
+}

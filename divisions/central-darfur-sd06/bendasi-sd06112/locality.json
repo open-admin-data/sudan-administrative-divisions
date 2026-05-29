@@ -1,0 +1,45 @@
+{
+  "id": "SD06112",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "بندسي",
+    "en": "Bendasi",
+    "slug": "bendasi-sd06112"
+  },
+  "code": {
+    "id": "SD06112",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD06",
+    "level": 1,
+    "name": {
+      "local": "وسط دارفور",
+      "en": "Central Darfur",
+      "slug": "central-darfur-sd06"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.051",
+    "lon": "22.934"
+  },
+  "metadata": {},
+  "source": {}
+}

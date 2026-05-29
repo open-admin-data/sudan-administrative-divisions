@@ -1,0 +1,45 @@
+{
+  "id": "SD09049",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "السلام / الراوات",
+    "en": "As Salam / Ar Rawat",
+    "slug": "as-salam-ar-rawat-sd09049"
+  },
+  "code": {
+    "id": "SD09049",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD09",
+    "level": 1,
+    "name": {
+      "local": "النيل الأبيض",
+      "en": "White Nile",
+      "slug": "white-nile-sd09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD09",
+      "level": 1,
+      "name": {
+        "local": "النيل الأبيض",
+        "en": "White Nile",
+        "slug": "white-nile-sd09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.481",
+    "lon": "32.26"
+  },
+  "metadata": {},
+  "source": {}
+}

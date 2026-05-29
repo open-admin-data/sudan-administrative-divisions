@@ -1,0 +1,45 @@
+{
+  "id": "SD17017",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "دنقلا",
+    "en": "Dongola",
+    "slug": "dongola-sd17017"
+  },
+  "code": {
+    "id": "SD17017",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD17",
+    "level": 1,
+    "name": {
+      "local": "الشمالية",
+      "en": "Northern",
+      "slug": "northern-sd17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.239",
+    "lon": "29.736"
+  },
+  "metadata": {},
+  "source": {}
+}

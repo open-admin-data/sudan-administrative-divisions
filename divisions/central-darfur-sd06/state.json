@@ -1,0 +1,29 @@
+{
+  "id": "SD06",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "وسط دارفور",
+    "en": "Central Darfur",
+    "slug": "central-darfur-sd06"
+  },
+  "code": {
+    "id": "SD06",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.308",
+    "lon": "23.234"
+  },
+  "metadata": {},
+  "source": {}
+}

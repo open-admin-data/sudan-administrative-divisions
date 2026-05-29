@@ -1,0 +1,45 @@
+{
+  "id": "SD02114",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الفاشر",
+    "en": "Al Fasher",
+    "slug": "al-fasher-sd02114"
+  },
+  "code": {
+    "id": "SD02114",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.817",
+    "lon": "25.376"
+  },
+  "metadata": {},
+  "source": {}
+}

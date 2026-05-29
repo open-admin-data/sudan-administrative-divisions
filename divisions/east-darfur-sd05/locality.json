@@ -1,0 +1,407 @@
+[
+  {
+    "id": "SD05140",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبو جابرة",
+      "en": "Abu Jabrah",
+      "slug": "abu-jabrah-sd05140"
+    },
+    "code": {
+      "id": "SD05140",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.95",
+      "lon": "26.869"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05155",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبو كارنكا",
+      "en": "Abu Karinka",
+      "slug": "abu-karinka-sd05155"
+    },
+    "code": {
+      "id": "SD05155",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.579",
+      "lon": "26.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05142",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الضعين",
+      "en": "Ad Du'ayn",
+      "slug": "ad-duayn-sd05142"
+    },
+    "code": {
+      "id": "SD05142",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.411",
+      "lon": "26.193"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05139",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "عديلة",
+      "en": "Adila",
+      "slug": "adila-sd05139"
+    },
+    "code": {
+      "id": "SD05139",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.427",
+      "lon": "26.987"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05152",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الفردوس",
+      "en": "Al Firdous",
+      "slug": "al-firdous-sd05152"
+    },
+    "code": {
+      "id": "SD05152",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.897",
+      "lon": "25.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05163",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "عسلاية",
+      "en": "Assalaya",
+      "slug": "assalaya-sd05163"
+    },
+    "code": {
+      "id": "SD05163",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.696",
+      "lon": "26.128"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05160",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "بحر العرب",
+      "en": "Bahr Al Arab",
+      "slug": "bahr-al-arab-sd05160"
+    },
+    "code": {
+      "id": "SD05160",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.419",
+      "lon": "26.706"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05148",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شعيرية",
+      "en": "Shia'ria",
+      "slug": "shiaria-sd05148"
+    },
+    "code": {
+      "id": "SD05148",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.588",
+      "lon": "25.701"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD05165",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "يس",
+      "en": "Yassin",
+      "slug": "yassin-sd05165"
+    },
+    "code": {
+      "id": "SD05165",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD05",
+        "level": 1,
+        "name": {
+          "local": "شرق دارفور",
+          "en": "East Darfur",
+          "slug": "east-darfur-sd05"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.707",
+      "lon": "25.586"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

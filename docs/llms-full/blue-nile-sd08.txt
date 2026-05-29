@@ -1,0 +1,44 @@
+# Blue Nile — Sudan Administrative Divisions
+
+> 7 localitys
+> Code: SD08
+> Coordinates: 11.025, 34.102
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الكرمك (Al Kurmuk)
+
+Code: SD08106, Coordinates: 10.395, 34.013
+
+
+### الروصيرص (Ar Rusayris)
+
+Code: SD08107, Coordinates: 12.163, 34.593
+
+
+### التضامن - ن ق (At Tadamon - BN)
+
+Code: SD08108, Coordinates: 11.584, 33.624
+
+
+### باو (Baw)
+
+Code: SD08104, Coordinates: 11.162, 33.78
+
+
+### الدمازين (Ed Damazine)
+
+Code: SD08105, Coordinates: 12.051, 34.227
+
+
+### قيسان (Geisan)
+
+Code: SD08109, Coordinates: 11.238, 34.774
+
+
+### ود الماحي (Wad Al Mahi)
+
+Code: SD08110, Coordinates: 11.596, 34.753
+
+

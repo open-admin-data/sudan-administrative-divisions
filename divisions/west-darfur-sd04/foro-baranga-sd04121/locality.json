@@ -1,0 +1,45 @@
+{
+  "id": "SD04121",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "فور برنقا",
+    "en": "Foro Baranga",
+    "slug": "foro-baranga-sd04121"
+  },
+  "code": {
+    "id": "SD04121",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD04",
+    "level": 1,
+    "name": {
+      "local": "غرب دارفور",
+      "en": "West Darfur",
+      "slug": "west-darfur-sd04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.244",
+    "lon": "22.6"
+  },
+  "metadata": {},
+  "source": {}
+}

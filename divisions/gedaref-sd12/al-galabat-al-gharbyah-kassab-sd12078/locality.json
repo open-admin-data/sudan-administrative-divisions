@@ -1,0 +1,45 @@
+{
+  "id": "SD12078",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "القلابات الغربية - كساب",
+    "en": "Al Galabat Al Gharbyah - Kassab",
+    "slug": "al-galabat-al-gharbyah-kassab-sd12078"
+  },
+  "code": {
+    "id": "SD12078",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.355",
+    "lon": "35.365"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD07094",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "القوز",
+    "en": "Al Quoz",
+    "slug": "al-quoz-sd07094"
+  },
+  "code": {
+    "id": "SD07094",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD07",
+    "level": 1,
+    "name": {
+      "local": "جنوب كردفان",
+      "en": "South Kordofan",
+      "slug": "south-kordofan-sd07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.456",
+    "lon": "29.829"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "SD16008",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبو حمد",
+      "en": "Abu Hamad",
+      "slug": "abu-hamad-sd16008"
+    },
+    "code": {
+      "id": "SD16008",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD16",
+        "level": 1,
+        "name": {
+          "local": "نهر النيل",
+          "en": "River Nile",
+          "slug": "river-nile-sd16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "20.154",
+      "lon": "33.22"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD16011",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الدامر",
+      "en": "Ad Damar",
+      "slug": "ad-damar-sd16011"
+    },
+    "code": {
+      "id": "SD16011",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD16",
+        "level": 1,
+        "name": {
+          "local": "نهر النيل",
+          "en": "River Nile",
+          "slug": "river-nile-sd16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.108",
+      "lon": "33.942"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD16014",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "البحيرة",
+      "en": "Al Buhaira",
+      "slug": "al-buhaira-sd16014"
+    },
+    "code": {
+      "id": "SD16014",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD16",
+        "level": 1,
+        "name": {
+          "local": "نهر النيل",
+          "en": "River Nile",
+          "slug": "river-nile-sd16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "20.226",
+      "lon": "32.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD16009",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "المتمة",
+      "en": "Al Matama",
+      "slug": "al-matama-sd16009"
+    },
+    "code": {
+      "id": "SD16009",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD16",
+        "level": 1,
+        "name": {
+          "local": "نهر النيل",
+          "en": "River Nile",
+          "slug": "river-nile-sd16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "16.7",
+      "lon": "32.68"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD16012",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "عطبرة",
+      "en": "Atbara",
+      "slug": "atbara-sd16012"
+    },
+    "code": {
+      "id": "SD16012",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD16",
+        "level": 1,
+        "name": {
+          "local": "نهر النيل",
+          "en": "River Nile",
+          "slug": "river-nile-sd16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.893",
+      "lon": "32.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD16013",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "بربر",
+      "en": "Barbar",
+      "slug": "barbar-sd16013"
+    },
+    "code": {
+      "id": "SD16013",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD16",
+        "level": 1,
+        "name": {
+          "local": "نهر النيل",
+          "en": "River Nile",
+          "slug": "river-nile-sd16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.143",
+      "lon": "33.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD16010",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شندي",
+      "en": "Shendi",
+      "slug": "shendi-sd16010"
+    },
+    "code": {
+      "id": "SD16010",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD16",
+        "level": 1,
+        "name": {
+          "local": "نهر النيل",
+          "en": "River Nile",
+          "slug": "river-nile-sd16"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "16.375",
+      "lon": "33.558"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "SD17020",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "مروي",
+    "en": "Merwoe",
+    "slug": "merwoe-sd17020"
+  },
+  "code": {
+    "id": "SD17020",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD17",
+    "level": 1,
+    "name": {
+      "local": "الشمالية",
+      "en": "Northern",
+      "slug": "northern-sd17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.375",
+    "lon": "31.94"
+  },
+  "metadata": {},
+  "source": {}
+}

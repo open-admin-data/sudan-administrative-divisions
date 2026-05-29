@@ -1,0 +1,45 @@
+{
+  "id": "SD14039",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الدالي",
+    "en": "Ad Dali",
+    "slug": "ad-dali-sd14039"
+  },
+  "code": {
+    "id": "SD14039",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD14",
+    "level": 1,
+    "name": {
+      "local": "سنار",
+      "en": "Sennar",
+      "slug": "sennar-sd14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.531",
+    "lon": "33.359"
+  },
+  "metadata": {},
+  "source": {}
+}

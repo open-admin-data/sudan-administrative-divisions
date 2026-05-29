@@ -1,0 +1,94 @@
+# North Darfur — Sudan Administrative Divisions
+
+> 17 localitys
+> Code: SD02
+> Coordinates: 15.912, 25.499
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الفاشر (Al Fasher)
+
+Code: SD02114, Coordinates: 13.817, 25.376
+
+
+### الكومة (Al Koma)
+
+Code: SD02116, Coordinates: 14.121, 27.255
+
+
+### اللعيت (Al Lait)
+
+Code: SD02169, Coordinates: 11.973, 26.7
+
+
+### المالحة (Al Malha)
+
+Code: SD02117, Coordinates: 17.435, 25.748
+
+
+### السريف (As Serief)
+
+Code: SD02118, Coordinates: 13.969, 23.71
+
+
+### الطويشة (At Tawisha)
+
+Code: SD02119, Coordinates: 12.466, 26.596
+
+
+### الطينة (At Tina)
+
+Code: SD02171, Coordinates: 15.059, 23.043
+
+
+### دار السلام (Dar As Salam)
+
+Code: SD02113, Coordinates: 13.23, 25.337
+
+
+### كبكابية (Kebkabiya)
+
+Code: SD02124, Coordinates: 13.613, 24.179
+
+
+### كلمندو (Kelemando)
+
+Code: SD02126, Coordinates: 13.124, 25.939
+
+
+### كرنوي (Kernoi)
+
+Code: SD02168, Coordinates: 14.911, 23.458
+
+
+### كتم (Kutum)
+
+Code: SD02128, Coordinates: 14.491, 24.691
+
+
+### مليط (Melit)
+
+Code: SD02129, Coordinates: 14.204, 26.195
+
+
+### سرف عمرة (Saraf Omra)
+
+Code: SD02133, Coordinates: 13.64, 23.289
+
+
+### طويلة (Tawila)
+
+Code: SD02170, Coordinates: 13.314, 24.903
+
+
+### أم برو (Um Baru)
+
+Code: SD02120, Coordinates: 15.31, 24.208
+
+
+### أم كدادة (Um Kadadah)
+
+Code: SD02136, Coordinates: 13.485, 26.924
+
+

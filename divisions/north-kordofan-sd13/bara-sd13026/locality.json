@@ -1,0 +1,45 @@
+{
+  "id": "SD13026",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "بارا",
+    "en": "Bara",
+    "slug": "bara-sd13026"
+  },
+  "code": {
+    "id": "SD13026",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD13",
+    "level": 1,
+    "name": {
+      "local": "شمال كردفان",
+      "en": "North Kordofan",
+      "slug": "north-kordofan-sd13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD13",
+      "level": 1,
+      "name": {
+        "local": "شمال كردفان",
+        "en": "North Kordofan",
+        "slug": "north-kordofan-sd13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.013",
+    "lon": "31.28"
+  },
+  "metadata": {},
+  "source": {}
+}

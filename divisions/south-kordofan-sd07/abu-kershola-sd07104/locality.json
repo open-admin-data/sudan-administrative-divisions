@@ -1,0 +1,45 @@
+{
+  "id": "SD07104",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أبو كرشولا",
+    "en": "Abu Kershola",
+    "slug": "abu-kershola-sd07104"
+  },
+  "code": {
+    "id": "SD07104",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD07",
+    "level": 1,
+    "name": {
+      "local": "جنوب كردفان",
+      "en": "South Kordofan",
+      "slug": "south-kordofan-sd07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.99",
+    "lon": "30.768"
+  },
+  "metadata": {},
+  "source": {}
+}

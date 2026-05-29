@@ -1,0 +1,45 @@
+{
+  "id": "SD17018",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "القولد",
+    "en": "Al Golid",
+    "slug": "al-golid-sd17018"
+  },
+  "code": {
+    "id": "SD17018",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD17",
+    "level": 1,
+    "name": {
+      "local": "الشمالية",
+      "en": "Northern",
+      "slug": "northern-sd17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.695",
+    "lon": "28.753"
+  },
+  "metadata": {},
+  "source": {}
+}

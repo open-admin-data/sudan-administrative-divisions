@@ -1,0 +1,45 @@
+{
+  "id": "SD18102",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "لقاوة",
+    "en": "Al Lagowa",
+    "slug": "al-lagowa-sd18102"
+  },
+  "code": {
+    "id": "SD18102",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD18",
+    "level": 1,
+    "name": {
+      "local": "غرب كردفان",
+      "en": "West Kordofan",
+      "slug": "west-kordofan-sd18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.305",
+    "lon": "28.967"
+  },
+  "metadata": {},
+  "source": {}
+}

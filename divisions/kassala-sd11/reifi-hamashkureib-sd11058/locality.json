@@ -1,0 +1,45 @@
+{
+  "id": "SD11058",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ريفى همش كوريب",
+    "en": "Reifi Hamashkureib",
+    "slug": "reifi-hamashkureib-sd11058"
+  },
+  "code": {
+    "id": "SD11058",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD11",
+    "level": 1,
+    "name": {
+      "local": "كسلا",
+      "en": "Kassala",
+      "slug": "kassala-sd11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "16.813",
+    "lon": "36.594"
+  },
+  "metadata": {},
+  "source": {}
+}

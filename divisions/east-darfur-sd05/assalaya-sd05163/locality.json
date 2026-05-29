@@ -1,0 +1,45 @@
+{
+  "id": "SD05163",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "عسلاية",
+    "en": "Assalaya",
+    "slug": "assalaya-sd05163"
+  },
+  "code": {
+    "id": "SD05163",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD05",
+    "level": 1,
+    "name": {
+      "local": "شرق دارفور",
+      "en": "East Darfur",
+      "slug": "east-darfur-sd05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.696",
+    "lon": "26.128"
+  },
+  "metadata": {},
+  "source": {}
+}

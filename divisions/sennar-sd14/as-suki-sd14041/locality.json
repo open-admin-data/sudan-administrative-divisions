@@ -1,0 +1,45 @@
+{
+  "id": "SD14041",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "السوكي",
+    "en": "As Suki",
+    "slug": "as-suki-sd14041"
+  },
+  "code": {
+    "id": "SD14041",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD14",
+    "level": 1,
+    "name": {
+      "local": "سنار",
+      "en": "Sennar",
+      "slug": "sennar-sd14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.993",
+    "lon": "34.112"
+  },
+  "metadata": {},
+  "source": {}
+}

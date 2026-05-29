@@ -1,0 +1,45 @@
+{
+  "id": "SD02117",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "المالحة",
+    "en": "Al Malha",
+    "slug": "al-malha-sd02117"
+  },
+  "code": {
+    "id": "SD02117",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.435",
+    "lon": "25.748"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,29 @@
+{
+  "id": "SD08",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "النيل الأزرق",
+    "en": "Blue Nile",
+    "slug": "blue-nile-sd08"
+  },
+  "code": {
+    "id": "SD08",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.025",
+    "lon": "34.102"
+  },
+  "metadata": {},
+  "source": {}
+}

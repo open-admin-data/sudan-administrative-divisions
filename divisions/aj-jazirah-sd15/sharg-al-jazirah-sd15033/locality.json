@@ -1,0 +1,45 @@
+{
+  "id": "SD15033",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "شرق الجزيرة",
+    "en": "Sharg Al Jazirah",
+    "slug": "sharg-al-jazirah-sd15033"
+  },
+  "code": {
+    "id": "SD15033",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD15",
+    "level": 1,
+    "name": {
+      "local": "الجزيرة",
+      "en": "Aj Jazirah",
+      "slug": "aj-jazirah-sd15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.016",
+    "lon": "33.668"
+  },
+  "metadata": {},
+  "source": {}
+}

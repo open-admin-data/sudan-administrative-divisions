@@ -1,0 +1,45 @@
+{
+  "id": "SD03161",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "برام",
+    "en": "Buram",
+    "slug": "buram-sd03161"
+  },
+  "code": {
+    "id": "SD03161",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD03",
+    "level": 1,
+    "name": {
+      "local": "جنوب دارفور",
+      "en": "South Darfur",
+      "slug": "south-darfur-sd03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.762",
+    "lon": "25.063"
+  },
+  "metadata": {},
+  "source": {}
+}

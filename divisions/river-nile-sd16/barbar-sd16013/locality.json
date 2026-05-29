@@ -1,0 +1,45 @@
+{
+  "id": "SD16013",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "بربر",
+    "en": "Barbar",
+    "slug": "barbar-sd16013"
+  },
+  "code": {
+    "id": "SD16013",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD16",
+    "level": 1,
+    "name": {
+      "local": "نهر النيل",
+      "en": "River Nile",
+      "slug": "river-nile-sd16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.143",
+    "lon": "33.863"
+  },
+  "metadata": {},
+  "source": {}
+}

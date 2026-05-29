@@ -1,0 +1,49 @@
+# North Kordofan — Sudan Administrative Divisions
+
+> 8 localitys
+> Code: SD13
+> Coordinates: 14.389, 29.437
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الرهد (Ar Rahad)
+
+Code: SD13030, Coordinates: 12.809, 30.6
+
+
+### بارا (Bara)
+
+Code: SD13026, Coordinates: 14.013, 31.28
+
+
+### جبرة الشيخ (Gebrat Al Sheikh)
+
+Code: SD13027, Coordinates: 15.361, 30.922
+
+
+### غرب بارا (Gharb Bara)
+
+Code: SD13029, Coordinates: 13.96, 29.6
+
+
+### شيكان (Sheikan)
+
+Code: SD13024, Coordinates: 13.035, 30.032
+
+
+### سودري (Soudari)
+
+Code: SD13025, Coordinates: 15.174, 28.254
+
+
+### أم دم حاج أحمد (Um Dam Haj Ahmed)
+
+Code: SD13028, Coordinates: 13.718, 30.881
+
+
+### أم روابة (Um Rawaba)
+
+Code: SD13023, Coordinates: 13.161, 31.406
+
+

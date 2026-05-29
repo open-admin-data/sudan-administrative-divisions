@@ -1,0 +1,45 @@
+{
+  "id": "SD18086",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "السلام - غ ك",
+    "en": "As Salam - WK",
+    "slug": "as-salam-wk-sd18086"
+  },
+  "code": {
+    "id": "SD18086",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD18",
+    "level": 1,
+    "name": {
+      "local": "غرب كردفان",
+      "en": "West Kordofan",
+      "slug": "west-kordofan-sd18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.304",
+    "lon": "28.158"
+  },
+  "metadata": {},
+  "source": {}
+}

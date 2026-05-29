@@ -1,0 +1,44 @@
+# River Nile — Sudan Administrative Divisions
+
+> 7 localitys
+> Code: SD16
+> Coordinates: 18.835, 33.123
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### أبو حمد (Abu Hamad)
+
+Code: SD16008, Coordinates: 20.154, 33.22
+
+
+### الدامر (Ad Damar)
+
+Code: SD16011, Coordinates: 17.108, 33.942
+
+
+### البحيرة (Al Buhaira)
+
+Code: SD16014, Coordinates: 20.226, 32.577
+
+
+### المتمة (Al Matama)
+
+Code: SD16009, Coordinates: 16.7, 32.68
+
+
+### عطبرة (Atbara)
+
+Code: SD16012, Coordinates: 17.893, 32.832
+
+
+### بربر (Barbar)
+
+Code: SD16013, Coordinates: 18.143, 33.863
+
+
+### شندي (Shendi)
+
+Code: SD16010, Coordinates: 16.375, 33.558
+
+

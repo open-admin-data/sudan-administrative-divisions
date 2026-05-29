@@ -1,0 +1,767 @@
+[
+  {
+    "id": "SD02114",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الفاشر",
+      "en": "Al Fasher",
+      "slug": "al-fasher-sd02114"
+    },
+    "code": {
+      "id": "SD02114",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.817",
+      "lon": "25.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02116",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الكومة",
+      "en": "Al Koma",
+      "slug": "al-koma-sd02116"
+    },
+    "code": {
+      "id": "SD02116",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.121",
+      "lon": "27.255"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02169",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "اللعيت",
+      "en": "Al Lait",
+      "slug": "al-lait-sd02169"
+    },
+    "code": {
+      "id": "SD02169",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.973",
+      "lon": "26.7"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02117",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "المالحة",
+      "en": "Al Malha",
+      "slug": "al-malha-sd02117"
+    },
+    "code": {
+      "id": "SD02117",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.435",
+      "lon": "25.748"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02118",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "السريف",
+      "en": "As Serief",
+      "slug": "as-serief-sd02118"
+    },
+    "code": {
+      "id": "SD02118",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.969",
+      "lon": "23.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02119",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الطويشة",
+      "en": "At Tawisha",
+      "slug": "at-tawisha-sd02119"
+    },
+    "code": {
+      "id": "SD02119",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.466",
+      "lon": "26.596"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02171",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الطينة",
+      "en": "At Tina",
+      "slug": "at-tina-sd02171"
+    },
+    "code": {
+      "id": "SD02171",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.059",
+      "lon": "23.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02113",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "دار السلام",
+      "en": "Dar As Salam",
+      "slug": "dar-as-salam-sd02113"
+    },
+    "code": {
+      "id": "SD02113",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.23",
+      "lon": "25.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02124",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كبكابية",
+      "en": "Kebkabiya",
+      "slug": "kebkabiya-sd02124"
+    },
+    "code": {
+      "id": "SD02124",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.613",
+      "lon": "24.179"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02126",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كلمندو",
+      "en": "Kelemando",
+      "slug": "kelemando-sd02126"
+    },
+    "code": {
+      "id": "SD02126",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.124",
+      "lon": "25.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02168",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كرنوي",
+      "en": "Kernoi",
+      "slug": "kernoi-sd02168"
+    },
+    "code": {
+      "id": "SD02168",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.911",
+      "lon": "23.458"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02128",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كتم",
+      "en": "Kutum",
+      "slug": "kutum-sd02128"
+    },
+    "code": {
+      "id": "SD02128",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.491",
+      "lon": "24.691"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02129",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "مليط",
+      "en": "Melit",
+      "slug": "melit-sd02129"
+    },
+    "code": {
+      "id": "SD02129",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.204",
+      "lon": "26.195"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02133",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "سرف عمرة",
+      "en": "Saraf Omra",
+      "slug": "saraf-omra-sd02133"
+    },
+    "code": {
+      "id": "SD02133",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.64",
+      "lon": "23.289"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02170",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "طويلة",
+      "en": "Tawila",
+      "slug": "tawila-sd02170"
+    },
+    "code": {
+      "id": "SD02170",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.314",
+      "lon": "24.903"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02120",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أم برو",
+      "en": "Um Baru",
+      "slug": "um-baru-sd02120"
+    },
+    "code": {
+      "id": "SD02120",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.31",
+      "lon": "24.208"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD02136",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أم كدادة",
+      "en": "Um Kadadah",
+      "slug": "um-kadadah-sd02136"
+    },
+    "code": {
+      "id": "SD02136",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD02",
+        "level": 1,
+        "name": {
+          "local": "شمال دارفور",
+          "en": "North Darfur",
+          "slug": "north-darfur-sd02"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.485",
+      "lon": "26.924"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

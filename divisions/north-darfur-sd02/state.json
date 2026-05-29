@@ -1,0 +1,29 @@
+{
+  "id": "SD02",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "شمال دارفور",
+    "en": "North Darfur",
+    "slug": "north-darfur-sd02"
+  },
+  "code": {
+    "id": "SD02",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.912",
+    "lon": "25.499"
+  },
+  "metadata": {},
+  "source": {}
+}

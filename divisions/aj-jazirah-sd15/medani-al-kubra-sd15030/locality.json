@@ -1,0 +1,45 @@
+{
+  "id": "SD15030",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "مدني الكبري",
+    "en": "Medani Al Kubra",
+    "slug": "medani-al-kubra-sd15030"
+  },
+  "code": {
+    "id": "SD15030",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD15",
+    "level": 1,
+    "name": {
+      "local": "الجزيرة",
+      "en": "Aj Jazirah",
+      "slug": "aj-jazirah-sd15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.33",
+    "lon": "33.63"
+  },
+  "metadata": {},
+  "source": {}
+}

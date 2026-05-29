@@ -1,0 +1,59 @@
+# Red Sea — Sudan Administrative Divisions
+
+> 10 localitys
+> Code: SD10
+> Coordinates: 20.074, 35.413
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### عقيق (Agig)
+
+Code: SD10072, Coordinates: 17.867, 38.015
+
+
+### القنب (Al Ganab)
+
+Code: SD10069, Coordinates: 19.327, 35.036
+
+
+### درديب (Dordieb)
+
+Code: SD10063, Coordinates: 17.497, 35.819
+
+
+### حلايب (Hala&#39;ib)
+
+Code: SD10066, Coordinates: 21.587, 36.517
+
+
+### هيا (Haya)
+
+Code: SD10070, Coordinates: 17.971, 35.349
+
+
+### جبيت المعادن (Jubayt Elma&#39;aadin)
+
+Code: SD10067, Coordinates: 21.157, 34.911
+
+
+### بورتسودان (Port Sudan)
+
+Code: SD10064, Coordinates: 19.495, 37.205
+
+
+### سواكن (Sawakin)
+
+Code: SD10068, Coordinates: 19.026, 37.24
+
+
+### سنكات (Sinkat)
+
+Code: SD10071, Coordinates: 18.902, 36.601
+
+
+### طوكر (Tawkar)
+
+Code: SD10065, Coordinates: 17.937, 37.265
+
+

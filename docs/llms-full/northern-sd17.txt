@@ -1,0 +1,44 @@
+# Northern — Sudan Administrative Divisions
+
+> 7 localitys
+> Code: SD17
+> Coordinates: 19.366, 29.896
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الدبة (Ad Dabbah)
+
+Code: SD17019, Coordinates: 17.534, 30.838
+
+
+### البرقيق (Al Burgaig)
+
+Code: SD17016, Coordinates: 19.551, 30.616
+
+
+### القولد (Al Golid)
+
+Code: SD17018, Coordinates: 17.695, 28.753
+
+
+### دلقو (Delgo)
+
+Code: SD17015, Coordinates: 20.091, 28.67
+
+
+### دنقلا (Dongola)
+
+Code: SD17017, Coordinates: 19.239, 29.736
+
+
+### حلفا (Halfa)
+
+Code: SD17014, Coordinates: 21.408, 28.698
+
+
+### مروي (Merwoe)
+
+Code: SD17020, Coordinates: 18.375, 31.94
+
+

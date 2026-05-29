@@ -1,0 +1,45 @@
+{
+  "id": "SD10066",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "حلايب",
+    "en": "Hala'ib",
+    "slug": "halaib-sd10066"
+  },
+  "code": {
+    "id": "SD10066",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD10",
+    "level": 1,
+    "name": {
+      "local": "البحر الأحمر",
+      "en": "Red Sea",
+      "slug": "red-sea-sd10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD10",
+      "level": 1,
+      "name": {
+        "local": "البحر الأحمر",
+        "en": "Red Sea",
+        "slug": "red-sea-sd10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "21.587",
+    "lon": "36.517"
+  },
+  "metadata": {},
+  "source": {}
+}

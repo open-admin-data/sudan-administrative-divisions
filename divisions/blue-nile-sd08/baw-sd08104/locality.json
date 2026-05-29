@@ -1,0 +1,45 @@
+{
+  "id": "SD08104",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "باو",
+    "en": "Baw",
+    "slug": "baw-sd08104"
+  },
+  "code": {
+    "id": "SD08104",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD08",
+    "level": 1,
+    "name": {
+      "local": "النيل الأزرق",
+      "en": "Blue Nile",
+      "slug": "blue-nile-sd08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.162",
+    "lon": "33.78"
+  },
+  "metadata": {},
+  "source": {}
+}

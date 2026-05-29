@@ -1,0 +1,45 @@
+{
+  "id": "SD03162",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "بليل",
+    "en": "Beliel",
+    "slug": "beliel-sd03162"
+  },
+  "code": {
+    "id": "SD03162",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD03",
+    "level": 1,
+    "name": {
+      "local": "جنوب دارفور",
+      "en": "South Darfur",
+      "slug": "south-darfur-sd03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.914",
+    "lon": "25.105"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD18104",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الأضية",
+    "en": "Al Idia",
+    "slug": "al-idia-sd18104"
+  },
+  "code": {
+    "id": "SD18104",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD18",
+    "level": 1,
+    "name": {
+      "local": "غرب كردفان",
+      "en": "West Kordofan",
+      "slug": "west-kordofan-sd18"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.925",
+    "lon": "27.786"
+  },
+  "metadata": {},
+  "source": {}
+}

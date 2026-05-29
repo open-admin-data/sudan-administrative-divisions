@@ -1,0 +1,64 @@
+# Kassala — Sudan Administrative Divisions
+
+> 11 localitys
+> Code: SD11
+> Coordinates: 15.71, 35.536
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### حلفا الجديدة (Halfa Aj Jadeedah)
+
+Code: SD11052, Coordinates: 15.564, 35.557
+
+
+### مدينة كسلا (Madeinat Kassala)
+
+Code: SD11053, Coordinates: 15.434, 36.372
+
+
+### ريفى أروما (Reifi Aroma)
+
+Code: SD11055, Coordinates: 15.735, 35.962
+
+
+### ريفى غرب كسلا (Reifi Gharb Kassala)
+
+Code: SD11054, Coordinates: 15.293, 36.112
+
+
+### ريفى همش كوريب (Reifi Hamashkureib)
+
+Code: SD11058, Coordinates: 16.813, 36.594
+
+
+### ريفى كسلا (Reifi Kassla)
+
+Code: SD11056, Coordinates: 15.262, 36.428
+
+
+### ريفى خشم القربة (Reifi Khashm Elgirba)
+
+Code: SD11060, Coordinates: 15.581, 34.935
+
+
+### ريفى نهر عطبرة (Reifi Nahr Atbara)
+
+Code: SD11062, Coordinates: 15.724, 35.398
+
+
+### ريفى شمال الدلتا (Reifi Shamal Ad Delta)
+
+Code: SD11057, Coordinates: 16.583, 35.97
+
+
+### ريفى تلكوك (Reifi Telkok)
+
+Code: SD11059, Coordinates: 16.154, 36.639
+
+
+### ريفى ود الحليو (Reifi Wad Elhilaiw)
+
+Code: SD11061, Coordinates: 14.607, 36.193
+
+

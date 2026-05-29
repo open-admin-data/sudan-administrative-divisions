@@ -1,0 +1,45 @@
+{
+  "id": "SD03172",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "دمسو",
+    "en": "Damso",
+    "slug": "damso-sd03172"
+  },
+  "code": {
+    "id": "SD03172",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD03",
+    "level": 1,
+    "name": {
+      "local": "جنوب دارفور",
+      "en": "South Darfur",
+      "slug": "south-darfur-sd03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.755",
+    "lon": "24.473"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD01002",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أمبدة",
+    "en": "Um Bada",
+    "slug": "um-bada-sd01002"
+  },
+  "code": {
+    "id": "SD01002",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD01",
+    "level": 1,
+    "name": {
+      "local": "الخرطوم",
+      "en": "Khartoum",
+      "slug": "khartoum-sd01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "16.128",
+    "lon": "31.897"
+  },
+  "metadata": {},
+  "source": {}
+}

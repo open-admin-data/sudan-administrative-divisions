@@ -1,0 +1,45 @@
+{
+  "id": "SD12081",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "وسط القضارف",
+    "en": "Wasat Al Gedaref",
+    "slug": "wasat-al-gedaref-sd12081"
+  },
+  "code": {
+    "id": "SD12081",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.152",
+    "lon": "34.995"
+  },
+  "metadata": {},
+  "source": {}
+}

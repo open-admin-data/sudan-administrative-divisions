@@ -1,0 +1,45 @@
+{
+  "id": "SD09044",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الدويم",
+    "en": "Ad Diwaim",
+    "slug": "ad-diwaim-sd09044"
+  },
+  "code": {
+    "id": "SD09044",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD09",
+    "level": 1,
+    "name": {
+      "local": "النيل الأبيض",
+      "en": "White Nile",
+      "slug": "white-nile-sd09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD09",
+      "level": 1,
+      "name": {
+        "local": "النيل الأبيض",
+        "en": "White Nile",
+        "slug": "white-nile-sd09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.944",
+    "lon": "31.999"
+  },
+  "metadata": {},
+  "source": {}
+}

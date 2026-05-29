@@ -1,0 +1,29 @@
+{
+  "id": "SD13",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "شمال كردفان",
+    "en": "North Kordofan",
+    "slug": "north-kordofan-sd13"
+  },
+  "code": {
+    "id": "SD13",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.389",
+    "lon": "29.437"
+  },
+  "metadata": {},
+  "source": {}
+}

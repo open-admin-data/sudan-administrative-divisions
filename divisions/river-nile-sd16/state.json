@@ -1,0 +1,29 @@
+{
+  "id": "SD16",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "نهر النيل",
+    "en": "River Nile",
+    "slug": "river-nile-sd16"
+  },
+  "code": {
+    "id": "SD16",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "18.835",
+    "lon": "33.123"
+  },
+  "metadata": {},
+  "source": {}
+}

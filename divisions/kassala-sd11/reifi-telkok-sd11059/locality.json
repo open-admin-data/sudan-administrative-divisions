@@ -1,0 +1,45 @@
+{
+  "id": "SD11059",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ريفى تلكوك",
+    "en": "Reifi Telkok",
+    "slug": "reifi-telkok-sd11059"
+  },
+  "code": {
+    "id": "SD11059",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD11",
+    "level": 1,
+    "name": {
+      "local": "كسلا",
+      "en": "Kassala",
+      "slug": "kassala-sd11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "16.154",
+    "lon": "36.639"
+  },
+  "metadata": {},
+  "source": {}
+}

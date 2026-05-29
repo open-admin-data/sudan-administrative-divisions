@@ -1,0 +1,45 @@
+{
+  "id": "SD15034",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الحصاحيصا",
+    "en": "Al Hasahisa",
+    "slug": "al-hasahisa-sd15034"
+  },
+  "code": {
+    "id": "SD15034",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD15",
+    "level": 1,
+    "name": {
+      "local": "الجزيرة",
+      "en": "Aj Jazirah",
+      "slug": "aj-jazirah-sd15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.812",
+    "lon": "32.922"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD17019",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الدبة",
+    "en": "Ad Dabbah",
+    "slug": "ad-dabbah-sd17019"
+  },
+  "code": {
+    "id": "SD17019",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD17",
+    "level": 1,
+    "name": {
+      "local": "الشمالية",
+      "en": "Northern",
+      "slug": "northern-sd17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.534",
+    "lon": "30.838"
+  },
+  "metadata": {},
+  "source": {}
+}

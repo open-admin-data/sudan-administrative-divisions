@@ -1,0 +1,29 @@
+{
+  "id": "SD18",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "غرب كردفان",
+    "en": "West Kordofan",
+    "slug": "west-kordofan-sd18"
+  },
+  "code": {
+    "id": "SD18",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.869",
+    "lon": "28.221"
+  },
+  "metadata": {},
+  "source": {}
+}

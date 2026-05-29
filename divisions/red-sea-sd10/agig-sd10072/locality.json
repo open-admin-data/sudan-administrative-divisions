@@ -1,0 +1,45 @@
+{
+  "id": "SD10072",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "عقيق",
+    "en": "Agig",
+    "slug": "agig-sd10072"
+  },
+  "code": {
+    "id": "SD10072",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD10",
+    "level": 1,
+    "name": {
+      "local": "البحر الأحمر",
+      "en": "Red Sea",
+      "slug": "red-sea-sd10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD10",
+      "level": 1,
+      "name": {
+        "local": "البحر الأحمر",
+        "en": "Red Sea",
+        "slug": "red-sea-sd10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.867",
+    "lon": "38.015"
+  },
+  "metadata": {},
+  "source": {}
+}

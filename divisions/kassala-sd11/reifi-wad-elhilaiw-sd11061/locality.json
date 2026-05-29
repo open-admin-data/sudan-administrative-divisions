@@ -1,0 +1,45 @@
+{
+  "id": "SD11061",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ريفى ود الحليو",
+    "en": "Reifi Wad Elhilaiw",
+    "slug": "reifi-wad-elhilaiw-sd11061"
+  },
+  "code": {
+    "id": "SD11061",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD11",
+    "level": 1,
+    "name": {
+      "local": "كسلا",
+      "en": "Kassala",
+      "slug": "kassala-sd11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.607",
+    "lon": "36.193"
+  },
+  "metadata": {},
+  "source": {}
+}

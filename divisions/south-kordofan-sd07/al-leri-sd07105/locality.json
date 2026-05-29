@@ -1,0 +1,45 @@
+{
+  "id": "SD07105",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الليري",
+    "en": "Al Leri",
+    "slug": "al-leri-sd07105"
+  },
+  "code": {
+    "id": "SD07105",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD07",
+    "level": 1,
+    "name": {
+      "local": "جنوب كردفان",
+      "en": "South Kordofan",
+      "slug": "south-kordofan-sd07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.173",
+    "lon": "30.714"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD12077",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "باسندة",
+    "en": "Basundah",
+    "slug": "basundah-sd12077"
+  },
+  "code": {
+    "id": "SD12077",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.923",
+    "lon": "35.826"
+  },
+  "metadata": {},
+  "source": {}
+}

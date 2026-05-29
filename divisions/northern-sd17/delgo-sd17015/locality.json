@@ -1,0 +1,45 @@
+{
+  "id": "SD17015",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "دلقو",
+    "en": "Delgo",
+    "slug": "delgo-sd17015"
+  },
+  "code": {
+    "id": "SD17015",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD17",
+    "level": 1,
+    "name": {
+      "local": "الشمالية",
+      "en": "Northern",
+      "slug": "northern-sd17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "20.091",
+    "lon": "28.67"
+  },
+  "metadata": {},
+  "source": {}
+}

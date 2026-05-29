@@ -1,0 +1,29 @@
+{
+  "id": "SD11",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "كسلا",
+    "en": "Kassala",
+    "slug": "kassala-sd11"
+  },
+  "code": {
+    "id": "SD11",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 11
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.71",
+    "lon": "35.536"
+  },
+  "metadata": {},
+  "source": {}
+}

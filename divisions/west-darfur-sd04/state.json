@@ -1,0 +1,29 @@
+{
+  "id": "SD04",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "غرب دارفور",
+    "en": "West Darfur",
+    "slug": "west-darfur-sd04"
+  },
+  "code": {
+    "id": "SD04",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.503",
+    "lon": "22.71"
+  },
+  "metadata": {},
+  "source": {}
+}

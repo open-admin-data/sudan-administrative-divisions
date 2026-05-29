@@ -1,0 +1,45 @@
+{
+  "id": "SD09050",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "القطينة",
+    "en": "Al Gitaina",
+    "slug": "al-gitaina-sd09050"
+  },
+  "code": {
+    "id": "SD09050",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD09",
+    "level": 1,
+    "name": {
+      "local": "النيل الأبيض",
+      "en": "White Nile",
+      "slug": "white-nile-sd09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD09",
+      "level": 1,
+      "name": {
+        "local": "النيل الأبيض",
+        "en": "White Nile",
+        "slug": "white-nile-sd09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.396",
+    "lon": "32.285"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,317 @@
+[
+  {
+    "id": "SD17019",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الدبة",
+      "en": "Ad Dabbah",
+      "slug": "ad-dabbah-sd17019"
+    },
+    "code": {
+      "id": "SD17019",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD17",
+        "level": 1,
+        "name": {
+          "local": "الشمالية",
+          "en": "Northern",
+          "slug": "northern-sd17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.534",
+      "lon": "30.838"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD17016",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "البرقيق",
+      "en": "Al Burgaig",
+      "slug": "al-burgaig-sd17016"
+    },
+    "code": {
+      "id": "SD17016",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD17",
+        "level": 1,
+        "name": {
+          "local": "الشمالية",
+          "en": "Northern",
+          "slug": "northern-sd17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.551",
+      "lon": "30.616"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD17018",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "القولد",
+      "en": "Al Golid",
+      "slug": "al-golid-sd17018"
+    },
+    "code": {
+      "id": "SD17018",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD17",
+        "level": 1,
+        "name": {
+          "local": "الشمالية",
+          "en": "Northern",
+          "slug": "northern-sd17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "17.695",
+      "lon": "28.753"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD17015",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "دلقو",
+      "en": "Delgo",
+      "slug": "delgo-sd17015"
+    },
+    "code": {
+      "id": "SD17015",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD17",
+        "level": 1,
+        "name": {
+          "local": "الشمالية",
+          "en": "Northern",
+          "slug": "northern-sd17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "20.091",
+      "lon": "28.67"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD17017",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "دنقلا",
+      "en": "Dongola",
+      "slug": "dongola-sd17017"
+    },
+    "code": {
+      "id": "SD17017",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD17",
+        "level": 1,
+        "name": {
+          "local": "الشمالية",
+          "en": "Northern",
+          "slug": "northern-sd17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "19.239",
+      "lon": "29.736"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD17014",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "حلفا",
+      "en": "Halfa",
+      "slug": "halfa-sd17014"
+    },
+    "code": {
+      "id": "SD17014",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD17",
+        "level": 1,
+        "name": {
+          "local": "الشمالية",
+          "en": "Northern",
+          "slug": "northern-sd17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "21.408",
+      "lon": "28.698"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD17020",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "مروي",
+      "en": "Merwoe",
+      "slug": "merwoe-sd17020"
+    },
+    "code": {
+      "id": "SD17020",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD17",
+        "level": 1,
+        "name": {
+          "local": "الشمالية",
+          "en": "Northern",
+          "slug": "northern-sd17"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "18.375",
+      "lon": "31.94"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

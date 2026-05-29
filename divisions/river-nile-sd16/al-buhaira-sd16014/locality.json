@@ -1,0 +1,45 @@
+{
+  "id": "SD16014",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "البحيرة",
+    "en": "Al Buhaira",
+    "slug": "al-buhaira-sd16014"
+  },
+  "code": {
+    "id": "SD16014",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD16",
+    "level": 1,
+    "name": {
+      "local": "نهر النيل",
+      "en": "River Nile",
+      "slug": "river-nile-sd16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "20.226",
+    "lon": "32.577"
+  },
+  "metadata": {},
+  "source": {}
+}

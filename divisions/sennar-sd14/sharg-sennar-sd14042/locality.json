@@ -1,0 +1,45 @@
+{
+  "id": "SD14042",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "شرق سنار",
+    "en": "Sharg Sennar",
+    "slug": "sharg-sennar-sd14042"
+  },
+  "code": {
+    "id": "SD14042",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD14",
+    "level": 1,
+    "name": {
+      "local": "سنار",
+      "en": "Sennar",
+      "slug": "sennar-sd14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.745",
+    "lon": "33.866"
+  },
+  "metadata": {},
+  "source": {}
+}

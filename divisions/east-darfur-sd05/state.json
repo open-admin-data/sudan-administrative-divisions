@@ -1,0 +1,29 @@
+{
+  "id": "SD05",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "شرق دارفور",
+    "en": "East Darfur",
+    "slug": "east-darfur-sd05"
+  },
+  "code": {
+    "id": "SD05",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.23",
+    "lon": "26.397"
+  },
+  "metadata": {},
+  "source": {}
+}

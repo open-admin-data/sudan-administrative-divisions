@@ -1,0 +1,45 @@
+{
+  "id": "SD10064",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "بورتسودان",
+    "en": "Port Sudan",
+    "slug": "port-sudan-sd10064"
+  },
+  "code": {
+    "id": "SD10064",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD10",
+    "level": 1,
+    "name": {
+      "local": "البحر الأحمر",
+      "en": "Red Sea",
+      "slug": "red-sea-sd10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD10",
+      "level": 1,
+      "name": {
+        "local": "البحر الأحمر",
+        "en": "Red Sea",
+        "slug": "red-sea-sd10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.495",
+    "lon": "37.205"
+  },
+  "metadata": {},
+  "source": {}
+}

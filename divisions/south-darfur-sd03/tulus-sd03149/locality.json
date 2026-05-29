@@ -1,0 +1,45 @@
+{
+  "id": "SD03149",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "تلس",
+    "en": "Tulus",
+    "slug": "tulus-sd03149"
+  },
+  "code": {
+    "id": "SD03149",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD03",
+    "level": 1,
+    "name": {
+      "local": "جنوب دارفور",
+      "en": "South Darfur",
+      "slug": "south-darfur-sd03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.262",
+    "lon": "25.004"
+  },
+  "metadata": {},
+  "source": {}
+}

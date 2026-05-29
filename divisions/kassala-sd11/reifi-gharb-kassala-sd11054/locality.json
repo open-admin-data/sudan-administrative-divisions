@@ -1,0 +1,45 @@
+{
+  "id": "SD11054",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ريفى غرب كسلا",
+    "en": "Reifi Gharb Kassala",
+    "slug": "reifi-gharb-kassala-sd11054"
+  },
+  "code": {
+    "id": "SD11054",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD11",
+    "level": 1,
+    "name": {
+      "local": "كسلا",
+      "en": "Kassala",
+      "slug": "kassala-sd11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.293",
+    "lon": "36.112"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD05160",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "بحر العرب",
+    "en": "Bahr Al Arab",
+    "slug": "bahr-al-arab-sd05160"
+  },
+  "code": {
+    "id": "SD05160",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD05",
+    "level": 1,
+    "name": {
+      "local": "شرق دارفور",
+      "en": "East Darfur",
+      "slug": "east-darfur-sd05"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD05",
+      "level": 1,
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.419",
+    "lon": "26.706"
+  },
+  "metadata": {},
+  "source": {}
+}

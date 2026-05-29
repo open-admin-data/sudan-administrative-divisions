@@ -1,0 +1,45 @@
+{
+  "id": "SD17014",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "حلفا",
+    "en": "Halfa",
+    "slug": "halfa-sd17014"
+  },
+  "code": {
+    "id": "SD17014",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD17",
+    "level": 1,
+    "name": {
+      "local": "الشمالية",
+      "en": "Northern",
+      "slug": "northern-sd17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "21.408",
+    "lon": "28.698"
+  },
+  "metadata": {},
+  "source": {}
+}

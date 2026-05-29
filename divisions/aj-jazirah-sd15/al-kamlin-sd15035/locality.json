@@ -1,0 +1,45 @@
+{
+  "id": "SD15035",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الكاملين",
+    "en": "Al Kamlin",
+    "slug": "al-kamlin-sd15035"
+  },
+  "code": {
+    "id": "SD15035",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD15",
+    "level": 1,
+    "name": {
+      "local": "الجزيرة",
+      "en": "Aj Jazirah",
+      "slug": "aj-jazirah-sd15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.144",
+    "lon": "32.907"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD12073",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "البطانة",
+    "en": "Al Butanah",
+    "slug": "al-butanah-sd12073"
+  },
+  "code": {
+    "id": "SD12073",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.009",
+    "lon": "34.816"
+  },
+  "metadata": {},
+  "source": {}
+}

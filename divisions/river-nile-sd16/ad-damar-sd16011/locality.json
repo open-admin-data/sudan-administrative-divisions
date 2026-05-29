@@ -1,0 +1,45 @@
+{
+  "id": "SD16011",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الدامر",
+    "en": "Ad Damar",
+    "slug": "ad-damar-sd16011"
+  },
+  "code": {
+    "id": "SD16011",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD16",
+    "level": 1,
+    "name": {
+      "local": "نهر النيل",
+      "en": "River Nile",
+      "slug": "river-nile-sd16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.108",
+    "lon": "33.942"
+  },
+  "metadata": {},
+  "source": {}
+}

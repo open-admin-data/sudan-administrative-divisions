@@ -1,0 +1,45 @@
+{
+  "id": "SD14043",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "سنجة",
+    "en": "Sinja",
+    "slug": "sinja-sd14043"
+  },
+  "code": {
+    "id": "SD14043",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD14",
+    "level": 1,
+    "name": {
+      "local": "سنار",
+      "en": "Sennar",
+      "slug": "sennar-sd14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.129",
+    "lon": "33.787"
+  },
+  "metadata": {},
+  "source": {}
+}

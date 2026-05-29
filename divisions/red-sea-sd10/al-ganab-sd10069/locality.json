@@ -1,0 +1,45 @@
+{
+  "id": "SD10069",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "القنب",
+    "en": "Al Ganab",
+    "slug": "al-ganab-sd10069"
+  },
+  "code": {
+    "id": "SD10069",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD10",
+    "level": 1,
+    "name": {
+      "local": "البحر الأحمر",
+      "en": "Red Sea",
+      "slug": "red-sea-sd10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD10",
+      "level": 1,
+      "name": {
+        "local": "البحر الأحمر",
+        "en": "Red Sea",
+        "slug": "red-sea-sd10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.327",
+    "lon": "35.036"
+  },
+  "metadata": {},
+  "source": {}
+}

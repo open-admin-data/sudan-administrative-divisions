@@ -1,0 +1,54 @@
+# White Nile — Sudan Administrative Divisions
+
+> 9 localitys
+> Code: SD09
+> Coordinates: 13.59, 32.352
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الدويم (Ad Diwaim)
+
+Code: SD09044, Coordinates: 13.944, 31.999
+
+
+### الجبلين (Aj Jabalain)
+
+Code: SD09051, Coordinates: 12.717, 32.948
+
+
+### القطينة (Al Gitaina)
+
+Code: SD09050, Coordinates: 14.396, 32.285
+
+
+### السلام / الراوات (As Salam / Ar Rawat)
+
+Code: SD09049, Coordinates: 12.481, 32.26
+
+
+### قلي (Guli)
+
+Code: SD09052, Coordinates: 13.304, 32.364
+
+
+### كوستي (Kosti)
+
+Code: SD09047, Coordinates: 12.931, 32.662
+
+
+### ربك (Rabak)
+
+Code: SD09046, Coordinates: 13.428, 32.794
+
+
+### تندلتي (Tendalti)
+
+Code: SD09048, Coordinates: 13.119, 32.056
+
+
+### أم رمتة (Um Rimta)
+
+Code: SD09045, Coordinates: 14.607, 31.876
+
+

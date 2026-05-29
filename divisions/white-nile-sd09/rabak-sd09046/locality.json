@@ -1,0 +1,45 @@
+{
+  "id": "SD09046",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ربك",
+    "en": "Rabak",
+    "slug": "rabak-sd09046"
+  },
+  "code": {
+    "id": "SD09046",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD09",
+    "level": 1,
+    "name": {
+      "local": "النيل الأبيض",
+      "en": "White Nile",
+      "slug": "white-nile-sd09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD09",
+      "level": 1,
+      "name": {
+        "local": "النيل الأبيض",
+        "en": "White Nile",
+        "slug": "white-nile-sd09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.428",
+    "lon": "32.794"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD17016",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "البرقيق",
+    "en": "Al Burgaig",
+    "slug": "al-burgaig-sd17016"
+  },
+  "code": {
+    "id": "SD17016",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD17",
+    "level": 1,
+    "name": {
+      "local": "الشمالية",
+      "en": "Northern",
+      "slug": "northern-sd17"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD17",
+      "level": 1,
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "19.551",
+    "lon": "30.616"
+  },
+  "metadata": {},
+  "source": {}
+}

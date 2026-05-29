@@ -1,0 +1,54 @@
+# Central Darfur — Sudan Administrative Divisions
+
+> 9 localitys
+> Code: SD06
+> Coordinates: 12.308, 23.234
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### أزوم (Azum)
+
+Code: SD06110, Coordinates: 12.948, 23.068
+
+
+### بندسي (Bendasi)
+
+Code: SD06112, Coordinates: 12.051, 22.934
+
+
+### غرب جبل مرة (Gharb Jabal Marrah)
+
+Code: SD06131, Coordinates: 13.097, 24.01
+
+
+### مكجر (Mukjar)
+
+Code: SD06130, Coordinates: 11.815, 23.392
+
+
+### شمال جبل مرة (Shamal Jabal Marrah)
+
+Code: SD06132, Coordinates: 13.273, 24.448
+
+
+### أم دخن (Um Dukhun)
+
+Code: SD06135, Coordinates: 11.378, 23.15
+
+
+### وادي صالح (Wadi Salih)
+
+Code: SD06137, Coordinates: 12.416, 23.371
+
+
+### وسط جبل مرة (Wasat Jabal Marrah)
+
+Code: SD06139, Coordinates: 13.124, 24.314
+
+
+### زالنجى (Zalingi)
+
+Code: SD06138, Coordinates: 13.045, 23.561
+
+

@@ -1,0 +1,407 @@
+[
+  {
+    "id": "SD06110",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أزوم",
+      "en": "Azum",
+      "slug": "azum-sd06110"
+    },
+    "code": {
+      "id": "SD06110",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.948",
+      "lon": "23.068"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06112",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "بندسي",
+      "en": "Bendasi",
+      "slug": "bendasi-sd06112"
+    },
+    "code": {
+      "id": "SD06112",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.051",
+      "lon": "22.934"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06131",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "غرب جبل مرة",
+      "en": "Gharb Jabal Marrah",
+      "slug": "gharb-jabal-marrah-sd06131"
+    },
+    "code": {
+      "id": "SD06131",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.097",
+      "lon": "24.01"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06130",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "مكجر",
+      "en": "Mukjar",
+      "slug": "mukjar-sd06130"
+    },
+    "code": {
+      "id": "SD06130",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.815",
+      "lon": "23.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06132",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شمال جبل مرة",
+      "en": "Shamal Jabal Marrah",
+      "slug": "shamal-jabal-marrah-sd06132"
+    },
+    "code": {
+      "id": "SD06132",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.273",
+      "lon": "24.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06135",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أم دخن",
+      "en": "Um Dukhun",
+      "slug": "um-dukhun-sd06135"
+    },
+    "code": {
+      "id": "SD06135",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.378",
+      "lon": "23.15"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06137",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "وادي صالح",
+      "en": "Wadi Salih",
+      "slug": "wadi-salih-sd06137"
+    },
+    "code": {
+      "id": "SD06137",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.416",
+      "lon": "23.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06139",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "وسط جبل مرة",
+      "en": "Wasat Jabal Marrah",
+      "slug": "wasat-jabal-marrah-sd06139"
+    },
+    "code": {
+      "id": "SD06139",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.124",
+      "lon": "24.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD06138",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "زالنجى",
+      "en": "Zalingi",
+      "slug": "zalingi-sd06138"
+    },
+    "code": {
+      "id": "SD06138",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD06",
+      "level": 1,
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD06",
+        "level": 1,
+        "name": {
+          "local": "وسط دارفور",
+          "en": "Central Darfur",
+          "slug": "central-darfur-sd06"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.045",
+      "lon": "23.561"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

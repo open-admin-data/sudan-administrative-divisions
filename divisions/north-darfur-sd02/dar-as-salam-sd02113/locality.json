@@ -1,0 +1,45 @@
+{
+  "id": "SD02113",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "دار السلام",
+    "en": "Dar As Salam",
+    "slug": "dar-as-salam-sd02113"
+  },
+  "code": {
+    "id": "SD02113",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.23",
+    "lon": "25.337"
+  },
+  "metadata": {},
+  "source": {}
+}

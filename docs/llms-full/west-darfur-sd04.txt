@@ -1,0 +1,49 @@
+# West Darfur — Sudan Administrative Divisions
+
+> 8 localitys
+> Code: SD04
+> Coordinates: 13.503, 22.71
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### الجنينة (Ag Geneina)
+
+Code: SD04115, Coordinates: 13.369, 22.418
+
+
+### بيضا (Beida)
+
+Code: SD04111, Coordinates: 12.894, 22.028
+
+
+### فور برنقا (Foro Baranga)
+
+Code: SD04121, Coordinates: 12.244, 22.6
+
+
+### هبيلة - غ د (Habila - WD)
+
+Code: SD04122, Coordinates: 12.604, 22.549
+
+
+### جبل مون (Jebel Moon)
+
+Code: SD04123, Coordinates: 14.079, 22.845
+
+
+### كرينك (Kereneik)
+
+Code: SD04125, Coordinates: 13.292, 22.842
+
+
+### كلبس (Kulbus)
+
+Code: SD04127, Coordinates: 14.608, 22.636
+
+
+### سربا (Sirba)
+
+Code: SD04134, Coordinates: 13.825, 22.423
+
+

@@ -1,0 +1,45 @@
+{
+  "id": "SD08106",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الكرمك",
+    "en": "Al Kurmuk",
+    "slug": "al-kurmuk-sd08106"
+  },
+  "code": {
+    "id": "SD08106",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD08",
+    "level": 1,
+    "name": {
+      "local": "النيل الأزرق",
+      "en": "Blue Nile",
+      "slug": "blue-nile-sd08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "10.395",
+    "lon": "34.013"
+  },
+  "metadata": {},
+  "source": {}
+}

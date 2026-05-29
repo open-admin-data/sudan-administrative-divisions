@@ -1,0 +1,632 @@
+[
+  {
+    "id": "SD18028",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبو زبد",
+      "en": "Abu Zabad",
+      "slug": "abu-zabad-sd18028"
+    },
+    "code": {
+      "id": "SD18028",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.646",
+      "lon": "29.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18087",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبيي",
+      "en": "Abyei",
+      "slug": "abyei-sd18087"
+    },
+    "code": {
+      "id": "SD18087",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.838",
+      "lon": "27.622"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18103",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الدبب",
+      "en": "Al Dibab",
+      "slug": "al-dibab-sd18103"
+    },
+    "code": {
+      "id": "SD18103",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.329",
+      "lon": "28.572"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18104",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الأضية",
+      "en": "Al Idia",
+      "slug": "al-idia-sd18104"
+    },
+    "code": {
+      "id": "SD18104",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.925",
+      "lon": "27.786"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18105",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الخوي",
+      "en": "Al Khiwai",
+      "slug": "al-khiwai-sd18105"
+    },
+    "code": {
+      "id": "SD18105",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.345",
+      "lon": "29.031"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18102",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "لقاوة",
+      "en": "Al Lagowa",
+      "slug": "al-lagowa-sd18102"
+    },
+    "code": {
+      "id": "SD18102",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.305",
+      "lon": "28.967"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18106",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الميرم",
+      "en": "Al Meiram",
+      "slug": "al-meiram-sd18106"
+    },
+    "code": {
+      "id": "SD18106",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.322",
+      "lon": "27.801"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18022",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "النهود",
+      "en": "An Nuhud",
+      "slug": "an-nuhud-sd18022"
+    },
+    "code": {
+      "id": "SD18022",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.165",
+      "lon": "28.494"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18086",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "السلام - غ ك",
+      "en": "As Salam - WK",
+      "slug": "as-salam-wk-sd18086"
+    },
+    "code": {
+      "id": "SD18086",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.304",
+      "lon": "28.158"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18092",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "السنوط",
+      "en": "As Sunut",
+      "slug": "as-sunut-sd18092"
+    },
+    "code": {
+      "id": "SD18092",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.04",
+      "lon": "28.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18100",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "بابنوسة",
+      "en": "Babanusa",
+      "slug": "babanusa-sd18100"
+    },
+    "code": {
+      "id": "SD18100",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.377",
+      "lon": "27.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18021",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "غبيش",
+      "en": "Ghubaish",
+      "slug": "ghubaish-sd18021"
+    },
+    "code": {
+      "id": "SD18021",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.293",
+      "lon": "27.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18085",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كيلك",
+      "en": "Keilak",
+      "slug": "keilak-sd18085"
+    },
+    "code": {
+      "id": "SD18085",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.633",
+      "lon": "29.335"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD18029",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ود بندة",
+      "en": "Wad Bandah",
+      "slug": "wad-bandah-sd18029"
+    },
+    "code": {
+      "id": "SD18029",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD18",
+      "level": 1,
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD18",
+        "level": 1,
+        "name": {
+          "local": "غرب كردفان",
+          "en": "West Kordofan",
+          "slug": "west-kordofan-sd18"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.302",
+      "lon": "27.784"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

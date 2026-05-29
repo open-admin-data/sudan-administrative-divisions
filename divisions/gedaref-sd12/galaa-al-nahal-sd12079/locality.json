@@ -1,0 +1,45 @@
+{
+  "id": "SD12079",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "قلع النحل",
+    "en": "Gala'a Al Nahal",
+    "slug": "galaa-al-nahal-sd12079"
+  },
+  "code": {
+    "id": "SD12079",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.35",
+    "lon": "35.048"
+  },
+  "metadata": {},
+  "source": {}
+}

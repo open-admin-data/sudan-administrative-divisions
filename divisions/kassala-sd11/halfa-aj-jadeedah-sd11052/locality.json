@@ -1,0 +1,45 @@
+{
+  "id": "SD11052",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "حلفا الجديدة",
+    "en": "Halfa Aj Jadeedah",
+    "slug": "halfa-aj-jadeedah-sd11052"
+  },
+  "code": {
+    "id": "SD11052",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD11",
+    "level": 1,
+    "name": {
+      "local": "كسلا",
+      "en": "Kassala",
+      "slug": "kassala-sd11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.564",
+    "lon": "35.557"
+  },
+  "metadata": {},
+  "source": {}
+}

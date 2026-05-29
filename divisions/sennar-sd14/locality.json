@@ -1,0 +1,317 @@
+[
+  {
+    "id": "SD14037",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبو حجار",
+      "en": "Abu Hujar",
+      "slug": "abu-hujar-sd14037"
+    },
+    "code": {
+      "id": "SD14037",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD14",
+        "level": 1,
+        "name": {
+          "local": "سنار",
+          "en": "Sennar",
+          "slug": "sennar-sd14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.669",
+      "lon": "33.879"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD14039",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الدالي",
+      "en": "Ad Dali",
+      "slug": "ad-dali-sd14039"
+    },
+    "code": {
+      "id": "SD14039",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD14",
+        "level": 1,
+        "name": {
+          "local": "سنار",
+          "en": "Sennar",
+          "slug": "sennar-sd14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.531",
+      "lon": "33.359"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD14040",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الدندر",
+      "en": "Ad Dinder",
+      "slug": "ad-dinder-sd14040"
+    },
+    "code": {
+      "id": "SD14040",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD14",
+        "level": 1,
+        "name": {
+          "local": "سنار",
+          "en": "Sennar",
+          "slug": "sennar-sd14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.697",
+      "lon": "35.012"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD14041",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "السوكي",
+      "en": "As Suki",
+      "slug": "as-suki-sd14041"
+    },
+    "code": {
+      "id": "SD14041",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD14",
+        "level": 1,
+        "name": {
+          "local": "سنار",
+          "en": "Sennar",
+          "slug": "sennar-sd14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.993",
+      "lon": "34.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD14038",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "سنار",
+      "en": "Sennar",
+      "slug": "sennar-sd14038"
+    },
+    "code": {
+      "id": "SD14038",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD14",
+        "level": 1,
+        "name": {
+          "local": "سنار",
+          "en": "Sennar",
+          "slug": "sennar-sd14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.556",
+      "lon": "33.302"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD14042",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "شرق سنار",
+      "en": "Sharg Sennar",
+      "slug": "sharg-sennar-sd14042"
+    },
+    "code": {
+      "id": "SD14042",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD14",
+        "level": 1,
+        "name": {
+          "local": "سنار",
+          "en": "Sennar",
+          "slug": "sennar-sd14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.745",
+      "lon": "33.866"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD14043",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "سنجة",
+      "en": "Sinja",
+      "slug": "sinja-sd14043"
+    },
+    "code": {
+      "id": "SD14043",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD14",
+        "level": 1,
+        "name": {
+          "local": "سنار",
+          "en": "Sennar",
+          "slug": "sennar-sd14"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.129",
+      "lon": "33.787"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

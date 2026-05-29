@@ -1,0 +1,45 @@
+{
+  "id": "SD04122",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "هبيلة - غ د",
+    "en": "Habila - WD",
+    "slug": "habila-wd-sd04122"
+  },
+  "code": {
+    "id": "SD04122",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD04",
+    "level": 1,
+    "name": {
+      "local": "غرب دارفور",
+      "en": "West Darfur",
+      "slug": "west-darfur-sd04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.604",
+    "lon": "22.549"
+  },
+  "metadata": {},
+  "source": {}
+}

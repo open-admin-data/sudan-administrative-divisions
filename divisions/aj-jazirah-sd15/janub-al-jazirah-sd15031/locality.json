@@ -1,0 +1,45 @@
+{
+  "id": "SD15031",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "جنوب الجزيرة",
+    "en": "Janub Al Jazirah",
+    "slug": "janub-al-jazirah-sd15031"
+  },
+  "code": {
+    "id": "SD15031",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD15",
+    "level": 1,
+    "name": {
+      "local": "الجزيرة",
+      "en": "Aj Jazirah",
+      "slug": "aj-jazirah-sd15"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD15",
+      "level": 1,
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.092",
+    "lon": "33.464"
+  },
+  "metadata": {},
+  "source": {}
+}

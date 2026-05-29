@@ -1,0 +1,45 @@
+{
+  "id": "SD14038",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "سنار",
+    "en": "Sennar",
+    "slug": "sennar-sd14038"
+  },
+  "code": {
+    "id": "SD14038",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD14",
+    "level": 1,
+    "name": {
+      "local": "سنار",
+      "en": "Sennar",
+      "slug": "sennar-sd14"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD14",
+      "level": 1,
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.556",
+    "lon": "33.302"
+  },
+  "metadata": {},
+  "source": {}
+}

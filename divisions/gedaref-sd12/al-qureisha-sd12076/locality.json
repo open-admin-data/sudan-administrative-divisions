@@ -1,0 +1,45 @@
+{
+  "id": "SD12076",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "القريشة",
+    "en": "Al Qureisha",
+    "slug": "al-qureisha-sd12076"
+  },
+  "code": {
+    "id": "SD12076",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.675",
+    "lon": "36.116"
+  },
+  "metadata": {},
+  "source": {}
+}

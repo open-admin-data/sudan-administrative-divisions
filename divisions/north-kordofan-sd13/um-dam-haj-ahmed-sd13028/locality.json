@@ -1,0 +1,45 @@
+{
+  "id": "SD13028",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أم دم حاج أحمد",
+    "en": "Um Dam Haj Ahmed",
+    "slug": "um-dam-haj-ahmed-sd13028"
+  },
+  "code": {
+    "id": "SD13028",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD13",
+    "level": 1,
+    "name": {
+      "local": "شمال كردفان",
+      "en": "North Kordofan",
+      "slug": "north-kordofan-sd13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD13",
+      "level": 1,
+      "name": {
+        "local": "شمال كردفان",
+        "en": "North Kordofan",
+        "slug": "north-kordofan-sd13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.718",
+    "lon": "30.881"
+  },
+  "metadata": {},
+  "source": {}
+}

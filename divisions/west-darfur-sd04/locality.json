@@ -1,0 +1,362 @@
+[
+  {
+    "id": "SD04115",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الجنينة",
+      "en": "Ag Geneina",
+      "slug": "ag-geneina-sd04115"
+    },
+    "code": {
+      "id": "SD04115",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.369",
+      "lon": "22.418"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD04111",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "بيضا",
+      "en": "Beida",
+      "slug": "beida-sd04111"
+    },
+    "code": {
+      "id": "SD04111",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.894",
+      "lon": "22.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD04121",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "فور برنقا",
+      "en": "Foro Baranga",
+      "slug": "foro-baranga-sd04121"
+    },
+    "code": {
+      "id": "SD04121",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.244",
+      "lon": "22.6"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD04122",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "هبيلة - غ د",
+      "en": "Habila - WD",
+      "slug": "habila-wd-sd04122"
+    },
+    "code": {
+      "id": "SD04122",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.604",
+      "lon": "22.549"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD04123",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "جبل مون",
+      "en": "Jebel Moon",
+      "slug": "jebel-moon-sd04123"
+    },
+    "code": {
+      "id": "SD04123",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.079",
+      "lon": "22.845"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD04125",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كرينك",
+      "en": "Kereneik",
+      "slug": "kereneik-sd04125"
+    },
+    "code": {
+      "id": "SD04125",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.292",
+      "lon": "22.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD04127",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كلبس",
+      "en": "Kulbus",
+      "slug": "kulbus-sd04127"
+    },
+    "code": {
+      "id": "SD04127",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.608",
+      "lon": "22.636"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD04134",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "سربا",
+      "en": "Sirba",
+      "slug": "sirba-sd04134"
+    },
+    "code": {
+      "id": "SD04134",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD04",
+        "level": 1,
+        "name": {
+          "local": "غرب دارفور",
+          "en": "West Darfur",
+          "slug": "west-darfur-sd04"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "13.825",
+      "lon": "22.423"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,14 @@
+# Abyei PCA — Sudan Administrative Divisions
+
+> 1 localitys
+> Code: SD19
+> Coordinates: 9.762, 28.417
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### إدارية أبيي (Abyei PCA area)
+
+Code: SD19001, Coordinates: 9.762, 28.417
+
+

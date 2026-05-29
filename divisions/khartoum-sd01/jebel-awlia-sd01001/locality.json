@@ -1,0 +1,45 @@
+{
+  "id": "SD01001",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "جبل أولياء",
+    "en": "Jebel Awlia",
+    "slug": "jebel-awlia-sd01001"
+  },
+  "code": {
+    "id": "SD01001",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD01",
+    "level": 1,
+    "name": {
+      "local": "الخرطوم",
+      "en": "Khartoum",
+      "slug": "khartoum-sd01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.355",
+    "lon": "32.59"
+  },
+  "metadata": {},
+  "source": {}
+}

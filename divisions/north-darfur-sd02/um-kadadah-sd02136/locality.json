@@ -1,0 +1,45 @@
+{
+  "id": "SD02136",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أم كدادة",
+    "en": "Um Kadadah",
+    "slug": "um-kadadah-sd02136"
+  },
+  "code": {
+    "id": "SD02136",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.485",
+    "lon": "26.924"
+  },
+  "metadata": {},
+  "source": {}
+}

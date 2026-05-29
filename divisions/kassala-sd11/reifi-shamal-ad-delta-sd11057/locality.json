@@ -1,0 +1,45 @@
+{
+  "id": "SD11057",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ريفى شمال الدلتا",
+    "en": "Reifi Shamal Ad Delta",
+    "slug": "reifi-shamal-ad-delta-sd11057"
+  },
+  "code": {
+    "id": "SD11057",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD11",
+    "level": 1,
+    "name": {
+      "local": "كسلا",
+      "en": "Kassala",
+      "slug": "kassala-sd11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "16.583",
+    "lon": "35.97"
+  },
+  "metadata": {},
+  "source": {}
+}

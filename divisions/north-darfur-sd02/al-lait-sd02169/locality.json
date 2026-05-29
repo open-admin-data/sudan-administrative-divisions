@@ -1,0 +1,45 @@
+{
+  "id": "SD02169",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "اللعيت",
+    "en": "Al Lait",
+    "slug": "al-lait-sd02169"
+  },
+  "code": {
+    "id": "SD02169",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.973",
+    "lon": "26.7"
+  },
+  "metadata": {},
+  "source": {}
+}

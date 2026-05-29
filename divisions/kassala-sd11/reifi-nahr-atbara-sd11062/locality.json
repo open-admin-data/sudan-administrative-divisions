@@ -1,0 +1,45 @@
+{
+  "id": "SD11062",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "ريفى نهر عطبرة",
+    "en": "Reifi Nahr Atbara",
+    "slug": "reifi-nahr-atbara-sd11062"
+  },
+  "code": {
+    "id": "SD11062",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD11",
+    "level": 1,
+    "name": {
+      "local": "كسلا",
+      "en": "Kassala",
+      "slug": "kassala-sd11"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.724",
+    "lon": "35.398"
+  },
+  "metadata": {},
+  "source": {}
+}

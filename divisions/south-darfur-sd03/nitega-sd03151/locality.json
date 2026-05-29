@@ -1,0 +1,45 @@
+{
+  "id": "SD03151",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "نتيقة",
+    "en": "Nitega",
+    "slug": "nitega-sd03151"
+  },
+  "code": {
+    "id": "SD03151",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD03",
+    "level": 1,
+    "name": {
+      "local": "جنوب دارفور",
+      "en": "South Darfur",
+      "slug": "south-darfur-sd03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.603",
+    "lon": "25.294"
+  },
+  "metadata": {},
+  "source": {}
+}

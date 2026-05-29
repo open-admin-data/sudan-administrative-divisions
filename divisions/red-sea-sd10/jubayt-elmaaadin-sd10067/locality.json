@@ -1,0 +1,45 @@
+{
+  "id": "SD10067",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "جبيت المعادن",
+    "en": "Jubayt Elma'aadin",
+    "slug": "jubayt-elmaaadin-sd10067"
+  },
+  "code": {
+    "id": "SD10067",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD10",
+    "level": 1,
+    "name": {
+      "local": "البحر الأحمر",
+      "en": "Red Sea",
+      "slug": "red-sea-sd10"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD10",
+      "level": 1,
+      "name": {
+        "local": "البحر الأحمر",
+        "en": "Red Sea",
+        "slug": "red-sea-sd10"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "21.157",
+    "lon": "34.911"
+  },
+  "metadata": {},
+  "source": {}
+}

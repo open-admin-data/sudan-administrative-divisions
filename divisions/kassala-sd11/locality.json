@@ -1,0 +1,497 @@
+[
+  {
+    "id": "SD11052",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "حلفا الجديدة",
+      "en": "Halfa Aj Jadeedah",
+      "slug": "halfa-aj-jadeedah-sd11052"
+    },
+    "code": {
+      "id": "SD11052",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.564",
+      "lon": "35.557"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11053",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "مدينة كسلا",
+      "en": "Madeinat Kassala",
+      "slug": "madeinat-kassala-sd11053"
+    },
+    "code": {
+      "id": "SD11053",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.434",
+      "lon": "36.372"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11055",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى أروما",
+      "en": "Reifi Aroma",
+      "slug": "reifi-aroma-sd11055"
+    },
+    "code": {
+      "id": "SD11055",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.735",
+      "lon": "35.962"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11054",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى غرب كسلا",
+      "en": "Reifi Gharb Kassala",
+      "slug": "reifi-gharb-kassala-sd11054"
+    },
+    "code": {
+      "id": "SD11054",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.293",
+      "lon": "36.112"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11058",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى همش كوريب",
+      "en": "Reifi Hamashkureib",
+      "slug": "reifi-hamashkureib-sd11058"
+    },
+    "code": {
+      "id": "SD11058",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "16.813",
+      "lon": "36.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11056",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى كسلا",
+      "en": "Reifi Kassla",
+      "slug": "reifi-kassla-sd11056"
+    },
+    "code": {
+      "id": "SD11056",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.262",
+      "lon": "36.428"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11060",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى خشم القربة",
+      "en": "Reifi Khashm Elgirba",
+      "slug": "reifi-khashm-elgirba-sd11060"
+    },
+    "code": {
+      "id": "SD11060",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.581",
+      "lon": "34.935"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11062",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى نهر عطبرة",
+      "en": "Reifi Nahr Atbara",
+      "slug": "reifi-nahr-atbara-sd11062"
+    },
+    "code": {
+      "id": "SD11062",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "15.724",
+      "lon": "35.398"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11057",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى شمال الدلتا",
+      "en": "Reifi Shamal Ad Delta",
+      "slug": "reifi-shamal-ad-delta-sd11057"
+    },
+    "code": {
+      "id": "SD11057",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "16.583",
+      "lon": "35.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11059",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى تلكوك",
+      "en": "Reifi Telkok",
+      "slug": "reifi-telkok-sd11059"
+    },
+    "code": {
+      "id": "SD11059",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "16.154",
+      "lon": "36.639"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD11061",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "ريفى ود الحليو",
+      "en": "Reifi Wad Elhilaiw",
+      "slug": "reifi-wad-elhilaiw-sd11061"
+    },
+    "code": {
+      "id": "SD11061",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD11",
+      "level": 1,
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD11",
+        "level": 1,
+        "name": {
+          "local": "كسلا",
+          "en": "Kassala",
+          "slug": "kassala-sd11"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "14.607",
+      "lon": "36.193"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

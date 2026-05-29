@@ -1,0 +1,54 @@
+# East Darfur — Sudan Administrative Divisions
+
+> 9 localitys
+> Code: SD05
+> Coordinates: 11.23, 26.397
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### أبو جابرة (Abu Jabrah)
+
+Code: SD05140, Coordinates: 10.95, 26.869
+
+
+### أبو كارنكا (Abu Karinka)
+
+Code: SD05155, Coordinates: 11.579, 26.552
+
+
+### الضعين (Ad Du&#39;ayn)
+
+Code: SD05142, Coordinates: 11.411, 26.193
+
+
+### عديلة (Adila)
+
+Code: SD05139, Coordinates: 11.427, 26.987
+
+
+### الفردوس (Al Firdous)
+
+Code: SD05152, Coordinates: 10.897, 25.883
+
+
+### عسلاية (Assalaya)
+
+Code: SD05163, Coordinates: 11.696, 26.128
+
+
+### بحر العرب (Bahr Al Arab)
+
+Code: SD05160, Coordinates: 10.419, 26.706
+
+
+### شعيرية (Shia&#39;ria)
+
+Code: SD05148, Coordinates: 12.588, 25.701
+
+
+### يس (Yassin)
+
+Code: SD05165, Coordinates: 11.707, 25.586
+
+

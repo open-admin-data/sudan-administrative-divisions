@@ -1,0 +1,79 @@
+# West Kordofan — Sudan Administrative Divisions
+
+> 14 localitys
+> Code: SD18
+> Coordinates: 11.869, 28.221
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### أبو زبد (Abu Zabad)
+
+Code: SD18028, Coordinates: 12.646, 29.245
+
+
+### أبيي (Abyei)
+
+Code: SD18087, Coordinates: 10.838, 27.622
+
+
+### الدبب (Al Dibab)
+
+Code: SD18103, Coordinates: 10.329, 28.572
+
+
+### الأضية (Al Idia)
+
+Code: SD18104, Coordinates: 11.925, 27.786
+
+
+### الخوي (Al Khiwai)
+
+Code: SD18105, Coordinates: 13.345, 29.031
+
+
+### لقاوة (Al Lagowa)
+
+Code: SD18102, Coordinates: 11.305, 28.967
+
+
+### الميرم (Al Meiram)
+
+Code: SD18106, Coordinates: 10.322, 27.801
+
+
+### النهود (An Nuhud)
+
+Code: SD18022, Coordinates: 13.165, 28.494
+
+
+### السلام - غ ك (As Salam - WK)
+
+Code: SD18086, Coordinates: 11.304, 28.158
+
+
+### السنوط (As Sunut)
+
+Code: SD18092, Coordinates: 12.04, 28.948
+
+
+### بابنوسة (Babanusa)
+
+Code: SD18100, Coordinates: 11.377, 27.689
+
+
+### غبيش (Ghubaish)
+
+Code: SD18021, Coordinates: 12.293, 27.51
+
+
+### كيلك (Keilak)
+
+Code: SD18085, Coordinates: 10.633, 29.335
+
+
+### ود بندة (Wad Bandah)
+
+Code: SD18029, Coordinates: 13.302, 27.784
+
+

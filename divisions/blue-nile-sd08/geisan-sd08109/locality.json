@@ -1,0 +1,45 @@
+{
+  "id": "SD08109",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "قيسان",
+    "en": "Geisan",
+    "slug": "geisan-sd08109"
+  },
+  "code": {
+    "id": "SD08109",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD08",
+    "level": 1,
+    "name": {
+      "local": "النيل الأزرق",
+      "en": "Blue Nile",
+      "slug": "blue-nile-sd08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.238",
+    "lon": "34.774"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD09051",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الجبلين",
+    "en": "Aj Jabalain",
+    "slug": "aj-jabalain-sd09051"
+  },
+  "code": {
+    "id": "SD09051",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD09",
+    "level": 1,
+    "name": {
+      "local": "النيل الأبيض",
+      "en": "White Nile",
+      "slug": "white-nile-sd09"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD09",
+      "level": 1,
+      "name": {
+        "local": "النيل الأبيض",
+        "en": "White Nile",
+        "slug": "white-nile-sd09"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.717",
+    "lon": "32.948"
+  },
+  "metadata": {},
+  "source": {}
+}

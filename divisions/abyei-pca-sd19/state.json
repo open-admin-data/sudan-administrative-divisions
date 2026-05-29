@@ -1,0 +1,29 @@
+{
+  "id": "SD19",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "إدارية أبيي",
+    "en": "Abyei PCA",
+    "slug": "abyei-pca-sd19"
+  },
+  "code": {
+    "id": "SD19",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 1
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "9.762",
+    "lon": "28.417"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD04134",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "سربا",
+    "en": "Sirba",
+    "slug": "sirba-sd04134"
+  },
+  "code": {
+    "id": "SD04134",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD04",
+    "level": 1,
+    "name": {
+      "local": "غرب دارفور",
+      "en": "West Darfur",
+      "slug": "west-darfur-sd04"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD04",
+      "level": 1,
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.825",
+    "lon": "22.423"
+  },
+  "metadata": {},
+  "source": {}
+}

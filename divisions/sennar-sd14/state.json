@@ -1,0 +1,29 @@
+{
+  "id": "SD14",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "سنار",
+    "en": "Sennar",
+    "slug": "sennar-sd14"
+  },
+  "code": {
+    "id": "SD14",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 7
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.923",
+    "lon": "34.075"
+  },
+  "metadata": {},
+  "source": {}
+}

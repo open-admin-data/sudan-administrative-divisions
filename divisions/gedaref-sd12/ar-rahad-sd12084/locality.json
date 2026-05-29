@@ -1,0 +1,45 @@
+{
+  "id": "SD12084",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الرهد",
+    "en": "Ar Rahad",
+    "slug": "ar-rahad-sd12084"
+  },
+  "code": {
+    "id": "SD12084",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.194",
+    "lon": "34.952"
+  },
+  "metadata": {},
+  "source": {}
+}

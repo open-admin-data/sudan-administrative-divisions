@@ -1,0 +1,767 @@
+[
+  {
+    "id": "SD07090",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "العباسية",
+      "en": "Abassiya",
+      "slug": "abassiya-sd07090"
+    },
+    "code": {
+      "id": "SD07090",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.234",
+      "lon": "31.272"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07088",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبو جبيهة",
+      "en": "Abu Jubayhah",
+      "slug": "abu-jubayhah-sd07088"
+    },
+    "code": {
+      "id": "SD07088",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.002",
+      "lon": "31.875"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07104",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أبو كرشولا",
+      "en": "Abu Kershola",
+      "slug": "abu-kershola-sd07104"
+    },
+    "code": {
+      "id": "SD07104",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.99",
+      "lon": "30.768"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07099",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "البرام",
+      "en": "Al Buram",
+      "slug": "al-buram-sd07099"
+    },
+    "code": {
+      "id": "SD07099",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.59",
+      "lon": "29.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07105",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الليري",
+      "en": "Al Leri",
+      "slug": "al-leri-sd07105"
+    },
+    "code": {
+      "id": "SD07105",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.173",
+      "lon": "30.714"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07094",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "القوز",
+      "en": "Al Quoz",
+      "slug": "al-quoz-sd07094"
+    },
+    "code": {
+      "id": "SD07094",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.456",
+      "lon": "29.829"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07093",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الرشاد",
+      "en": "Ar Rashad",
+      "slug": "ar-rashad-sd07093"
+    },
+    "code": {
+      "id": "SD07093",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.808",
+      "lon": "31.099"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07097",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الريف الشرقي",
+      "en": "Ar Reif Ash Shargi",
+      "slug": "ar-reif-ash-shargi-sd07097"
+    },
+    "code": {
+      "id": "SD07097",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.187",
+      "lon": "29.938"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07106",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "التضامن - ج ك",
+      "en": "At Tadamon - SK",
+      "slug": "at-tadamon-sk-sd07106"
+    },
+    "code": {
+      "id": "SD07106",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "12.174",
+      "lon": "31.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07107",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "دلامي",
+      "en": "Delami",
+      "slug": "delami-sd07107"
+    },
+    "code": {
+      "id": "SD07107",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.647",
+      "lon": "30.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07095",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "الدلنج",
+      "en": "Dilling",
+      "slug": "dilling-sd07095"
+    },
+    "code": {
+      "id": "SD07095",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.953",
+      "lon": "29.457"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07108",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "غدير",
+      "en": "Ghadeer",
+      "slug": "ghadeer-sd07108"
+    },
+    "code": {
+      "id": "SD07108",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.645",
+      "lon": "31.036"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07103",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "هبيلة - ج ك",
+      "en": "Habila - SK",
+      "slug": "habila-sk-sd07103"
+    },
+    "code": {
+      "id": "SD07103",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.927",
+      "lon": "29.957"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07096",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "هيبان",
+      "en": "Heiban",
+      "slug": "heiban-sd07096"
+    },
+    "code": {
+      "id": "SD07096",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.147",
+      "lon": "30.469"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07098",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "كادقلي",
+      "en": "Kadugli",
+      "slug": "kadugli-sd07098"
+    },
+    "code": {
+      "id": "SD07098",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "11.089",
+      "lon": "29.565"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07089",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "تلودي",
+      "en": "Talawdi",
+      "slug": "talawdi-sd07089"
+    },
+    "code": {
+      "id": "SD07089",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.542",
+      "lon": "30.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "SD07091",
+    "level": 2,
+    "level_name": {
+      "local": "محلية",
+      "en": "Locality"
+    },
+    "name": {
+      "local": "أم دورين",
+      "en": "Um Durein",
+      "slug": "um-durein-sd07091"
+    },
+    "code": {
+      "id": "SD07091",
+      "iso": null
+    },
+    "parent": {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "SD07",
+        "level": 1,
+        "name": {
+          "local": "جنوب كردفان",
+          "en": "South Kordofan",
+          "slug": "south-kordofan-sd07"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "10.924",
+      "lon": "30.133"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

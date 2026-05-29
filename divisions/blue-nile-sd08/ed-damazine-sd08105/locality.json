@@ -1,0 +1,45 @@
+{
+  "id": "SD08105",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الدمازين",
+    "en": "Ed Damazine",
+    "slug": "ed-damazine-sd08105"
+  },
+  "code": {
+    "id": "SD08105",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD08",
+    "level": 1,
+    "name": {
+      "local": "النيل الأزرق",
+      "en": "Blue Nile",
+      "slug": "blue-nile-sd08"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD08",
+      "level": 1,
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.051",
+    "lon": "34.227"
+  },
+  "metadata": {},
+  "source": {}
+}

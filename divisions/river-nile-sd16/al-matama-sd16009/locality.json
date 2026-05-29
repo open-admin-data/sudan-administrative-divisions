@@ -1,0 +1,45 @@
+{
+  "id": "SD16009",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "المتمة",
+    "en": "Al Matama",
+    "slug": "al-matama-sd16009"
+  },
+  "code": {
+    "id": "SD16009",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD16",
+    "level": 1,
+    "name": {
+      "local": "نهر النيل",
+      "en": "River Nile",
+      "slug": "river-nile-sd16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "16.7",
+    "lon": "32.68"
+  },
+  "metadata": {},
+  "source": {}
+}

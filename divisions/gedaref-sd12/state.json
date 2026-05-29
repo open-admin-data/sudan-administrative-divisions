@@ -1,0 +1,29 @@
+{
+  "id": "SD12",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "القضارف",
+    "en": "Gedaref",
+    "slug": "gedaref-sd12"
+  },
+  "code": {
+    "id": "SD12",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.21",
+    "lon": "35.027"
+  },
+  "metadata": {},
+  "source": {}
+}

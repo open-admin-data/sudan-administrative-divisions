@@ -1,0 +1,29 @@
+{
+  "id": "SD15",
+  "level": 1,
+  "level_name": {
+    "local": "ولاية",
+    "en": "State"
+  },
+  "name": {
+    "local": "الجزيرة",
+    "en": "Aj Jazirah",
+    "slug": "aj-jazirah-sd15"
+  },
+  "code": {
+    "id": "SD15",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "locality": 8
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.512",
+    "lon": "33.284"
+  },
+  "metadata": {},
+  "source": {}
+}

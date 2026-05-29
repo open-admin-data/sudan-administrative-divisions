@@ -1,0 +1,45 @@
+{
+  "id": "SD12075",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "الفشقة",
+    "en": "Al Fashaga",
+    "slug": "al-fashaga-sd12075"
+  },
+  "code": {
+    "id": "SD12075",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "14.348",
+    "lon": "35.736"
+  },
+  "metadata": {},
+  "source": {}
+}

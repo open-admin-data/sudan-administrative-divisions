@@ -1,0 +1,45 @@
+{
+  "id": "SD03147",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "شرق الجبل",
+    "en": "Sharg Aj Jabal",
+    "slug": "sharg-aj-jabal-sd03147"
+  },
+  "code": {
+    "id": "SD03147",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD03",
+    "level": 1,
+    "name": {
+      "local": "جنوب دارفور",
+      "en": "South Darfur",
+      "slug": "south-darfur-sd03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "12.909",
+    "lon": "24.495"
+  },
+  "metadata": {},
+  "source": {}
+}

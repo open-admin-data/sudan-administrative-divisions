@@ -1,0 +1,45 @@
+{
+  "id": "SD03143",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "عد الفرسان",
+    "en": "Ed Al Fursan",
+    "slug": "ed-al-fursan-sd03143"
+  },
+  "code": {
+    "id": "SD03143",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD03",
+    "level": 1,
+    "name": {
+      "local": "جنوب دارفور",
+      "en": "South Darfur",
+      "slug": "south-darfur-sd03"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD03",
+      "level": 1,
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.715",
+    "lon": "24.343"
+  },
+  "metadata": {},
+  "source": {}
+}

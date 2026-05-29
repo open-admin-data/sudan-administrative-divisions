@@ -1,0 +1,45 @@
+{
+  "id": "SD13023",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "أم روابة",
+    "en": "Um Rawaba",
+    "slug": "um-rawaba-sd13023"
+  },
+  "code": {
+    "id": "SD13023",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD13",
+    "level": 1,
+    "name": {
+      "local": "شمال كردفان",
+      "en": "North Kordofan",
+      "slug": "north-kordofan-sd13"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD13",
+      "level": 1,
+      "name": {
+        "local": "شمال كردفان",
+        "en": "North Kordofan",
+        "slug": "north-kordofan-sd13"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.161",
+    "lon": "31.406"
+  },
+  "metadata": {},
+  "source": {}
+}

@@ -1,0 +1,45 @@
+{
+  "id": "SD16012",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "عطبرة",
+    "en": "Atbara",
+    "slug": "atbara-sd16012"
+  },
+  "code": {
+    "id": "SD16012",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD16",
+    "level": 1,
+    "name": {
+      "local": "نهر النيل",
+      "en": "River Nile",
+      "slug": "river-nile-sd16"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD16",
+      "level": 1,
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "17.893",
+    "lon": "32.832"
+  },
+  "metadata": {},
+  "source": {}
+}

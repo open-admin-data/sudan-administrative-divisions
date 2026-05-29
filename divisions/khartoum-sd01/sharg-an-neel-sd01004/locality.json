@@ -1,0 +1,45 @@
+{
+  "id": "SD01004",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "شرق النيل",
+    "en": "Sharg An Neel",
+    "slug": "sharg-an-neel-sd01004"
+  },
+  "code": {
+    "id": "SD01004",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD01",
+    "level": 1,
+    "name": {
+      "local": "الخرطوم",
+      "en": "Khartoum",
+      "slug": "khartoum-sd01"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD01",
+      "level": 1,
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "15.691",
+    "lon": "33.32"
+  },
+  "metadata": {},
+  "source": {}
+}

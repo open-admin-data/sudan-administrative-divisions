@@ -1,0 +1,45 @@
+{
+  "id": "SD07103",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "هبيلة - ج ك",
+    "en": "Habila - SK",
+    "slug": "habila-sk-sd07103"
+  },
+  "code": {
+    "id": "SD07103",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD07",
+    "level": 1,
+    "name": {
+      "local": "جنوب كردفان",
+      "en": "South Kordofan",
+      "slug": "south-kordofan-sd07"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD07",
+      "level": 1,
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "11.927",
+    "lon": "29.957"
+  },
+  "metadata": {},
+  "source": {}
+}

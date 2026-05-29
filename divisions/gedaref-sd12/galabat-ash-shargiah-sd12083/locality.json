@@ -1,0 +1,45 @@
+{
+  "id": "SD12083",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "القلابات الشرقية",
+    "en": "Galabat Ash-Shargiah",
+    "slug": "galabat-ash-shargiah-sd12083"
+  },
+  "code": {
+    "id": "SD12083",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD12",
+    "level": 1,
+    "name": {
+      "local": "القضارف",
+      "en": "Gedaref",
+      "slug": "gedaref-sd12"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD12",
+      "level": 1,
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.41",
+    "lon": "35.786"
+  },
+  "metadata": {},
+  "source": {}
+}

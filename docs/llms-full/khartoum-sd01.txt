@@ -1,0 +1,44 @@
+# Khartoum — Sudan Administrative Divisions
+
+> 7 localitys
+> Code: SD01
+> Coordinates: 15.915, 33.135
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Localitys
+
+### بحري (Bahri)
+
+Code: SD01003, Coordinates: 15.976, 32.737
+
+
+### جبل أولياء (Jebel Awlia)
+
+Code: SD01001, Coordinates: 15.355, 32.59
+
+
+### كرري (Karrari)
+
+Code: SD01005, Coordinates: 16.024, 32.338
+
+
+### الخرطوم (Khartoum)
+
+Code: SD01007, Coordinates: 15.552, 32.547
+
+
+### شرق النيل (Sharg An Neel)
+
+Code: SD01004, Coordinates: 15.691, 33.32
+
+
+### أمبدة (Um Bada)
+
+Code: SD01002, Coordinates: 16.128, 31.897
+
+
+### أم درمان (Um Durman)
+
+Code: SD01006, Coordinates: 15.441, 32.342
+
+

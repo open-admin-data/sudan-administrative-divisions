@@ -1,0 +1,45 @@
+{
+  "id": "SD02124",
+  "level": 2,
+  "level_name": {
+    "local": "محلية",
+    "en": "Locality"
+  },
+  "name": {
+    "local": "كبكابية",
+    "en": "Kebkabiya",
+    "slug": "kebkabiya-sd02124"
+  },
+  "code": {
+    "id": "SD02124",
+    "iso": null
+  },
+  "parent": {
+    "id": "SD02",
+    "level": 1,
+    "name": {
+      "local": "شمال دارفور",
+      "en": "North Darfur",
+      "slug": "north-darfur-sd02"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "SD02",
+      "level": 1,
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      }
+    }
+  ],
+  "children_count": {},
+  "zip_codes": [],
+  "geo": {
+    "lat": "13.613",
+    "lon": "24.179"
+  },
+  "metadata": {},
+  "source": {}
+}
