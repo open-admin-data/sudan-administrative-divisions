@@ -3,7 +3,7 @@
 > 7 localitys
 > Code: SD01
 > Coordinates: 15.915, 33.135
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Localitys
 

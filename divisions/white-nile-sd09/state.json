@@ -25,5 +25,9 @@
     "lon": "32.352"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/white-nile-sd09/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

@@ -3,7 +3,7 @@
 > 9 localitys
 > Code: SD06
 > Coordinates: 12.308, 23.234
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Localitys
 

@@ -25,5 +25,9 @@
     "lon": "23.234"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/central-darfur-sd06/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

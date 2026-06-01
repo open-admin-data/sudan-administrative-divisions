@@ -25,5 +25,9 @@
     "lon": "30.914"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/south-kordofan-sd07/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

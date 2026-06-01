@@ -3,7 +3,7 @@
 > 8 localitys
 > Code: SD04
 > Coordinates: 13.503, 22.71
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Localitys
 

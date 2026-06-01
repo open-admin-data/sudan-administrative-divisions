@@ -1,20 +1,21 @@
-id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.state,children_count.locality,zip_codes,geo.lat,geo.lon
-SD01,1,ولاية,State,الخرطوم,Khartoum,khartoum-sd01,SD01,,,,,,7,,15.915,33.135
-SD02,1,ولاية,State,شمال دارفور,North Darfur,north-darfur-sd02,SD02,,,,,,17,,15.912,25.499
-SD03,1,ولاية,State,جنوب دارفور,South Darfur,south-darfur-sd03,SD03,,,,,,21,,10.886,24.313
-SD04,1,ولاية,State,غرب دارفور,West Darfur,west-darfur-sd04,SD04,,,,,,8,,13.503,22.71
-SD05,1,ولاية,State,شرق دارفور,East Darfur,east-darfur-sd05,SD05,,,,,,9,,11.23,26.397
-SD06,1,ولاية,State,وسط دارفور,Central Darfur,central-darfur-sd06,SD06,,,,,,9,,12.308,23.234
-SD07,1,ولاية,State,جنوب كردفان,South Kordofan,south-kordofan-sd07,SD07,,,,,,17,,11.229,30.914
-SD08,1,ولاية,State,النيل الأزرق,Blue Nile,blue-nile-sd08,SD08,,,,,,7,,11.025,34.102
-SD09,1,ولاية,State,النيل الأبيض,White Nile,white-nile-sd09,SD09,,,,,,9,,13.59,32.352
-SD10,1,ولاية,State,البحر الأحمر,Red Sea,red-sea-sd10,SD10,,,,,,10,,20.074,35.413
-SD11,1,ولاية,State,كسلا,Kassala,kassala-sd11,SD11,,,,,,11,,15.71,35.536
-SD12,1,ولاية,State,القضارف,Gedaref,gedaref-sd12,SD12,,,,,,12,,14.21,35.027
-SD13,1,ولاية,State,شمال كردفان,North Kordofan,north-kordofan-sd13,SD13,,,,,,8,,14.389,29.437
-SD14,1,ولاية,State,سنار,Sennar,sennar-sd14,SD14,,,,,,7,,12.923,34.075
-SD15,1,ولاية,State,الجزيرة,Aj Jazirah,aj-jazirah-sd15,SD15,,,,,,8,,14.512,33.284
-SD16,1,ولاية,State,نهر النيل,River Nile,river-nile-sd16,SD16,,,,,,7,,18.835,33.123
-SD17,1,ولاية,State,الشمالية,Northern,northern-sd17,SD17,,,,,,7,,19.366,29.896
-SD18,1,ولاية,State,غرب كردفان,West Kordofan,west-kordofan-sd18,SD18,,,,,,14,,11.869,28.221
-SD19,1,ولاية,State,إدارية أبيي,Abyei PCA,abyei-pca-sd19,SD19,,,,,,1,,9.762,28.417
+# Data from Open Admin Data (https://openadmindata.org/sd/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/sudan-administrative-divisions
+id,level,level_name.local,level_name.en,name.local,name.en,name.slug,code.id,code.iso,parent.id,parent.name.local,parent.name.en,children_count.state,children_count.locality,zip_codes,geo.lat,geo.lon,source_url
+SD01,1,ولاية,State,الخرطوم,Khartoum,khartoum-sd01,SD01,,,,,,7,,15.915,33.135,https://openadmindata.org/sd/states/khartoum-sd01/
+SD02,1,ولاية,State,شمال دارفور,North Darfur,north-darfur-sd02,SD02,,,,,,17,,15.912,25.499,https://openadmindata.org/sd/states/north-darfur-sd02/
+SD03,1,ولاية,State,جنوب دارفور,South Darfur,south-darfur-sd03,SD03,,,,,,21,,10.886,24.313,https://openadmindata.org/sd/states/south-darfur-sd03/
+SD04,1,ولاية,State,غرب دارفور,West Darfur,west-darfur-sd04,SD04,,,,,,8,,13.503,22.71,https://openadmindata.org/sd/states/west-darfur-sd04/
+SD05,1,ولاية,State,شرق دارفور,East Darfur,east-darfur-sd05,SD05,,,,,,9,,11.23,26.397,https://openadmindata.org/sd/states/east-darfur-sd05/
+SD06,1,ولاية,State,وسط دارفور,Central Darfur,central-darfur-sd06,SD06,,,,,,9,,12.308,23.234,https://openadmindata.org/sd/states/central-darfur-sd06/
+SD07,1,ولاية,State,جنوب كردفان,South Kordofan,south-kordofan-sd07,SD07,,,,,,17,,11.229,30.914,https://openadmindata.org/sd/states/south-kordofan-sd07/
+SD08,1,ولاية,State,النيل الأزرق,Blue Nile,blue-nile-sd08,SD08,,,,,,7,,11.025,34.102,https://openadmindata.org/sd/states/blue-nile-sd08/
+SD09,1,ولاية,State,النيل الأبيض,White Nile,white-nile-sd09,SD09,,,,,,9,,13.59,32.352,https://openadmindata.org/sd/states/white-nile-sd09/
+SD10,1,ولاية,State,البحر الأحمر,Red Sea,red-sea-sd10,SD10,,,,,,10,,20.074,35.413,https://openadmindata.org/sd/states/red-sea-sd10/
+SD11,1,ولاية,State,كسلا,Kassala,kassala-sd11,SD11,,,,,,11,,15.71,35.536,https://openadmindata.org/sd/states/kassala-sd11/
+SD12,1,ولاية,State,القضارف,Gedaref,gedaref-sd12,SD12,,,,,,12,,14.21,35.027,https://openadmindata.org/sd/states/gedaref-sd12/
+SD13,1,ولاية,State,شمال كردفان,North Kordofan,north-kordofan-sd13,SD13,,,,,,8,,14.389,29.437,https://openadmindata.org/sd/states/north-kordofan-sd13/
+SD14,1,ولاية,State,سنار,Sennar,sennar-sd14,SD14,,,,,,7,,12.923,34.075,https://openadmindata.org/sd/states/sennar-sd14/
+SD15,1,ولاية,State,الجزيرة,Aj Jazirah,aj-jazirah-sd15,SD15,,,,,,8,,14.512,33.284,https://openadmindata.org/sd/states/aj-jazirah-sd15/
+SD16,1,ولاية,State,نهر النيل,River Nile,river-nile-sd16,SD16,,,,,,7,,18.835,33.123,https://openadmindata.org/sd/states/river-nile-sd16/
+SD17,1,ولاية,State,الشمالية,Northern,northern-sd17,SD17,,,,,,7,,19.366,29.896,https://openadmindata.org/sd/states/northern-sd17/
+SD18,1,ولاية,State,غرب كردفان,West Kordofan,west-kordofan-sd18,SD18,,,,,,14,,11.869,28.221,https://openadmindata.org/sd/states/west-kordofan-sd18/
+SD19,1,ولاية,State,إدارية أبيي,Abyei PCA,abyei-pca-sd19,SD19,,,,,,1,,9.762,28.417,https://openadmindata.org/sd/states/abyei-pca-sd19/

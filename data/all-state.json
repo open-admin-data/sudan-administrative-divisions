@@ -26,7 +26,11 @@
       "lon": "28.417"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/abyei-pca-sd19/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD15",
@@ -55,7 +59,11 @@
       "lon": "33.284"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/aj-jazirah-sd15/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD08",
@@ -84,7 +92,11 @@
       "lon": "34.102"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/blue-nile-sd08/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD06",
@@ -113,7 +125,11 @@
       "lon": "23.234"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/central-darfur-sd06/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD05",
@@ -142,7 +158,11 @@
       "lon": "26.397"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/east-darfur-sd05/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD12",
@@ -171,7 +191,11 @@
       "lon": "35.027"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/gedaref-sd12/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD11",
@@ -200,7 +224,11 @@
       "lon": "35.536"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/kassala-sd11/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD01",
@@ -229,7 +257,11 @@
       "lon": "33.135"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/khartoum-sd01/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD02",
@@ -258,7 +290,11 @@
       "lon": "25.499"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/north-darfur-sd02/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD13",
@@ -287,7 +323,11 @@
       "lon": "29.437"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/north-kordofan-sd13/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD17",
@@ -316,7 +356,11 @@
       "lon": "29.896"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/northern-sd17/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD10",
@@ -345,7 +389,11 @@
       "lon": "35.413"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/red-sea-sd10/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD16",
@@ -374,7 +422,11 @@
       "lon": "33.123"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/river-nile-sd16/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD14",
@@ -403,7 +455,11 @@
       "lon": "34.075"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/sennar-sd14/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD03",
@@ -432,7 +488,11 @@
       "lon": "24.313"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/south-darfur-sd03/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD07",
@@ -461,7 +521,11 @@
       "lon": "30.914"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/south-kordofan-sd07/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD04",
@@ -490,7 +554,11 @@
       "lon": "22.71"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/west-darfur-sd04/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD18",
@@ -519,7 +587,11 @@
       "lon": "28.221"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/west-kordofan-sd18/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   },
   {
     "id": "SD09",
@@ -548,6 +620,10 @@
       "lon": "32.352"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/sd/states/white-nile-sd09/",
+      "api": "https://openadmindata.org/api/sd/"
+    }
   }
 ]

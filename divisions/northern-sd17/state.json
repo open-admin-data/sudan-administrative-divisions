@@ -25,5 +25,9 @@
     "lon": "29.896"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/northern-sd17/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

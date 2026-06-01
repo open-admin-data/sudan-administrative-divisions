@@ -25,5 +25,9 @@
     "lon": "33.135"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/khartoum-sd01/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

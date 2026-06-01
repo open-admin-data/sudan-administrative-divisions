@@ -25,5 +25,9 @@
     "lon": "24.313"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/south-darfur-sd03/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

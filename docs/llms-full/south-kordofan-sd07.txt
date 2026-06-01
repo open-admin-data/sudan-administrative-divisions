@@ -3,7 +3,7 @@
 > 17 localitys
 > Code: SD07
 > Coordinates: 11.229, 30.914
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Localitys
 

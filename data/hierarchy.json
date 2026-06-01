@@ -1,2536 +1,2539 @@
-[
-  {
-    "id": "SD19",
-    "name": {
-      "local": "إدارية أبيي",
-      "en": "Abyei PCA",
-      "slug": "abyei-pca-sd19"
-    },
-    "code": {
+{
+  "_attribution": "Data from Open Admin Data (https://openadmindata.org/sd/) — CC-BY-4.0. Please cite: https://github.com/open-admin-data/sudan-administrative-divisions",
+  "data": [
+    {
       "id": "SD19",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD19001",
-        "name": {
-          "local": "إدارية أبيي",
-          "en": "Abyei PCA area",
-          "slug": "abyei-pca-area-sd19001"
-        },
-        "code": {
+      "name": {
+        "local": "إدارية أبيي",
+        "en": "Abyei PCA",
+        "slug": "abyei-pca-sd19"
+      },
+      "code": {
+        "id": "SD19",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD19001",
-          "iso": null
+          "name": {
+            "local": "إدارية أبيي",
+            "en": "Abyei PCA area",
+            "slug": "abyei-pca-area-sd19001"
+          },
+          "code": {
+            "id": "SD19001",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD15",
-    "name": {
-      "local": "الجزيرة",
-      "en": "Aj Jazirah",
-      "slug": "aj-jazirah-sd15"
+      ]
     },
-    "code": {
+    {
       "id": "SD15",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD15034",
-        "name": {
-          "local": "الحصاحيصا",
-          "en": "Al Hasahisa",
-          "slug": "al-hasahisa-sd15034"
-        },
-        "code": {
+      "name": {
+        "local": "الجزيرة",
+        "en": "Aj Jazirah",
+        "slug": "aj-jazirah-sd15"
+      },
+      "code": {
+        "id": "SD15",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD15034",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD15035",
-        "name": {
-          "local": "الكاملين",
-          "en": "Al Kamlin",
-          "slug": "al-kamlin-sd15035"
+          "name": {
+            "local": "الحصاحيصا",
+            "en": "Al Hasahisa",
+            "slug": "al-hasahisa-sd15034"
+          },
+          "code": {
+            "id": "SD15034",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD15035",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD15036",
-        "name": {
-          "local": "المناقل",
-          "en": "Al Manaqil",
-          "slug": "al-manaqil-sd15036"
+          "name": {
+            "local": "الكاملين",
+            "en": "Al Kamlin",
+            "slug": "al-kamlin-sd15035"
+          },
+          "code": {
+            "id": "SD15035",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD15036",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD15037",
-        "name": {
-          "local": "القرشي",
-          "en": "Al Qurashi",
-          "slug": "al-qurashi-sd15037"
+          "name": {
+            "local": "المناقل",
+            "en": "Al Manaqil",
+            "slug": "al-manaqil-sd15036"
+          },
+          "code": {
+            "id": "SD15036",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD15037",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD15031",
-        "name": {
-          "local": "جنوب الجزيرة",
-          "en": "Janub Al Jazirah",
-          "slug": "janub-al-jazirah-sd15031"
+          "name": {
+            "local": "القرشي",
+            "en": "Al Qurashi",
+            "slug": "al-qurashi-sd15037"
+          },
+          "code": {
+            "id": "SD15037",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD15031",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD15030",
-        "name": {
-          "local": "مدني الكبري",
-          "en": "Medani Al Kubra",
-          "slug": "medani-al-kubra-sd15030"
+          "name": {
+            "local": "جنوب الجزيرة",
+            "en": "Janub Al Jazirah",
+            "slug": "janub-al-jazirah-sd15031"
+          },
+          "code": {
+            "id": "SD15031",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD15030",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD15033",
-        "name": {
-          "local": "شرق الجزيرة",
-          "en": "Sharg Al Jazirah",
-          "slug": "sharg-al-jazirah-sd15033"
+          "name": {
+            "local": "مدني الكبري",
+            "en": "Medani Al Kubra",
+            "slug": "medani-al-kubra-sd15030"
+          },
+          "code": {
+            "id": "SD15030",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD15033",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD15032",
-        "name": {
-          "local": "أم القري",
-          "en": "Um Algura",
-          "slug": "um-algura-sd15032"
+          "name": {
+            "local": "شرق الجزيرة",
+            "en": "Sharg Al Jazirah",
+            "slug": "sharg-al-jazirah-sd15033"
+          },
+          "code": {
+            "id": "SD15033",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD15032",
-          "iso": null
+          "name": {
+            "local": "أم القري",
+            "en": "Um Algura",
+            "slug": "um-algura-sd15032"
+          },
+          "code": {
+            "id": "SD15032",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD08",
-    "name": {
-      "local": "النيل الأزرق",
-      "en": "Blue Nile",
-      "slug": "blue-nile-sd08"
+      ]
     },
-    "code": {
+    {
       "id": "SD08",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD08106",
-        "name": {
-          "local": "الكرمك",
-          "en": "Al Kurmuk",
-          "slug": "al-kurmuk-sd08106"
-        },
-        "code": {
+      "name": {
+        "local": "النيل الأزرق",
+        "en": "Blue Nile",
+        "slug": "blue-nile-sd08"
+      },
+      "code": {
+        "id": "SD08",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD08106",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD08107",
-        "name": {
-          "local": "الروصيرص",
-          "en": "Ar Rusayris",
-          "slug": "ar-rusayris-sd08107"
+          "name": {
+            "local": "الكرمك",
+            "en": "Al Kurmuk",
+            "slug": "al-kurmuk-sd08106"
+          },
+          "code": {
+            "id": "SD08106",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD08107",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD08108",
-        "name": {
-          "local": "التضامن - ن ق",
-          "en": "At Tadamon - BN",
-          "slug": "at-tadamon-bn-sd08108"
+          "name": {
+            "local": "الروصيرص",
+            "en": "Ar Rusayris",
+            "slug": "ar-rusayris-sd08107"
+          },
+          "code": {
+            "id": "SD08107",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD08108",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD08104",
-        "name": {
-          "local": "باو",
-          "en": "Baw",
-          "slug": "baw-sd08104"
+          "name": {
+            "local": "التضامن - ن ق",
+            "en": "At Tadamon - BN",
+            "slug": "at-tadamon-bn-sd08108"
+          },
+          "code": {
+            "id": "SD08108",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD08104",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD08105",
-        "name": {
-          "local": "الدمازين",
-          "en": "Ed Damazine",
-          "slug": "ed-damazine-sd08105"
+          "name": {
+            "local": "باو",
+            "en": "Baw",
+            "slug": "baw-sd08104"
+          },
+          "code": {
+            "id": "SD08104",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD08105",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD08109",
-        "name": {
-          "local": "قيسان",
-          "en": "Geisan",
-          "slug": "geisan-sd08109"
+          "name": {
+            "local": "الدمازين",
+            "en": "Ed Damazine",
+            "slug": "ed-damazine-sd08105"
+          },
+          "code": {
+            "id": "SD08105",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD08109",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD08110",
-        "name": {
-          "local": "ود الماحي",
-          "en": "Wad Al Mahi",
-          "slug": "wad-al-mahi-sd08110"
+          "name": {
+            "local": "قيسان",
+            "en": "Geisan",
+            "slug": "geisan-sd08109"
+          },
+          "code": {
+            "id": "SD08109",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD08110",
-          "iso": null
+          "name": {
+            "local": "ود الماحي",
+            "en": "Wad Al Mahi",
+            "slug": "wad-al-mahi-sd08110"
+          },
+          "code": {
+            "id": "SD08110",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD06",
-    "name": {
-      "local": "وسط دارفور",
-      "en": "Central Darfur",
-      "slug": "central-darfur-sd06"
+      ]
     },
-    "code": {
+    {
       "id": "SD06",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD06110",
-        "name": {
-          "local": "أزوم",
-          "en": "Azum",
-          "slug": "azum-sd06110"
-        },
-        "code": {
+      "name": {
+        "local": "وسط دارفور",
+        "en": "Central Darfur",
+        "slug": "central-darfur-sd06"
+      },
+      "code": {
+        "id": "SD06",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD06110",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06112",
-        "name": {
-          "local": "بندسي",
-          "en": "Bendasi",
-          "slug": "bendasi-sd06112"
+          "name": {
+            "local": "أزوم",
+            "en": "Azum",
+            "slug": "azum-sd06110"
+          },
+          "code": {
+            "id": "SD06110",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06112",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06131",
-        "name": {
-          "local": "غرب جبل مرة",
-          "en": "Gharb Jabal Marrah",
-          "slug": "gharb-jabal-marrah-sd06131"
+          "name": {
+            "local": "بندسي",
+            "en": "Bendasi",
+            "slug": "bendasi-sd06112"
+          },
+          "code": {
+            "id": "SD06112",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06131",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06130",
-        "name": {
-          "local": "مكجر",
-          "en": "Mukjar",
-          "slug": "mukjar-sd06130"
+          "name": {
+            "local": "غرب جبل مرة",
+            "en": "Gharb Jabal Marrah",
+            "slug": "gharb-jabal-marrah-sd06131"
+          },
+          "code": {
+            "id": "SD06131",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06130",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06132",
-        "name": {
-          "local": "شمال جبل مرة",
-          "en": "Shamal Jabal Marrah",
-          "slug": "shamal-jabal-marrah-sd06132"
+          "name": {
+            "local": "مكجر",
+            "en": "Mukjar",
+            "slug": "mukjar-sd06130"
+          },
+          "code": {
+            "id": "SD06130",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06132",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06135",
-        "name": {
-          "local": "أم دخن",
-          "en": "Um Dukhun",
-          "slug": "um-dukhun-sd06135"
+          "name": {
+            "local": "شمال جبل مرة",
+            "en": "Shamal Jabal Marrah",
+            "slug": "shamal-jabal-marrah-sd06132"
+          },
+          "code": {
+            "id": "SD06132",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06135",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06137",
-        "name": {
-          "local": "وادي صالح",
-          "en": "Wadi Salih",
-          "slug": "wadi-salih-sd06137"
+          "name": {
+            "local": "أم دخن",
+            "en": "Um Dukhun",
+            "slug": "um-dukhun-sd06135"
+          },
+          "code": {
+            "id": "SD06135",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06137",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06139",
-        "name": {
-          "local": "وسط جبل مرة",
-          "en": "Wasat Jabal Marrah",
-          "slug": "wasat-jabal-marrah-sd06139"
+          "name": {
+            "local": "وادي صالح",
+            "en": "Wadi Salih",
+            "slug": "wadi-salih-sd06137"
+          },
+          "code": {
+            "id": "SD06137",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06139",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD06138",
-        "name": {
-          "local": "زالنجى",
-          "en": "Zalingi",
-          "slug": "zalingi-sd06138"
+          "name": {
+            "local": "وسط جبل مرة",
+            "en": "Wasat Jabal Marrah",
+            "slug": "wasat-jabal-marrah-sd06139"
+          },
+          "code": {
+            "id": "SD06139",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD06138",
-          "iso": null
+          "name": {
+            "local": "زالنجى",
+            "en": "Zalingi",
+            "slug": "zalingi-sd06138"
+          },
+          "code": {
+            "id": "SD06138",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD05",
-    "name": {
-      "local": "شرق دارفور",
-      "en": "East Darfur",
-      "slug": "east-darfur-sd05"
+      ]
     },
-    "code": {
+    {
       "id": "SD05",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD05140",
-        "name": {
-          "local": "أبو جابرة",
-          "en": "Abu Jabrah",
-          "slug": "abu-jabrah-sd05140"
-        },
-        "code": {
+      "name": {
+        "local": "شرق دارفور",
+        "en": "East Darfur",
+        "slug": "east-darfur-sd05"
+      },
+      "code": {
+        "id": "SD05",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD05140",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05155",
-        "name": {
-          "local": "أبو كارنكا",
-          "en": "Abu Karinka",
-          "slug": "abu-karinka-sd05155"
+          "name": {
+            "local": "أبو جابرة",
+            "en": "Abu Jabrah",
+            "slug": "abu-jabrah-sd05140"
+          },
+          "code": {
+            "id": "SD05140",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05155",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05142",
-        "name": {
-          "local": "الضعين",
-          "en": "Ad Du'ayn",
-          "slug": "ad-duayn-sd05142"
+          "name": {
+            "local": "أبو كارنكا",
+            "en": "Abu Karinka",
+            "slug": "abu-karinka-sd05155"
+          },
+          "code": {
+            "id": "SD05155",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05142",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05139",
-        "name": {
-          "local": "عديلة",
-          "en": "Adila",
-          "slug": "adila-sd05139"
+          "name": {
+            "local": "الضعين",
+            "en": "Ad Du'ayn",
+            "slug": "ad-duayn-sd05142"
+          },
+          "code": {
+            "id": "SD05142",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05139",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05152",
-        "name": {
-          "local": "الفردوس",
-          "en": "Al Firdous",
-          "slug": "al-firdous-sd05152"
+          "name": {
+            "local": "عديلة",
+            "en": "Adila",
+            "slug": "adila-sd05139"
+          },
+          "code": {
+            "id": "SD05139",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05152",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05163",
-        "name": {
-          "local": "عسلاية",
-          "en": "Assalaya",
-          "slug": "assalaya-sd05163"
+          "name": {
+            "local": "الفردوس",
+            "en": "Al Firdous",
+            "slug": "al-firdous-sd05152"
+          },
+          "code": {
+            "id": "SD05152",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05163",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05160",
-        "name": {
-          "local": "بحر العرب",
-          "en": "Bahr Al Arab",
-          "slug": "bahr-al-arab-sd05160"
+          "name": {
+            "local": "عسلاية",
+            "en": "Assalaya",
+            "slug": "assalaya-sd05163"
+          },
+          "code": {
+            "id": "SD05163",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05160",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05148",
-        "name": {
-          "local": "شعيرية",
-          "en": "Shia'ria",
-          "slug": "shiaria-sd05148"
+          "name": {
+            "local": "بحر العرب",
+            "en": "Bahr Al Arab",
+            "slug": "bahr-al-arab-sd05160"
+          },
+          "code": {
+            "id": "SD05160",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05148",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD05165",
-        "name": {
-          "local": "يس",
-          "en": "Yassin",
-          "slug": "yassin-sd05165"
+          "name": {
+            "local": "شعيرية",
+            "en": "Shia'ria",
+            "slug": "shiaria-sd05148"
+          },
+          "code": {
+            "id": "SD05148",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD05165",
-          "iso": null
+          "name": {
+            "local": "يس",
+            "en": "Yassin",
+            "slug": "yassin-sd05165"
+          },
+          "code": {
+            "id": "SD05165",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD12",
-    "name": {
-      "local": "القضارف",
-      "en": "Gedaref",
-      "slug": "gedaref-sd12"
+      ]
     },
-    "code": {
+    {
       "id": "SD12",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD12073",
-        "name": {
-          "local": "البطانة",
-          "en": "Al Butanah",
-          "slug": "al-butanah-sd12073"
-        },
-        "code": {
+      "name": {
+        "local": "القضارف",
+        "en": "Gedaref",
+        "slug": "gedaref-sd12"
+      },
+      "code": {
+        "id": "SD12",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD12073",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12074",
-        "name": {
-          "local": "الفاو",
-          "en": "Al Fao",
-          "slug": "al-fao-sd12074"
+          "name": {
+            "local": "البطانة",
+            "en": "Al Butanah",
+            "slug": "al-butanah-sd12073"
+          },
+          "code": {
+            "id": "SD12073",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12074",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12075",
-        "name": {
-          "local": "الفشقة",
-          "en": "Al Fashaga",
-          "slug": "al-fashaga-sd12075"
+          "name": {
+            "local": "الفاو",
+            "en": "Al Fao",
+            "slug": "al-fao-sd12074"
+          },
+          "code": {
+            "id": "SD12074",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12075",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12078",
-        "name": {
-          "local": "القلابات الغربية - كساب",
-          "en": "Al Galabat Al Gharbyah - Kassab",
-          "slug": "al-galabat-al-gharbyah-kassab-sd12078"
+          "name": {
+            "local": "الفشقة",
+            "en": "Al Fashaga",
+            "slug": "al-fashaga-sd12075"
+          },
+          "code": {
+            "id": "SD12075",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12078",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12082",
-        "name": {
-          "local": "المفازة",
-          "en": "Al Mafaza",
-          "slug": "al-mafaza-sd12082"
+          "name": {
+            "local": "القلابات الغربية - كساب",
+            "en": "Al Galabat Al Gharbyah - Kassab",
+            "slug": "al-galabat-al-gharbyah-kassab-sd12078"
+          },
+          "code": {
+            "id": "SD12078",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12082",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12076",
-        "name": {
-          "local": "القريشة",
-          "en": "Al Qureisha",
-          "slug": "al-qureisha-sd12076"
+          "name": {
+            "local": "المفازة",
+            "en": "Al Mafaza",
+            "slug": "al-mafaza-sd12082"
+          },
+          "code": {
+            "id": "SD12082",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12076",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12084",
-        "name": {
-          "local": "الرهد",
-          "en": "Ar Rahad",
-          "slug": "ar-rahad-sd12084"
+          "name": {
+            "local": "القريشة",
+            "en": "Al Qureisha",
+            "slug": "al-qureisha-sd12076"
+          },
+          "code": {
+            "id": "SD12076",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12084",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12077",
-        "name": {
-          "local": "باسندة",
-          "en": "Basundah",
-          "slug": "basundah-sd12077"
+          "name": {
+            "local": "الرهد",
+            "en": "Ar Rahad",
+            "slug": "ar-rahad-sd12084"
+          },
+          "code": {
+            "id": "SD12084",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12077",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12079",
-        "name": {
-          "local": "قلع النحل",
-          "en": "Gala'a Al Nahal",
-          "slug": "galaa-al-nahal-sd12079"
+          "name": {
+            "local": "باسندة",
+            "en": "Basundah",
+            "slug": "basundah-sd12077"
+          },
+          "code": {
+            "id": "SD12077",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12079",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12083",
-        "name": {
-          "local": "القلابات الشرقية",
-          "en": "Galabat Ash-Shargiah",
-          "slug": "galabat-ash-shargiah-sd12083"
+          "name": {
+            "local": "قلع النحل",
+            "en": "Gala'a Al Nahal",
+            "slug": "galaa-al-nahal-sd12079"
+          },
+          "code": {
+            "id": "SD12079",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12083",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12080",
-        "name": {
-          "local": "مدينة القضارف",
-          "en": "Madeinat Al Gedaref",
-          "slug": "madeinat-al-gedaref-sd12080"
+          "name": {
+            "local": "القلابات الشرقية",
+            "en": "Galabat Ash-Shargiah",
+            "slug": "galabat-ash-shargiah-sd12083"
+          },
+          "code": {
+            "id": "SD12083",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12080",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD12081",
-        "name": {
-          "local": "وسط القضارف",
-          "en": "Wasat Al Gedaref",
-          "slug": "wasat-al-gedaref-sd12081"
+          "name": {
+            "local": "مدينة القضارف",
+            "en": "Madeinat Al Gedaref",
+            "slug": "madeinat-al-gedaref-sd12080"
+          },
+          "code": {
+            "id": "SD12080",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD12081",
-          "iso": null
+          "name": {
+            "local": "وسط القضارف",
+            "en": "Wasat Al Gedaref",
+            "slug": "wasat-al-gedaref-sd12081"
+          },
+          "code": {
+            "id": "SD12081",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD11",
-    "name": {
-      "local": "كسلا",
-      "en": "Kassala",
-      "slug": "kassala-sd11"
+      ]
     },
-    "code": {
+    {
       "id": "SD11",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD11052",
-        "name": {
-          "local": "حلفا الجديدة",
-          "en": "Halfa Aj Jadeedah",
-          "slug": "halfa-aj-jadeedah-sd11052"
-        },
-        "code": {
+      "name": {
+        "local": "كسلا",
+        "en": "Kassala",
+        "slug": "kassala-sd11"
+      },
+      "code": {
+        "id": "SD11",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD11052",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11053",
-        "name": {
-          "local": "مدينة كسلا",
-          "en": "Madeinat Kassala",
-          "slug": "madeinat-kassala-sd11053"
+          "name": {
+            "local": "حلفا الجديدة",
+            "en": "Halfa Aj Jadeedah",
+            "slug": "halfa-aj-jadeedah-sd11052"
+          },
+          "code": {
+            "id": "SD11052",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11053",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11055",
-        "name": {
-          "local": "ريفى أروما",
-          "en": "Reifi Aroma",
-          "slug": "reifi-aroma-sd11055"
+          "name": {
+            "local": "مدينة كسلا",
+            "en": "Madeinat Kassala",
+            "slug": "madeinat-kassala-sd11053"
+          },
+          "code": {
+            "id": "SD11053",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11055",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11054",
-        "name": {
-          "local": "ريفى غرب كسلا",
-          "en": "Reifi Gharb Kassala",
-          "slug": "reifi-gharb-kassala-sd11054"
+          "name": {
+            "local": "ريفى أروما",
+            "en": "Reifi Aroma",
+            "slug": "reifi-aroma-sd11055"
+          },
+          "code": {
+            "id": "SD11055",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11054",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11058",
-        "name": {
-          "local": "ريفى همش كوريب",
-          "en": "Reifi Hamashkureib",
-          "slug": "reifi-hamashkureib-sd11058"
+          "name": {
+            "local": "ريفى غرب كسلا",
+            "en": "Reifi Gharb Kassala",
+            "slug": "reifi-gharb-kassala-sd11054"
+          },
+          "code": {
+            "id": "SD11054",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11058",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11056",
-        "name": {
-          "local": "ريفى كسلا",
-          "en": "Reifi Kassla",
-          "slug": "reifi-kassla-sd11056"
+          "name": {
+            "local": "ريفى همش كوريب",
+            "en": "Reifi Hamashkureib",
+            "slug": "reifi-hamashkureib-sd11058"
+          },
+          "code": {
+            "id": "SD11058",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11056",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11060",
-        "name": {
-          "local": "ريفى خشم القربة",
-          "en": "Reifi Khashm Elgirba",
-          "slug": "reifi-khashm-elgirba-sd11060"
+          "name": {
+            "local": "ريفى كسلا",
+            "en": "Reifi Kassla",
+            "slug": "reifi-kassla-sd11056"
+          },
+          "code": {
+            "id": "SD11056",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11060",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11062",
-        "name": {
-          "local": "ريفى نهر عطبرة",
-          "en": "Reifi Nahr Atbara",
-          "slug": "reifi-nahr-atbara-sd11062"
+          "name": {
+            "local": "ريفى خشم القربة",
+            "en": "Reifi Khashm Elgirba",
+            "slug": "reifi-khashm-elgirba-sd11060"
+          },
+          "code": {
+            "id": "SD11060",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11062",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11057",
-        "name": {
-          "local": "ريفى شمال الدلتا",
-          "en": "Reifi Shamal Ad Delta",
-          "slug": "reifi-shamal-ad-delta-sd11057"
+          "name": {
+            "local": "ريفى نهر عطبرة",
+            "en": "Reifi Nahr Atbara",
+            "slug": "reifi-nahr-atbara-sd11062"
+          },
+          "code": {
+            "id": "SD11062",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11057",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11059",
-        "name": {
-          "local": "ريفى تلكوك",
-          "en": "Reifi Telkok",
-          "slug": "reifi-telkok-sd11059"
+          "name": {
+            "local": "ريفى شمال الدلتا",
+            "en": "Reifi Shamal Ad Delta",
+            "slug": "reifi-shamal-ad-delta-sd11057"
+          },
+          "code": {
+            "id": "SD11057",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11059",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD11061",
-        "name": {
-          "local": "ريفى ود الحليو",
-          "en": "Reifi Wad Elhilaiw",
-          "slug": "reifi-wad-elhilaiw-sd11061"
+          "name": {
+            "local": "ريفى تلكوك",
+            "en": "Reifi Telkok",
+            "slug": "reifi-telkok-sd11059"
+          },
+          "code": {
+            "id": "SD11059",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD11061",
-          "iso": null
+          "name": {
+            "local": "ريفى ود الحليو",
+            "en": "Reifi Wad Elhilaiw",
+            "slug": "reifi-wad-elhilaiw-sd11061"
+          },
+          "code": {
+            "id": "SD11061",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD01",
-    "name": {
-      "local": "الخرطوم",
-      "en": "Khartoum",
-      "slug": "khartoum-sd01"
+      ]
     },
-    "code": {
+    {
       "id": "SD01",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD01003",
-        "name": {
-          "local": "بحري",
-          "en": "Bahri",
-          "slug": "bahri-sd01003"
-        },
-        "code": {
+      "name": {
+        "local": "الخرطوم",
+        "en": "Khartoum",
+        "slug": "khartoum-sd01"
+      },
+      "code": {
+        "id": "SD01",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD01003",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD01001",
-        "name": {
-          "local": "جبل أولياء",
-          "en": "Jebel Awlia",
-          "slug": "jebel-awlia-sd01001"
+          "name": {
+            "local": "بحري",
+            "en": "Bahri",
+            "slug": "bahri-sd01003"
+          },
+          "code": {
+            "id": "SD01003",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD01001",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD01005",
-        "name": {
-          "local": "كرري",
-          "en": "Karrari",
-          "slug": "karrari-sd01005"
+          "name": {
+            "local": "جبل أولياء",
+            "en": "Jebel Awlia",
+            "slug": "jebel-awlia-sd01001"
+          },
+          "code": {
+            "id": "SD01001",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD01005",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD01007",
-        "name": {
-          "local": "الخرطوم",
-          "en": "Khartoum",
-          "slug": "khartoum-sd01007"
+          "name": {
+            "local": "كرري",
+            "en": "Karrari",
+            "slug": "karrari-sd01005"
+          },
+          "code": {
+            "id": "SD01005",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD01007",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD01004",
-        "name": {
-          "local": "شرق النيل",
-          "en": "Sharg An Neel",
-          "slug": "sharg-an-neel-sd01004"
+          "name": {
+            "local": "الخرطوم",
+            "en": "Khartoum",
+            "slug": "khartoum-sd01007"
+          },
+          "code": {
+            "id": "SD01007",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD01004",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD01002",
-        "name": {
-          "local": "أمبدة",
-          "en": "Um Bada",
-          "slug": "um-bada-sd01002"
+          "name": {
+            "local": "شرق النيل",
+            "en": "Sharg An Neel",
+            "slug": "sharg-an-neel-sd01004"
+          },
+          "code": {
+            "id": "SD01004",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD01002",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD01006",
-        "name": {
-          "local": "أم درمان",
-          "en": "Um Durman",
-          "slug": "um-durman-sd01006"
+          "name": {
+            "local": "أمبدة",
+            "en": "Um Bada",
+            "slug": "um-bada-sd01002"
+          },
+          "code": {
+            "id": "SD01002",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD01006",
-          "iso": null
+          "name": {
+            "local": "أم درمان",
+            "en": "Um Durman",
+            "slug": "um-durman-sd01006"
+          },
+          "code": {
+            "id": "SD01006",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD02",
-    "name": {
-      "local": "شمال دارفور",
-      "en": "North Darfur",
-      "slug": "north-darfur-sd02"
+      ]
     },
-    "code": {
+    {
       "id": "SD02",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD02114",
-        "name": {
-          "local": "الفاشر",
-          "en": "Al Fasher",
-          "slug": "al-fasher-sd02114"
-        },
-        "code": {
+      "name": {
+        "local": "شمال دارفور",
+        "en": "North Darfur",
+        "slug": "north-darfur-sd02"
+      },
+      "code": {
+        "id": "SD02",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD02114",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02116",
-        "name": {
-          "local": "الكومة",
-          "en": "Al Koma",
-          "slug": "al-koma-sd02116"
+          "name": {
+            "local": "الفاشر",
+            "en": "Al Fasher",
+            "slug": "al-fasher-sd02114"
+          },
+          "code": {
+            "id": "SD02114",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02116",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02169",
-        "name": {
-          "local": "اللعيت",
-          "en": "Al Lait",
-          "slug": "al-lait-sd02169"
+          "name": {
+            "local": "الكومة",
+            "en": "Al Koma",
+            "slug": "al-koma-sd02116"
+          },
+          "code": {
+            "id": "SD02116",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02169",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02117",
-        "name": {
-          "local": "المالحة",
-          "en": "Al Malha",
-          "slug": "al-malha-sd02117"
+          "name": {
+            "local": "اللعيت",
+            "en": "Al Lait",
+            "slug": "al-lait-sd02169"
+          },
+          "code": {
+            "id": "SD02169",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02117",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02118",
-        "name": {
-          "local": "السريف",
-          "en": "As Serief",
-          "slug": "as-serief-sd02118"
+          "name": {
+            "local": "المالحة",
+            "en": "Al Malha",
+            "slug": "al-malha-sd02117"
+          },
+          "code": {
+            "id": "SD02117",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02118",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02119",
-        "name": {
-          "local": "الطويشة",
-          "en": "At Tawisha",
-          "slug": "at-tawisha-sd02119"
+          "name": {
+            "local": "السريف",
+            "en": "As Serief",
+            "slug": "as-serief-sd02118"
+          },
+          "code": {
+            "id": "SD02118",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02119",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02171",
-        "name": {
-          "local": "الطينة",
-          "en": "At Tina",
-          "slug": "at-tina-sd02171"
+          "name": {
+            "local": "الطويشة",
+            "en": "At Tawisha",
+            "slug": "at-tawisha-sd02119"
+          },
+          "code": {
+            "id": "SD02119",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02171",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02113",
-        "name": {
-          "local": "دار السلام",
-          "en": "Dar As Salam",
-          "slug": "dar-as-salam-sd02113"
+          "name": {
+            "local": "الطينة",
+            "en": "At Tina",
+            "slug": "at-tina-sd02171"
+          },
+          "code": {
+            "id": "SD02171",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02113",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02124",
-        "name": {
-          "local": "كبكابية",
-          "en": "Kebkabiya",
-          "slug": "kebkabiya-sd02124"
+          "name": {
+            "local": "دار السلام",
+            "en": "Dar As Salam",
+            "slug": "dar-as-salam-sd02113"
+          },
+          "code": {
+            "id": "SD02113",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02124",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02126",
-        "name": {
-          "local": "كلمندو",
-          "en": "Kelemando",
-          "slug": "kelemando-sd02126"
+          "name": {
+            "local": "كبكابية",
+            "en": "Kebkabiya",
+            "slug": "kebkabiya-sd02124"
+          },
+          "code": {
+            "id": "SD02124",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02126",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02168",
-        "name": {
-          "local": "كرنوي",
-          "en": "Kernoi",
-          "slug": "kernoi-sd02168"
+          "name": {
+            "local": "كلمندو",
+            "en": "Kelemando",
+            "slug": "kelemando-sd02126"
+          },
+          "code": {
+            "id": "SD02126",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02168",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02128",
-        "name": {
-          "local": "كتم",
-          "en": "Kutum",
-          "slug": "kutum-sd02128"
+          "name": {
+            "local": "كرنوي",
+            "en": "Kernoi",
+            "slug": "kernoi-sd02168"
+          },
+          "code": {
+            "id": "SD02168",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02128",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02129",
-        "name": {
-          "local": "مليط",
-          "en": "Melit",
-          "slug": "melit-sd02129"
+          "name": {
+            "local": "كتم",
+            "en": "Kutum",
+            "slug": "kutum-sd02128"
+          },
+          "code": {
+            "id": "SD02128",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02129",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02133",
-        "name": {
-          "local": "سرف عمرة",
-          "en": "Saraf Omra",
-          "slug": "saraf-omra-sd02133"
+          "name": {
+            "local": "مليط",
+            "en": "Melit",
+            "slug": "melit-sd02129"
+          },
+          "code": {
+            "id": "SD02129",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02133",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02170",
-        "name": {
-          "local": "طويلة",
-          "en": "Tawila",
-          "slug": "tawila-sd02170"
+          "name": {
+            "local": "سرف عمرة",
+            "en": "Saraf Omra",
+            "slug": "saraf-omra-sd02133"
+          },
+          "code": {
+            "id": "SD02133",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02170",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02120",
-        "name": {
-          "local": "أم برو",
-          "en": "Um Baru",
-          "slug": "um-baru-sd02120"
+          "name": {
+            "local": "طويلة",
+            "en": "Tawila",
+            "slug": "tawila-sd02170"
+          },
+          "code": {
+            "id": "SD02170",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02120",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD02136",
-        "name": {
-          "local": "أم كدادة",
-          "en": "Um Kadadah",
-          "slug": "um-kadadah-sd02136"
+          "name": {
+            "local": "أم برو",
+            "en": "Um Baru",
+            "slug": "um-baru-sd02120"
+          },
+          "code": {
+            "id": "SD02120",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD02136",
-          "iso": null
+          "name": {
+            "local": "أم كدادة",
+            "en": "Um Kadadah",
+            "slug": "um-kadadah-sd02136"
+          },
+          "code": {
+            "id": "SD02136",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD13",
-    "name": {
-      "local": "شمال كردفان",
-      "en": "North Kordofan",
-      "slug": "north-kordofan-sd13"
+      ]
     },
-    "code": {
+    {
       "id": "SD13",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD13030",
-        "name": {
-          "local": "الرهد",
-          "en": "Ar Rahad",
-          "slug": "ar-rahad-sd13030"
-        },
-        "code": {
+      "name": {
+        "local": "شمال كردفان",
+        "en": "North Kordofan",
+        "slug": "north-kordofan-sd13"
+      },
+      "code": {
+        "id": "SD13",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD13030",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD13026",
-        "name": {
-          "local": "بارا",
-          "en": "Bara",
-          "slug": "bara-sd13026"
+          "name": {
+            "local": "الرهد",
+            "en": "Ar Rahad",
+            "slug": "ar-rahad-sd13030"
+          },
+          "code": {
+            "id": "SD13030",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD13026",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD13027",
-        "name": {
-          "local": "جبرة الشيخ",
-          "en": "Gebrat Al Sheikh",
-          "slug": "gebrat-al-sheikh-sd13027"
+          "name": {
+            "local": "بارا",
+            "en": "Bara",
+            "slug": "bara-sd13026"
+          },
+          "code": {
+            "id": "SD13026",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD13027",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD13029",
-        "name": {
-          "local": "غرب بارا",
-          "en": "Gharb Bara",
-          "slug": "gharb-bara-sd13029"
+          "name": {
+            "local": "جبرة الشيخ",
+            "en": "Gebrat Al Sheikh",
+            "slug": "gebrat-al-sheikh-sd13027"
+          },
+          "code": {
+            "id": "SD13027",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD13029",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD13024",
-        "name": {
-          "local": "شيكان",
-          "en": "Sheikan",
-          "slug": "sheikan-sd13024"
+          "name": {
+            "local": "غرب بارا",
+            "en": "Gharb Bara",
+            "slug": "gharb-bara-sd13029"
+          },
+          "code": {
+            "id": "SD13029",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD13024",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD13025",
-        "name": {
-          "local": "سودري",
-          "en": "Soudari",
-          "slug": "soudari-sd13025"
+          "name": {
+            "local": "شيكان",
+            "en": "Sheikan",
+            "slug": "sheikan-sd13024"
+          },
+          "code": {
+            "id": "SD13024",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD13025",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD13028",
-        "name": {
-          "local": "أم دم حاج أحمد",
-          "en": "Um Dam Haj Ahmed",
-          "slug": "um-dam-haj-ahmed-sd13028"
+          "name": {
+            "local": "سودري",
+            "en": "Soudari",
+            "slug": "soudari-sd13025"
+          },
+          "code": {
+            "id": "SD13025",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD13028",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD13023",
-        "name": {
-          "local": "أم روابة",
-          "en": "Um Rawaba",
-          "slug": "um-rawaba-sd13023"
+          "name": {
+            "local": "أم دم حاج أحمد",
+            "en": "Um Dam Haj Ahmed",
+            "slug": "um-dam-haj-ahmed-sd13028"
+          },
+          "code": {
+            "id": "SD13028",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD13023",
-          "iso": null
+          "name": {
+            "local": "أم روابة",
+            "en": "Um Rawaba",
+            "slug": "um-rawaba-sd13023"
+          },
+          "code": {
+            "id": "SD13023",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD17",
-    "name": {
-      "local": "الشمالية",
-      "en": "Northern",
-      "slug": "northern-sd17"
+      ]
     },
-    "code": {
+    {
       "id": "SD17",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD17019",
-        "name": {
-          "local": "الدبة",
-          "en": "Ad Dabbah",
-          "slug": "ad-dabbah-sd17019"
-        },
-        "code": {
+      "name": {
+        "local": "الشمالية",
+        "en": "Northern",
+        "slug": "northern-sd17"
+      },
+      "code": {
+        "id": "SD17",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD17019",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD17016",
-        "name": {
-          "local": "البرقيق",
-          "en": "Al Burgaig",
-          "slug": "al-burgaig-sd17016"
+          "name": {
+            "local": "الدبة",
+            "en": "Ad Dabbah",
+            "slug": "ad-dabbah-sd17019"
+          },
+          "code": {
+            "id": "SD17019",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD17016",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD17018",
-        "name": {
-          "local": "القولد",
-          "en": "Al Golid",
-          "slug": "al-golid-sd17018"
+          "name": {
+            "local": "البرقيق",
+            "en": "Al Burgaig",
+            "slug": "al-burgaig-sd17016"
+          },
+          "code": {
+            "id": "SD17016",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD17018",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD17015",
-        "name": {
-          "local": "دلقو",
-          "en": "Delgo",
-          "slug": "delgo-sd17015"
+          "name": {
+            "local": "القولد",
+            "en": "Al Golid",
+            "slug": "al-golid-sd17018"
+          },
+          "code": {
+            "id": "SD17018",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD17015",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD17017",
-        "name": {
-          "local": "دنقلا",
-          "en": "Dongola",
-          "slug": "dongola-sd17017"
+          "name": {
+            "local": "دلقو",
+            "en": "Delgo",
+            "slug": "delgo-sd17015"
+          },
+          "code": {
+            "id": "SD17015",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD17017",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD17014",
-        "name": {
-          "local": "حلفا",
-          "en": "Halfa",
-          "slug": "halfa-sd17014"
+          "name": {
+            "local": "دنقلا",
+            "en": "Dongola",
+            "slug": "dongola-sd17017"
+          },
+          "code": {
+            "id": "SD17017",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD17014",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD17020",
-        "name": {
-          "local": "مروي",
-          "en": "Merwoe",
-          "slug": "merwoe-sd17020"
+          "name": {
+            "local": "حلفا",
+            "en": "Halfa",
+            "slug": "halfa-sd17014"
+          },
+          "code": {
+            "id": "SD17014",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD17020",
-          "iso": null
+          "name": {
+            "local": "مروي",
+            "en": "Merwoe",
+            "slug": "merwoe-sd17020"
+          },
+          "code": {
+            "id": "SD17020",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD10",
-    "name": {
-      "local": "البحر الأحمر",
-      "en": "Red Sea",
-      "slug": "red-sea-sd10"
+      ]
     },
-    "code": {
+    {
       "id": "SD10",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD10072",
-        "name": {
-          "local": "عقيق",
-          "en": "Agig",
-          "slug": "agig-sd10072"
-        },
-        "code": {
+      "name": {
+        "local": "البحر الأحمر",
+        "en": "Red Sea",
+        "slug": "red-sea-sd10"
+      },
+      "code": {
+        "id": "SD10",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD10072",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10069",
-        "name": {
-          "local": "القنب",
-          "en": "Al Ganab",
-          "slug": "al-ganab-sd10069"
+          "name": {
+            "local": "عقيق",
+            "en": "Agig",
+            "slug": "agig-sd10072"
+          },
+          "code": {
+            "id": "SD10072",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10069",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10063",
-        "name": {
-          "local": "درديب",
-          "en": "Dordieb",
-          "slug": "dordieb-sd10063"
+          "name": {
+            "local": "القنب",
+            "en": "Al Ganab",
+            "slug": "al-ganab-sd10069"
+          },
+          "code": {
+            "id": "SD10069",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10063",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10066",
-        "name": {
-          "local": "حلايب",
-          "en": "Hala'ib",
-          "slug": "halaib-sd10066"
+          "name": {
+            "local": "درديب",
+            "en": "Dordieb",
+            "slug": "dordieb-sd10063"
+          },
+          "code": {
+            "id": "SD10063",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10066",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10070",
-        "name": {
-          "local": "هيا",
-          "en": "Haya",
-          "slug": "haya-sd10070"
+          "name": {
+            "local": "حلايب",
+            "en": "Hala'ib",
+            "slug": "halaib-sd10066"
+          },
+          "code": {
+            "id": "SD10066",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10070",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10067",
-        "name": {
-          "local": "جبيت المعادن",
-          "en": "Jubayt Elma'aadin",
-          "slug": "jubayt-elmaaadin-sd10067"
+          "name": {
+            "local": "هيا",
+            "en": "Haya",
+            "slug": "haya-sd10070"
+          },
+          "code": {
+            "id": "SD10070",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10067",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10064",
-        "name": {
-          "local": "بورتسودان",
-          "en": "Port Sudan",
-          "slug": "port-sudan-sd10064"
+          "name": {
+            "local": "جبيت المعادن",
+            "en": "Jubayt Elma'aadin",
+            "slug": "jubayt-elmaaadin-sd10067"
+          },
+          "code": {
+            "id": "SD10067",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10064",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10068",
-        "name": {
-          "local": "سواكن",
-          "en": "Sawakin",
-          "slug": "sawakin-sd10068"
+          "name": {
+            "local": "بورتسودان",
+            "en": "Port Sudan",
+            "slug": "port-sudan-sd10064"
+          },
+          "code": {
+            "id": "SD10064",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10068",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10071",
-        "name": {
-          "local": "سنكات",
-          "en": "Sinkat",
-          "slug": "sinkat-sd10071"
+          "name": {
+            "local": "سواكن",
+            "en": "Sawakin",
+            "slug": "sawakin-sd10068"
+          },
+          "code": {
+            "id": "SD10068",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10071",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD10065",
-        "name": {
-          "local": "طوكر",
-          "en": "Tawkar",
-          "slug": "tawkar-sd10065"
+          "name": {
+            "local": "سنكات",
+            "en": "Sinkat",
+            "slug": "sinkat-sd10071"
+          },
+          "code": {
+            "id": "SD10071",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD10065",
-          "iso": null
+          "name": {
+            "local": "طوكر",
+            "en": "Tawkar",
+            "slug": "tawkar-sd10065"
+          },
+          "code": {
+            "id": "SD10065",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD16",
-    "name": {
-      "local": "نهر النيل",
-      "en": "River Nile",
-      "slug": "river-nile-sd16"
+      ]
     },
-    "code": {
+    {
       "id": "SD16",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD16008",
-        "name": {
-          "local": "أبو حمد",
-          "en": "Abu Hamad",
-          "slug": "abu-hamad-sd16008"
-        },
-        "code": {
+      "name": {
+        "local": "نهر النيل",
+        "en": "River Nile",
+        "slug": "river-nile-sd16"
+      },
+      "code": {
+        "id": "SD16",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD16008",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD16011",
-        "name": {
-          "local": "الدامر",
-          "en": "Ad Damar",
-          "slug": "ad-damar-sd16011"
+          "name": {
+            "local": "أبو حمد",
+            "en": "Abu Hamad",
+            "slug": "abu-hamad-sd16008"
+          },
+          "code": {
+            "id": "SD16008",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD16011",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD16014",
-        "name": {
-          "local": "البحيرة",
-          "en": "Al Buhaira",
-          "slug": "al-buhaira-sd16014"
+          "name": {
+            "local": "الدامر",
+            "en": "Ad Damar",
+            "slug": "ad-damar-sd16011"
+          },
+          "code": {
+            "id": "SD16011",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD16014",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD16009",
-        "name": {
-          "local": "المتمة",
-          "en": "Al Matama",
-          "slug": "al-matama-sd16009"
+          "name": {
+            "local": "البحيرة",
+            "en": "Al Buhaira",
+            "slug": "al-buhaira-sd16014"
+          },
+          "code": {
+            "id": "SD16014",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD16009",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD16012",
-        "name": {
-          "local": "عطبرة",
-          "en": "Atbara",
-          "slug": "atbara-sd16012"
+          "name": {
+            "local": "المتمة",
+            "en": "Al Matama",
+            "slug": "al-matama-sd16009"
+          },
+          "code": {
+            "id": "SD16009",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD16012",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD16013",
-        "name": {
-          "local": "بربر",
-          "en": "Barbar",
-          "slug": "barbar-sd16013"
+          "name": {
+            "local": "عطبرة",
+            "en": "Atbara",
+            "slug": "atbara-sd16012"
+          },
+          "code": {
+            "id": "SD16012",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD16013",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD16010",
-        "name": {
-          "local": "شندي",
-          "en": "Shendi",
-          "slug": "shendi-sd16010"
+          "name": {
+            "local": "بربر",
+            "en": "Barbar",
+            "slug": "barbar-sd16013"
+          },
+          "code": {
+            "id": "SD16013",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD16010",
-          "iso": null
+          "name": {
+            "local": "شندي",
+            "en": "Shendi",
+            "slug": "shendi-sd16010"
+          },
+          "code": {
+            "id": "SD16010",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD14",
-    "name": {
-      "local": "سنار",
-      "en": "Sennar",
-      "slug": "sennar-sd14"
+      ]
     },
-    "code": {
+    {
       "id": "SD14",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD14037",
-        "name": {
-          "local": "أبو حجار",
-          "en": "Abu Hujar",
-          "slug": "abu-hujar-sd14037"
-        },
-        "code": {
+      "name": {
+        "local": "سنار",
+        "en": "Sennar",
+        "slug": "sennar-sd14"
+      },
+      "code": {
+        "id": "SD14",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD14037",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD14039",
-        "name": {
-          "local": "الدالي",
-          "en": "Ad Dali",
-          "slug": "ad-dali-sd14039"
+          "name": {
+            "local": "أبو حجار",
+            "en": "Abu Hujar",
+            "slug": "abu-hujar-sd14037"
+          },
+          "code": {
+            "id": "SD14037",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD14039",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD14040",
-        "name": {
-          "local": "الدندر",
-          "en": "Ad Dinder",
-          "slug": "ad-dinder-sd14040"
+          "name": {
+            "local": "الدالي",
+            "en": "Ad Dali",
+            "slug": "ad-dali-sd14039"
+          },
+          "code": {
+            "id": "SD14039",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD14040",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD14041",
-        "name": {
-          "local": "السوكي",
-          "en": "As Suki",
-          "slug": "as-suki-sd14041"
+          "name": {
+            "local": "الدندر",
+            "en": "Ad Dinder",
+            "slug": "ad-dinder-sd14040"
+          },
+          "code": {
+            "id": "SD14040",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD14041",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD14038",
-        "name": {
-          "local": "سنار",
-          "en": "Sennar",
-          "slug": "sennar-sd14038"
+          "name": {
+            "local": "السوكي",
+            "en": "As Suki",
+            "slug": "as-suki-sd14041"
+          },
+          "code": {
+            "id": "SD14041",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD14038",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD14042",
-        "name": {
-          "local": "شرق سنار",
-          "en": "Sharg Sennar",
-          "slug": "sharg-sennar-sd14042"
+          "name": {
+            "local": "سنار",
+            "en": "Sennar",
+            "slug": "sennar-sd14038"
+          },
+          "code": {
+            "id": "SD14038",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD14042",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD14043",
-        "name": {
-          "local": "سنجة",
-          "en": "Sinja",
-          "slug": "sinja-sd14043"
+          "name": {
+            "local": "شرق سنار",
+            "en": "Sharg Sennar",
+            "slug": "sharg-sennar-sd14042"
+          },
+          "code": {
+            "id": "SD14042",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD14043",
-          "iso": null
+          "name": {
+            "local": "سنجة",
+            "en": "Sinja",
+            "slug": "sinja-sd14043"
+          },
+          "code": {
+            "id": "SD14043",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD03",
-    "name": {
-      "local": "جنوب دارفور",
-      "en": "South Darfur",
-      "slug": "south-darfur-sd03"
+      ]
     },
-    "code": {
+    {
       "id": "SD03",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD03141",
-        "name": {
-          "local": "الردوم",
-          "en": "Al Radoum",
-          "slug": "al-radoum-sd03141"
-        },
-        "code": {
+      "name": {
+        "local": "جنوب دارفور",
+        "en": "South Darfur",
+        "slug": "south-darfur-sd03"
+      },
+      "code": {
+        "id": "SD03",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD03141",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03150",
-        "name": {
-          "local": "الوحدة",
-          "en": "Al Wihda",
-          "slug": "al-wihda-sd03150"
+          "name": {
+            "local": "الردوم",
+            "en": "Al Radoum",
+            "slug": "al-radoum-sd03141"
+          },
+          "code": {
+            "id": "SD03141",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03150",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03166",
-        "name": {
-          "local": "السلام - ج د",
-          "en": "As Salam - SD",
-          "slug": "as-salam-sd-sd03166"
+          "name": {
+            "local": "الوحدة",
+            "en": "Al Wihda",
+            "slug": "al-wihda-sd03150"
+          },
+          "code": {
+            "id": "SD03150",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03166",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03156",
-        "name": {
-          "local": "السنطة",
-          "en": "As Sunta",
-          "slug": "as-sunta-sd03156"
+          "name": {
+            "local": "السلام - ج د",
+            "en": "As Salam - SD",
+            "slug": "as-salam-sd-sd03166"
+          },
+          "code": {
+            "id": "SD03166",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03156",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03162",
-        "name": {
-          "local": "بليل",
-          "en": "Beliel",
-          "slug": "beliel-sd03162"
+          "name": {
+            "local": "السنطة",
+            "en": "As Sunta",
+            "slug": "as-sunta-sd03156"
+          },
+          "code": {
+            "id": "SD03156",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03162",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03161",
-        "name": {
-          "local": "برام",
-          "en": "Buram",
-          "slug": "buram-sd03161"
+          "name": {
+            "local": "بليل",
+            "en": "Beliel",
+            "slug": "beliel-sd03162"
+          },
+          "code": {
+            "id": "SD03162",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03161",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03172",
-        "name": {
-          "local": "دمسو",
-          "en": "Damso",
-          "slug": "damso-sd03172"
+          "name": {
+            "local": "برام",
+            "en": "Buram",
+            "slug": "buram-sd03161"
+          },
+          "code": {
+            "id": "SD03161",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03172",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03143",
-        "name": {
-          "local": "عد الفرسان",
-          "en": "Ed Al Fursan",
-          "slug": "ed-al-fursan-sd03143"
+          "name": {
+            "local": "دمسو",
+            "en": "Damso",
+            "slug": "damso-sd03172"
+          },
+          "code": {
+            "id": "SD03172",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03143",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03153",
-        "name": {
-          "local": "قريضة",
-          "en": "Gereida",
-          "slug": "gereida-sd03153"
+          "name": {
+            "local": "عد الفرسان",
+            "en": "Ed Al Fursan",
+            "slug": "ed-al-fursan-sd03143"
+          },
+          "code": {
+            "id": "SD03143",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03153",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03144",
-        "name": {
-          "local": "كاس",
-          "en": "Kas",
-          "slug": "kas-sd03144"
+          "name": {
+            "local": "قريضة",
+            "en": "Gereida",
+            "slug": "gereida-sd03153"
+          },
+          "code": {
+            "id": "SD03153",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03144",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03159",
-        "name": {
-          "local": "كتيلا",
-          "en": "Kateila",
-          "slug": "kateila-sd03159"
+          "name": {
+            "local": "كاس",
+            "en": "Kas",
+            "slug": "kas-sd03144"
+          },
+          "code": {
+            "id": "SD03144",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03159",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03157",
-        "name": {
-          "local": "كبم",
-          "en": "Kubum",
-          "slug": "kubum-sd03157"
+          "name": {
+            "local": "كتيلا",
+            "en": "Kateila",
+            "slug": "kateila-sd03159"
+          },
+          "code": {
+            "id": "SD03159",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03157",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03145",
-        "name": {
-          "local": "مرشنج",
-          "en": "Mershing",
-          "slug": "mershing-sd03145"
+          "name": {
+            "local": "كبم",
+            "en": "Kubum",
+            "slug": "kubum-sd03157"
+          },
+          "code": {
+            "id": "SD03157",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03145",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03151",
-        "name": {
-          "local": "نتيقة",
-          "en": "Nitega",
-          "slug": "nitega-sd03151"
+          "name": {
+            "local": "مرشنج",
+            "en": "Mershing",
+            "slug": "mershing-sd03145"
+          },
+          "code": {
+            "id": "SD03145",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03151",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03167",
-        "name": {
-          "local": "نيالا جنوب",
-          "en": "Nyala Janoub",
-          "slug": "nyala-janoub-sd03167"
+          "name": {
+            "local": "نتيقة",
+            "en": "Nitega",
+            "slug": "nitega-sd03151"
+          },
+          "code": {
+            "id": "SD03151",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03167",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03164",
-        "name": {
-          "local": "نيالا شمال",
-          "en": "Nyala Shimal",
-          "slug": "nyala-shimal-sd03164"
+          "name": {
+            "local": "نيالا جنوب",
+            "en": "Nyala Janoub",
+            "slug": "nyala-janoub-sd03167"
+          },
+          "code": {
+            "id": "SD03167",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03164",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03158",
-        "name": {
-          "local": "رهيد البردي",
-          "en": "Rehaid Albirdi",
-          "slug": "rehaid-albirdi-sd03158"
+          "name": {
+            "local": "نيالا شمال",
+            "en": "Nyala Shimal",
+            "slug": "nyala-shimal-sd03164"
+          },
+          "code": {
+            "id": "SD03164",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03158",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03147",
-        "name": {
-          "local": "شرق الجبل",
-          "en": "Sharg Aj Jabal",
-          "slug": "sharg-aj-jabal-sd03147"
+          "name": {
+            "local": "رهيد البردي",
+            "en": "Rehaid Albirdi",
+            "slug": "rehaid-albirdi-sd03158"
+          },
+          "code": {
+            "id": "SD03158",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03147",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03154",
-        "name": {
-          "local": "شطاية",
-          "en": "Shattaya",
-          "slug": "shattaya-sd03154"
+          "name": {
+            "local": "شرق الجبل",
+            "en": "Sharg Aj Jabal",
+            "slug": "sharg-aj-jabal-sd03147"
+          },
+          "code": {
+            "id": "SD03147",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03154",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03149",
-        "name": {
-          "local": "تلس",
-          "en": "Tulus",
-          "slug": "tulus-sd03149"
+          "name": {
+            "local": "شطاية",
+            "en": "Shattaya",
+            "slug": "shattaya-sd03154"
+          },
+          "code": {
+            "id": "SD03154",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03149",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD03146",
-        "name": {
-          "local": "أم دافوق",
-          "en": "Um Dafoug",
-          "slug": "um-dafoug-sd03146"
+          "name": {
+            "local": "تلس",
+            "en": "Tulus",
+            "slug": "tulus-sd03149"
+          },
+          "code": {
+            "id": "SD03149",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD03146",
-          "iso": null
+          "name": {
+            "local": "أم دافوق",
+            "en": "Um Dafoug",
+            "slug": "um-dafoug-sd03146"
+          },
+          "code": {
+            "id": "SD03146",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD07",
-    "name": {
-      "local": "جنوب كردفان",
-      "en": "South Kordofan",
-      "slug": "south-kordofan-sd07"
+      ]
     },
-    "code": {
+    {
       "id": "SD07",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD07090",
-        "name": {
-          "local": "العباسية",
-          "en": "Abassiya",
-          "slug": "abassiya-sd07090"
-        },
-        "code": {
+      "name": {
+        "local": "جنوب كردفان",
+        "en": "South Kordofan",
+        "slug": "south-kordofan-sd07"
+      },
+      "code": {
+        "id": "SD07",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD07090",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07088",
-        "name": {
-          "local": "أبو جبيهة",
-          "en": "Abu Jubayhah",
-          "slug": "abu-jubayhah-sd07088"
+          "name": {
+            "local": "العباسية",
+            "en": "Abassiya",
+            "slug": "abassiya-sd07090"
+          },
+          "code": {
+            "id": "SD07090",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07088",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07104",
-        "name": {
-          "local": "أبو كرشولا",
-          "en": "Abu Kershola",
-          "slug": "abu-kershola-sd07104"
+          "name": {
+            "local": "أبو جبيهة",
+            "en": "Abu Jubayhah",
+            "slug": "abu-jubayhah-sd07088"
+          },
+          "code": {
+            "id": "SD07088",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07104",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07099",
-        "name": {
-          "local": "البرام",
-          "en": "Al Buram",
-          "slug": "al-buram-sd07099"
+          "name": {
+            "local": "أبو كرشولا",
+            "en": "Abu Kershola",
+            "slug": "abu-kershola-sd07104"
+          },
+          "code": {
+            "id": "SD07104",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07099",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07105",
-        "name": {
-          "local": "الليري",
-          "en": "Al Leri",
-          "slug": "al-leri-sd07105"
+          "name": {
+            "local": "البرام",
+            "en": "Al Buram",
+            "slug": "al-buram-sd07099"
+          },
+          "code": {
+            "id": "SD07099",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07105",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07094",
-        "name": {
-          "local": "القوز",
-          "en": "Al Quoz",
-          "slug": "al-quoz-sd07094"
+          "name": {
+            "local": "الليري",
+            "en": "Al Leri",
+            "slug": "al-leri-sd07105"
+          },
+          "code": {
+            "id": "SD07105",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07094",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07093",
-        "name": {
-          "local": "الرشاد",
-          "en": "Ar Rashad",
-          "slug": "ar-rashad-sd07093"
+          "name": {
+            "local": "القوز",
+            "en": "Al Quoz",
+            "slug": "al-quoz-sd07094"
+          },
+          "code": {
+            "id": "SD07094",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07093",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07097",
-        "name": {
-          "local": "الريف الشرقي",
-          "en": "Ar Reif Ash Shargi",
-          "slug": "ar-reif-ash-shargi-sd07097"
+          "name": {
+            "local": "الرشاد",
+            "en": "Ar Rashad",
+            "slug": "ar-rashad-sd07093"
+          },
+          "code": {
+            "id": "SD07093",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07097",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07106",
-        "name": {
-          "local": "التضامن - ج ك",
-          "en": "At Tadamon - SK",
-          "slug": "at-tadamon-sk-sd07106"
+          "name": {
+            "local": "الريف الشرقي",
+            "en": "Ar Reif Ash Shargi",
+            "slug": "ar-reif-ash-shargi-sd07097"
+          },
+          "code": {
+            "id": "SD07097",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07106",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07107",
-        "name": {
-          "local": "دلامي",
-          "en": "Delami",
-          "slug": "delami-sd07107"
+          "name": {
+            "local": "التضامن - ج ك",
+            "en": "At Tadamon - SK",
+            "slug": "at-tadamon-sk-sd07106"
+          },
+          "code": {
+            "id": "SD07106",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07107",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07095",
-        "name": {
-          "local": "الدلنج",
-          "en": "Dilling",
-          "slug": "dilling-sd07095"
+          "name": {
+            "local": "دلامي",
+            "en": "Delami",
+            "slug": "delami-sd07107"
+          },
+          "code": {
+            "id": "SD07107",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07095",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07108",
-        "name": {
-          "local": "غدير",
-          "en": "Ghadeer",
-          "slug": "ghadeer-sd07108"
+          "name": {
+            "local": "الدلنج",
+            "en": "Dilling",
+            "slug": "dilling-sd07095"
+          },
+          "code": {
+            "id": "SD07095",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07108",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07103",
-        "name": {
-          "local": "هبيلة - ج ك",
-          "en": "Habila - SK",
-          "slug": "habila-sk-sd07103"
+          "name": {
+            "local": "غدير",
+            "en": "Ghadeer",
+            "slug": "ghadeer-sd07108"
+          },
+          "code": {
+            "id": "SD07108",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07103",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07096",
-        "name": {
-          "local": "هيبان",
-          "en": "Heiban",
-          "slug": "heiban-sd07096"
+          "name": {
+            "local": "هبيلة - ج ك",
+            "en": "Habila - SK",
+            "slug": "habila-sk-sd07103"
+          },
+          "code": {
+            "id": "SD07103",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07096",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07098",
-        "name": {
-          "local": "كادقلي",
-          "en": "Kadugli",
-          "slug": "kadugli-sd07098"
+          "name": {
+            "local": "هيبان",
+            "en": "Heiban",
+            "slug": "heiban-sd07096"
+          },
+          "code": {
+            "id": "SD07096",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07098",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07089",
-        "name": {
-          "local": "تلودي",
-          "en": "Talawdi",
-          "slug": "talawdi-sd07089"
+          "name": {
+            "local": "كادقلي",
+            "en": "Kadugli",
+            "slug": "kadugli-sd07098"
+          },
+          "code": {
+            "id": "SD07098",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07089",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD07091",
-        "name": {
-          "local": "أم دورين",
-          "en": "Um Durein",
-          "slug": "um-durein-sd07091"
+          "name": {
+            "local": "تلودي",
+            "en": "Talawdi",
+            "slug": "talawdi-sd07089"
+          },
+          "code": {
+            "id": "SD07089",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD07091",
-          "iso": null
+          "name": {
+            "local": "أم دورين",
+            "en": "Um Durein",
+            "slug": "um-durein-sd07091"
+          },
+          "code": {
+            "id": "SD07091",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD04",
-    "name": {
-      "local": "غرب دارفور",
-      "en": "West Darfur",
-      "slug": "west-darfur-sd04"
+      ]
     },
-    "code": {
+    {
       "id": "SD04",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD04115",
-        "name": {
-          "local": "الجنينة",
-          "en": "Ag Geneina",
-          "slug": "ag-geneina-sd04115"
-        },
-        "code": {
+      "name": {
+        "local": "غرب دارفور",
+        "en": "West Darfur",
+        "slug": "west-darfur-sd04"
+      },
+      "code": {
+        "id": "SD04",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD04115",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD04111",
-        "name": {
-          "local": "بيضا",
-          "en": "Beida",
-          "slug": "beida-sd04111"
+          "name": {
+            "local": "الجنينة",
+            "en": "Ag Geneina",
+            "slug": "ag-geneina-sd04115"
+          },
+          "code": {
+            "id": "SD04115",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD04111",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD04121",
-        "name": {
-          "local": "فور برنقا",
-          "en": "Foro Baranga",
-          "slug": "foro-baranga-sd04121"
+          "name": {
+            "local": "بيضا",
+            "en": "Beida",
+            "slug": "beida-sd04111"
+          },
+          "code": {
+            "id": "SD04111",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD04121",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD04122",
-        "name": {
-          "local": "هبيلة - غ د",
-          "en": "Habila - WD",
-          "slug": "habila-wd-sd04122"
+          "name": {
+            "local": "فور برنقا",
+            "en": "Foro Baranga",
+            "slug": "foro-baranga-sd04121"
+          },
+          "code": {
+            "id": "SD04121",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD04122",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD04123",
-        "name": {
-          "local": "جبل مون",
-          "en": "Jebel Moon",
-          "slug": "jebel-moon-sd04123"
+          "name": {
+            "local": "هبيلة - غ د",
+            "en": "Habila - WD",
+            "slug": "habila-wd-sd04122"
+          },
+          "code": {
+            "id": "SD04122",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD04123",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD04125",
-        "name": {
-          "local": "كرينك",
-          "en": "Kereneik",
-          "slug": "kereneik-sd04125"
+          "name": {
+            "local": "جبل مون",
+            "en": "Jebel Moon",
+            "slug": "jebel-moon-sd04123"
+          },
+          "code": {
+            "id": "SD04123",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD04125",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD04127",
-        "name": {
-          "local": "كلبس",
-          "en": "Kulbus",
-          "slug": "kulbus-sd04127"
+          "name": {
+            "local": "كرينك",
+            "en": "Kereneik",
+            "slug": "kereneik-sd04125"
+          },
+          "code": {
+            "id": "SD04125",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD04127",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD04134",
-        "name": {
-          "local": "سربا",
-          "en": "Sirba",
-          "slug": "sirba-sd04134"
+          "name": {
+            "local": "كلبس",
+            "en": "Kulbus",
+            "slug": "kulbus-sd04127"
+          },
+          "code": {
+            "id": "SD04127",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD04134",
-          "iso": null
+          "name": {
+            "local": "سربا",
+            "en": "Sirba",
+            "slug": "sirba-sd04134"
+          },
+          "code": {
+            "id": "SD04134",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD18",
-    "name": {
-      "local": "غرب كردفان",
-      "en": "West Kordofan",
-      "slug": "west-kordofan-sd18"
+      ]
     },
-    "code": {
+    {
       "id": "SD18",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD18028",
-        "name": {
-          "local": "أبو زبد",
-          "en": "Abu Zabad",
-          "slug": "abu-zabad-sd18028"
-        },
-        "code": {
+      "name": {
+        "local": "غرب كردفان",
+        "en": "West Kordofan",
+        "slug": "west-kordofan-sd18"
+      },
+      "code": {
+        "id": "SD18",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD18028",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18087",
-        "name": {
-          "local": "أبيي",
-          "en": "Abyei",
-          "slug": "abyei-sd18087"
+          "name": {
+            "local": "أبو زبد",
+            "en": "Abu Zabad",
+            "slug": "abu-zabad-sd18028"
+          },
+          "code": {
+            "id": "SD18028",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18087",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18103",
-        "name": {
-          "local": "الدبب",
-          "en": "Al Dibab",
-          "slug": "al-dibab-sd18103"
+          "name": {
+            "local": "أبيي",
+            "en": "Abyei",
+            "slug": "abyei-sd18087"
+          },
+          "code": {
+            "id": "SD18087",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18103",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18104",
-        "name": {
-          "local": "الأضية",
-          "en": "Al Idia",
-          "slug": "al-idia-sd18104"
+          "name": {
+            "local": "الدبب",
+            "en": "Al Dibab",
+            "slug": "al-dibab-sd18103"
+          },
+          "code": {
+            "id": "SD18103",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18104",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18105",
-        "name": {
-          "local": "الخوي",
-          "en": "Al Khiwai",
-          "slug": "al-khiwai-sd18105"
+          "name": {
+            "local": "الأضية",
+            "en": "Al Idia",
+            "slug": "al-idia-sd18104"
+          },
+          "code": {
+            "id": "SD18104",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18105",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18102",
-        "name": {
-          "local": "لقاوة",
-          "en": "Al Lagowa",
-          "slug": "al-lagowa-sd18102"
+          "name": {
+            "local": "الخوي",
+            "en": "Al Khiwai",
+            "slug": "al-khiwai-sd18105"
+          },
+          "code": {
+            "id": "SD18105",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18102",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18106",
-        "name": {
-          "local": "الميرم",
-          "en": "Al Meiram",
-          "slug": "al-meiram-sd18106"
+          "name": {
+            "local": "لقاوة",
+            "en": "Al Lagowa",
+            "slug": "al-lagowa-sd18102"
+          },
+          "code": {
+            "id": "SD18102",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18106",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18022",
-        "name": {
-          "local": "النهود",
-          "en": "An Nuhud",
-          "slug": "an-nuhud-sd18022"
+          "name": {
+            "local": "الميرم",
+            "en": "Al Meiram",
+            "slug": "al-meiram-sd18106"
+          },
+          "code": {
+            "id": "SD18106",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18022",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18086",
-        "name": {
-          "local": "السلام - غ ك",
-          "en": "As Salam - WK",
-          "slug": "as-salam-wk-sd18086"
+          "name": {
+            "local": "النهود",
+            "en": "An Nuhud",
+            "slug": "an-nuhud-sd18022"
+          },
+          "code": {
+            "id": "SD18022",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18086",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18092",
-        "name": {
-          "local": "السنوط",
-          "en": "As Sunut",
-          "slug": "as-sunut-sd18092"
+          "name": {
+            "local": "السلام - غ ك",
+            "en": "As Salam - WK",
+            "slug": "as-salam-wk-sd18086"
+          },
+          "code": {
+            "id": "SD18086",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18092",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18100",
-        "name": {
-          "local": "بابنوسة",
-          "en": "Babanusa",
-          "slug": "babanusa-sd18100"
+          "name": {
+            "local": "السنوط",
+            "en": "As Sunut",
+            "slug": "as-sunut-sd18092"
+          },
+          "code": {
+            "id": "SD18092",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18100",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18021",
-        "name": {
-          "local": "غبيش",
-          "en": "Ghubaish",
-          "slug": "ghubaish-sd18021"
+          "name": {
+            "local": "بابنوسة",
+            "en": "Babanusa",
+            "slug": "babanusa-sd18100"
+          },
+          "code": {
+            "id": "SD18100",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18021",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18085",
-        "name": {
-          "local": "كيلك",
-          "en": "Keilak",
-          "slug": "keilak-sd18085"
+          "name": {
+            "local": "غبيش",
+            "en": "Ghubaish",
+            "slug": "ghubaish-sd18021"
+          },
+          "code": {
+            "id": "SD18021",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18085",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD18029",
-        "name": {
-          "local": "ود بندة",
-          "en": "Wad Bandah",
-          "slug": "wad-bandah-sd18029"
+          "name": {
+            "local": "كيلك",
+            "en": "Keilak",
+            "slug": "keilak-sd18085"
+          },
+          "code": {
+            "id": "SD18085",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD18029",
-          "iso": null
+          "name": {
+            "local": "ود بندة",
+            "en": "Wad Bandah",
+            "slug": "wad-bandah-sd18029"
+          },
+          "code": {
+            "id": "SD18029",
+            "iso": null
+          }
         }
-      }
-    ]
-  },
-  {
-    "id": "SD09",
-    "name": {
-      "local": "النيل الأبيض",
-      "en": "White Nile",
-      "slug": "white-nile-sd09"
+      ]
     },
-    "code": {
+    {
       "id": "SD09",
-      "iso": null
-    },
-    "locality": [
-      {
-        "id": "SD09044",
-        "name": {
-          "local": "الدويم",
-          "en": "Ad Diwaim",
-          "slug": "ad-diwaim-sd09044"
-        },
-        "code": {
+      "name": {
+        "local": "النيل الأبيض",
+        "en": "White Nile",
+        "slug": "white-nile-sd09"
+      },
+      "code": {
+        "id": "SD09",
+        "iso": null
+      },
+      "locality": [
+        {
           "id": "SD09044",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09051",
-        "name": {
-          "local": "الجبلين",
-          "en": "Aj Jabalain",
-          "slug": "aj-jabalain-sd09051"
+          "name": {
+            "local": "الدويم",
+            "en": "Ad Diwaim",
+            "slug": "ad-diwaim-sd09044"
+          },
+          "code": {
+            "id": "SD09044",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09051",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09050",
-        "name": {
-          "local": "القطينة",
-          "en": "Al Gitaina",
-          "slug": "al-gitaina-sd09050"
+          "name": {
+            "local": "الجبلين",
+            "en": "Aj Jabalain",
+            "slug": "aj-jabalain-sd09051"
+          },
+          "code": {
+            "id": "SD09051",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09050",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09049",
-        "name": {
-          "local": "السلام / الراوات",
-          "en": "As Salam / Ar Rawat",
-          "slug": "as-salam-ar-rawat-sd09049"
+          "name": {
+            "local": "القطينة",
+            "en": "Al Gitaina",
+            "slug": "al-gitaina-sd09050"
+          },
+          "code": {
+            "id": "SD09050",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09049",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09052",
-        "name": {
-          "local": "قلي",
-          "en": "Guli",
-          "slug": "guli-sd09052"
+          "name": {
+            "local": "السلام / الراوات",
+            "en": "As Salam / Ar Rawat",
+            "slug": "as-salam-ar-rawat-sd09049"
+          },
+          "code": {
+            "id": "SD09049",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09052",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09047",
-        "name": {
-          "local": "كوستي",
-          "en": "Kosti",
-          "slug": "kosti-sd09047"
+          "name": {
+            "local": "قلي",
+            "en": "Guli",
+            "slug": "guli-sd09052"
+          },
+          "code": {
+            "id": "SD09052",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09047",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09046",
-        "name": {
-          "local": "ربك",
-          "en": "Rabak",
-          "slug": "rabak-sd09046"
+          "name": {
+            "local": "كوستي",
+            "en": "Kosti",
+            "slug": "kosti-sd09047"
+          },
+          "code": {
+            "id": "SD09047",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09046",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09048",
-        "name": {
-          "local": "تندلتي",
-          "en": "Tendalti",
-          "slug": "tendalti-sd09048"
+          "name": {
+            "local": "ربك",
+            "en": "Rabak",
+            "slug": "rabak-sd09046"
+          },
+          "code": {
+            "id": "SD09046",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09048",
-          "iso": null
-        }
-      },
-      {
-        "id": "SD09045",
-        "name": {
-          "local": "أم رمتة",
-          "en": "Um Rimta",
-          "slug": "um-rimta-sd09045"
+          "name": {
+            "local": "تندلتي",
+            "en": "Tendalti",
+            "slug": "tendalti-sd09048"
+          },
+          "code": {
+            "id": "SD09048",
+            "iso": null
+          }
         },
-        "code": {
+        {
           "id": "SD09045",
-          "iso": null
+          "name": {
+            "local": "أم رمتة",
+            "en": "Um Rimta",
+            "slug": "um-rimta-sd09045"
+          },
+          "code": {
+            "id": "SD09045",
+            "iso": null
+          }
         }
-      }
-    ]
-  }
-]
+      ]
+    }
+  ]
+}

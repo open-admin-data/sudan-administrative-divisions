@@ -25,5 +25,9 @@
     "lon": "35.413"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/red-sea-sd10/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

@@ -25,5 +25,9 @@
     "lon": "34.102"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/blue-nile-sd08/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

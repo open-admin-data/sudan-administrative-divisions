@@ -25,5 +25,9 @@
     "lon": "29.437"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/north-kordofan-sd13/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

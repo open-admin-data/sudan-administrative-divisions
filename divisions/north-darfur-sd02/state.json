@@ -25,5 +25,9 @@
     "lon": "25.499"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/north-darfur-sd02/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

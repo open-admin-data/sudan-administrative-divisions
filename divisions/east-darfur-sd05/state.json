@@ -25,5 +25,9 @@
     "lon": "26.397"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/east-darfur-sd05/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

@@ -25,5 +25,9 @@
     "lon": "35.027"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/gedaref-sd12/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

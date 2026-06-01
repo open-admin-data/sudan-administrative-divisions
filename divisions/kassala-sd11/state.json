@@ -25,5 +25,9 @@
     "lon": "35.536"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/kassala-sd11/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

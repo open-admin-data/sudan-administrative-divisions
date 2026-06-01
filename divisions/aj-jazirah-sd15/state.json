@@ -25,5 +25,9 @@
     "lon": "33.284"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/aj-jazirah-sd15/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

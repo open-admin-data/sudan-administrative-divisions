@@ -25,5 +25,9 @@
     "lon": "22.71"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/sd/states/west-darfur-sd04/",
+    "api": "https://openadmindata.org/api/sd/"
+  }
 }

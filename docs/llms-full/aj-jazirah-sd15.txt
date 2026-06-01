@@ -3,7 +3,7 @@
 > 8 localitys
 > Code: SD15
 > Coordinates: 14.512, 33.284
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Localitys
 
